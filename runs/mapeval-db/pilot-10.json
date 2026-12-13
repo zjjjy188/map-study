@@ -1,0 +1,64 @@
+{
+  "benchmark": "MapEval-DB",
+  "paper_doi": "10.1080/13658816.2025.2455112",
+  "image_path_base": "MapReader repository root",
+  "source_manifest": "manifest.json",
+  "selection_seed": "mapreader-mapeval-db-pilot-v1",
+  "split_sizes": {
+    "Urban": 8,
+    "Rural": 2
+  },
+  "prompt": "This is a map. Describe its content in detail.",
+  "items": [
+    {
+      "split": "Urban",
+      "image": "data/MapEval-DB/Urban/Map/16_4007.jpg",
+      "reference": "The map depicts a section of an area featuring Lake Concord prominently in the center. To the east of Lake Concord is Sunset Park, marked by a tree icon. The surrounding area includes several labeled streets, such as Oak Park to the northeast, Colombo to the southeast, and Oakwood to the south. To the southwest of Lake Concord, there is a marker for Casselberry Sculpture House. The map also shows a network of smaller, unnamed roads and pathways connecting these locations. The overall layout suggests a suburban or semi-urban environment with a mix of natural and residential areas."
+    },
+    {
+      "split": "Urban",
+      "image": "data/MapEval-DB/Urban/Map/16_3457.jpg",
+      "reference": "The map shows a section of a neighborhood with several streets and a notable business. The main vertical road running through the center is Thompson Road. To the north of the map is Deer Lake Circle, and from the east is Foxfire Drive. Further south, Orchard Drive intersects Thompson Road from both the west and east. Continuing south, Southern Oak Lane intersects Thompson Road from the west. The business \"Florida Landscape Borders\" is located on the east side of Thompson Road, just south of Southern Oak Lane. Further south, Suhumi Street intersects Thompson Road from the west, and Reagans Reserve Boulevard intersects from the east. The map shows a grid-like pattern of streets with residential and commercial areas."
+    },
+    {
+      "split": "Urban",
+      "image": "data/MapEval-DB/Urban/Map/16_4097.jpg",
+      "reference": "The map depicts a section of a suburban area with several streets and a river. The Little Wekiva River runs vertically through the left side of the map. To the west of the river, streets such as San Sebastian Prado and Navarre Way are visible, intersecting with San Sebastian Prado. Eastwood Dr and Green Briar Blvd run parallel to each other, intersecting with Oakview St. On the eastern side of the river, Little Wekiva Cir curves around, and Taylor Robinson is marked with an icon, indicating a point of interest or a location, possibly a school or business. The map shows a well-organized residential area with a mix of straight and curved streets, and the river serves as a natural landmark dividing the area."
+    },
+    {
+      "split": "Urban",
+      "image": "data/MapEval-DB/Urban/Map/15_550.jpg",
+      "reference": "The map depicts a section of an urban area with a grid-like street layout. Key streets include E 26th St, E 25th St, E 20th St, and FDR Dr. Notable locations marked on the map are Peter Cooper Village and StuyTown, which are residential areas. The map also highlights Skyport Marina located along the waterfront adjacent to FDR Dr. The area is characterized by a mix of residential and commercial zones, with the presence of eateries such as \"Ruby's East\" indicated by an icon. The map shows a clear spatial relationship between the residential complexes and the nearby waterfront, with FDR Dr serving as a major roadway running parallel to the water."
+    },
+    {
+      "split": "Urban",
+      "image": "data/MapEval-DB/Urban/Map/16_5842.jpg",
+      "reference": "The map depicts a section of an urban area with several notable landmarks and facilities. At the center of the map runs a major road labeled \"423,\" which is flanked by various establishments. To the west of the road, there is a \"Public Storage\" facility, to the east of the road, there is a \"Cycle Sports Center,\" both marked with shopping bag icons indicating retail or service locations. Further west, there is a \"Media Group Orlando Radio\" establishment. On the eastern side of the road, there are several sports-related facilities, including \"ClearOne Sports Centre,\" \"Lebron's Sportsplex,\" and \"Winter Park Volleyball Club.\" Additionally, there is a furniture store labeled \"A Furniture.\" The road \"Shader Rd\" runs horizontally across the bottom portion of the map, intersecting with the major road 423. The spatial arrangement shows a mix of commercial and recreational facilities concentrated around the central road, with clear demarcations of different types of services and businesses."
+    },
+    {
+      "split": "Urban",
+      "image": "data/MapEval-DB/Urban/Map/16_310.jpg",
+      "reference": "The map depicts a section of Fort Tryon Park, located adjacent to a body of water on the left side of the image. Running parallel to the water is a major roadway labeled \"9A.\" Within the park, notable landmarks include Heather Garden and Billings Lawn, both marked with icons indicating their locations. Heather Garden is situated closer to the roadway, while Billings Lawn is positioned slightly to the south. The park area is characterized by green spaces and pathways, with Fort Tryon Park's name prominently displayed. The map also includes icons for amenities such as restrooms and dining options, indicated by symbols for a house and a fork and knife, respectively."
+    },
+    {
+      "split": "Urban",
+      "image": "data/MapEval-DB/Urban/Map/16_1017.jpg",
+      "reference": "The map depicts a section of an urban area adjacent to a body of water. The left side of the map shows a coastline with a light blue color indicating water, while the right side features a grid of streets and urban infrastructure. Prominently labeled is the \"Harding Park Community Garden,\" situated near the center of the map. Surrounding streets include North St, P St, Q St, South St, and U St, forming a network of roads. Additional streets such as Bolton Ave, Cornell Ave, and Bronx River Ave are also visible, indicating a well-developed neighborhood. The map also highlights Harding Park, located towards the top right corner. The spatial relationship shows the community garden and park are in close proximity to the water, suggesting a waterfront community."
+    },
+    {
+      "split": "Urban",
+      "image": "data/MapEval-DB/Urban/Map/14_75.jpg",
+      "reference": "The map depicts a section of an urban area with notable geographical entities and infrastructure. A river runs vertically through the left side of the map, with the Harlem River Park located along its eastern bank. The map shows several major roads, including Bruckner Boulevard running horizontally across the center and intersecting with E 135th Street. The area labeled Mott Haven is situated to the northeast of the river, while Port Morris is located to the southeast. The map also highlights several subway stations, indicated by blue \"M\" icons, and a bridge crossing the Harlem River. The grid layout of the streets is evident, with 1st Ave, 2nd Ave, and 3rd Ave running parallel to each other. The map provides a clear view of the spatial relationships between these urban features."
+    },
+    {
+      "split": "Rural",
+      "image": "data/MapEval-DB/Rural/Map/12_2390_1280.jpg",
+      "reference": "The map depicts a section of a region featuring a road labeled as Route 40 running vertically through the right side of the image. To the left, there is a mountainous area shaded in green, indicating higher elevation or forested terrain. Near the top of the map, there is a marker for \"Capilla San Santiago Famatina,\" suggesting the presence of a chapel or religious site. The map shows a relatively sparse area with few other visible landmarks or settlements, emphasizing the road and the natural landscape."
+    },
+    {
+      "split": "Rural",
+      "image": "data/MapEval-DB/Rural/Map/12_2033_1175.jpg",
+      "reference": "The map shows a lightly colored topographical area with subtle elevation changes, indicated by the shading. A thin blue line runs horizontally across the upper part of the map, suggesting the presence of a river or stream. Below this line, two labeled areas, \"Vda. San Martín\" and \"Vda. Monclart,\" are visible, indicating small settlements or neighborhoods. The map's background is predominantly green, which typically represents forested or vegetated areas. The spatial relationship between the two labeled areas suggests they are relatively close to each other, with \"Vda. San Martín\" positioned to the left of \"Vda. Monclart.\""
+    }
+  ]
+}
