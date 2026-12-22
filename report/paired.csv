@@ -1,0 +1,11 @@
+﻿image,split,ref_tokens,A_ids,A_repeat_ids,B_content_tokens,B_continuation
+16_4007,Urban,136,[2],[2],7,a location in the United States.
+16_3457,Urban,158,[2],[2],7,the location of a business.
+16_4097,Urban,163,[2],[2],11,the location of a house in the United States.
+15_550,Urban,160,[2],[2],7,the location of a property.
+16_5842,Urban,229,[2],[2],7,the location of a property.
+16_310,Urban,151,[2],[2],14,the location of the Fort Tryon Park in New York City.
+16_1017,Urban,172,[2],[2],11,the location of a park in the Bronx.
+14_75,Urban,182,[2],[2],14,the location of the Harlem River Park in New York City.
+12_2390_1280,Rural,113,[2],[2],11,the location of the city of Santiago de Chile.
+12_2033_1175,Rural,145,[2],[2],16,the location of the village of Monclart in the province of Quebec.

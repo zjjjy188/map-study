@@ -1,0 +1,28 @@
+[
+  {
+    "excluded": [],
+    "observed": 39,
+    "mean": 32.0,
+    "at_least_observed": 52,
+    "total": 80640
+  },
+  {
+    "excluded": [
+      "a",
+      "an",
+      "and",
+      "at",
+      "for",
+      "in",
+      "is",
+      "of",
+      "on",
+      "the",
+      "to"
+    ],
+    "observed": 12,
+    "mean": 5.25,
+    "at_least_observed": 72,
+    "total": 80640
+  }
+]

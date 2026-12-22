@@ -8,16 +8,16 @@ A 组使用论文原提示。B 组在 A 的末尾加一个空格及 `The map dep
 
 | 原图 | 对象 | 空间关系 | A | B |
 | --- | --- | --- | --- | --- |
-| [16_4007](../../MapReader/data/MapEval-DB/Urban/Map/16_4007.jpg) | Lake Concord | Sunset Park 标志在湖的右岸 | 0 / 0 | 0 / 0 |
-| [16_3457](../../MapReader/data/MapEval-DB/Urban/Map/16_3457.jpg) | Thompson Rd | Thompson Rd 与 Orchard Dr 相交 | 0 / 0 | 0 / 0 |
-| [16_4097](../../MapReader/data/MapEval-DB/Urban/Map/16_4097.jpg) | Little Wekiva River | San Sebastian Prado 位于河流左侧 | 0 / 0 | 0 / 0 |
-| [15_550](../../MapReader/data/MapEval-DB/Urban/Map/15_550.jpg) | Peter Cooper Village | Peter Cooper Village 位于 StuyTown 上方 | 0 / 0 | 0 / 0 |
-| [16_5842](../../MapReader/data/MapEval-DB/Urban/Map/16_5842.jpg) | 423 号道路 | Public Storage 标志在 423 号道路左侧 | 0 / 0 | 0 / 0 |
-| [16_310](../../MapReader/data/MapEval-DB/Urban/Map/16_310.jpg) | Heather Garden | Heather Garden 标志位于 Billings Lawn 标志上方 | 0 / 0 | 0 / 0 |
-| [16_1017](../../MapReader/data/MapEval-DB/Urban/Map/16_1017.jpg) | Harding Park Community Garden | 花园在水域右侧 | 0 / 0 | 0 / 0 |
-| [14_75](../../MapReader/data/MapEval-DB/Urban/Map/14_75.jpg) | Mott Haven | Mott Haven 位于河流右侧 | 0 / 0 | 0 / 0 |
-| [12_2390_1280](../../MapReader/data/MapEval-DB/Rural/Map/12_2390_1280.jpg) | 40 号道路 | 40 号道路位于画面右半部 | 0 / 0 | 0 / 0 |
-| [12_2033_1175](../../MapReader/data/MapEval-DB/Rural/Map/12_2033_1175.jpg) | 细蓝色曲线或水系 | 蓝色线状要素横穿画面上部 | 0 / 0 | 0 / 0 |
+| [16_4007](https://github.com/AGI-GIS/MapReader/blob/4d6d4598cb3fbbb9376ff5bd6c62fde344c2dd23/data/MapEval-DB/Urban/Map/16_4007.jpg) | Lake Concord | Sunset Park 标志在湖的右岸 | 0 / 0 | 0 / 0 |
+| [16_3457](https://github.com/AGI-GIS/MapReader/blob/4d6d4598cb3fbbb9376ff5bd6c62fde344c2dd23/data/MapEval-DB/Urban/Map/16_3457.jpg) | Thompson Rd | Thompson Rd 与 Orchard Dr 相交 | 0 / 0 | 0 / 0 |
+| [16_4097](https://github.com/AGI-GIS/MapReader/blob/4d6d4598cb3fbbb9376ff5bd6c62fde344c2dd23/data/MapEval-DB/Urban/Map/16_4097.jpg) | Little Wekiva River | San Sebastian Prado 位于河流左侧 | 0 / 0 | 0 / 0 |
+| [15_550](https://github.com/AGI-GIS/MapReader/blob/4d6d4598cb3fbbb9376ff5bd6c62fde344c2dd23/data/MapEval-DB/Urban/Map/15_550.jpg) | Peter Cooper Village | Peter Cooper Village 位于 StuyTown 上方 | 0 / 0 | 0 / 0 |
+| [16_5842](https://github.com/AGI-GIS/MapReader/blob/4d6d4598cb3fbbb9376ff5bd6c62fde344c2dd23/data/MapEval-DB/Urban/Map/16_5842.jpg) | 423 号道路 | Public Storage 标志在 423 号道路左侧 | 0 / 0 | 0 / 0 |
+| [16_310](https://github.com/AGI-GIS/MapReader/blob/4d6d4598cb3fbbb9376ff5bd6c62fde344c2dd23/data/MapEval-DB/Urban/Map/16_310.jpg) | Heather Garden | Heather Garden 标志位于 Billings Lawn 标志上方 | 0 / 0 | 0 / 0 |
+| [16_1017](https://github.com/AGI-GIS/MapReader/blob/4d6d4598cb3fbbb9376ff5bd6c62fde344c2dd23/data/MapEval-DB/Urban/Map/16_1017.jpg) | Harding Park Community Garden | 花园在水域右侧 | 0 / 0 | 0 / 0 |
+| [14_75](https://github.com/AGI-GIS/MapReader/blob/4d6d4598cb3fbbb9376ff5bd6c62fde344c2dd23/data/MapEval-DB/Urban/Map/14_75.jpg) | Mott Haven | Mott Haven 位于河流右侧 | 0 / 0 | 0 / 0 |
+| [12_2390_1280](https://github.com/AGI-GIS/MapReader/blob/4d6d4598cb3fbbb9376ff5bd6c62fde344c2dd23/data/MapEval-DB/Rural/Map/12_2390_1280.jpg) | 40 号道路 | 40 号道路位于画面右半部 | 0 / 0 | 0 / 0 |
+| [12_2033_1175](https://github.com/AGI-GIS/MapReader/blob/4d6d4598cb3fbbb9376ff5bd6c62fde344c2dd23/data/MapEval-DB/Rural/Map/12_2033_1175.jpg) | 细蓝色曲线或水系 | 蓝色线状要素横穿画面上部 | 0 / 0 | 0 / 0 |
 
 ## 12 月 13 日结果
 
@@ -45,4 +45,4 @@ A 组使用论文原提示。B 组在 A 的末尾加一个空格及 `The map dep
 
 ![A/B 逐图生成长度](pilot-ab.png)
 
-同一进程内的 A 复跑仅验证本次设置下的输出一致性。下一步核对训练第一项有效标签、推理上下文和停止条件。
+同一进程内的 A 复跑仅验证本次设置下的输出一致性。后续已完成[本地标签核查](context-review.md)和[分组评分](../../report/results.md)。

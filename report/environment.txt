@@ -1,0 +1,27 @@
+训练环境摘录（Day 16 依赖表与 Day 17 记录，非完整锁文件）
+Linux / NVIDIA L40S 48 GB / Python 3.10 / CUDA 12.1
+torch==2.1.0+cu121
+torchvision==0.16.0+cu121
+SwissArmyTransformer==0.4.12
+deepspeed==0.13.1
+transformers==4.36.2
+sentencepiece==0.1.99
+numpy==1.26.4
+pillow==10.2.0
+xformers==0.0.22.post7
+spacy==3.7.4
+timm==0.9.12
+accelerate==0.26.1
+SAT 保存补丁与训练读取器未归档。依赖版本不能替代补丁。
+
+离线计分（与云端隔离）
+Windows / Python 3.14.6 / Java 17.0.7
+numpy==2.5.2
+pycocoevalcap==1.2
+评分包 SHA256 083ed7910f1aec000b0a237ef6665f74edf19954204d0b1cbdb8399ed132228d
+使用该 wheel 解包内容，直接调用其中的 PTBTokenizer 3.4.1 与 METEOR 1.5。
+
+本地图片、分词与 CLIP 练习环境
+Windows / Python 3.10 / torch 2.6.0+cu124 / transformers 4.57.6
+sentencepiece 0.1.99 / pillow 12.3.0 / numpy 2.2.6
+上游 MapReader 4d6d4598cb3fbbb9376ff5bd6c62fde344c2dd23

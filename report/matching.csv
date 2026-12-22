@@ -1,0 +1,69 @@
+split,prediction_image,reference_image,unique_matches,shared_words
+Urban,data/MapEval-DB/Urban/Map/16_4007.jpg,data/MapEval-DB/Urban/Map/16_4007.jpg,3,a in the
+Urban,data/MapEval-DB/Urban/Map/16_4007.jpg,data/MapEval-DB/Urban/Map/16_3457.jpg,2,a the
+Urban,data/MapEval-DB/Urban/Map/16_4007.jpg,data/MapEval-DB/Urban/Map/16_4097.jpg,3,a location the
+Urban,data/MapEval-DB/Urban/Map/16_4007.jpg,data/MapEval-DB/Urban/Map/15_550.jpg,2,a the
+Urban,data/MapEval-DB/Urban/Map/16_4007.jpg,data/MapEval-DB/Urban/Map/16_5842.jpg,2,a the
+Urban,data/MapEval-DB/Urban/Map/16_4007.jpg,data/MapEval-DB/Urban/Map/16_310.jpg,2,a the
+Urban,data/MapEval-DB/Urban/Map/16_4007.jpg,data/MapEval-DB/Urban/Map/16_1017.jpg,3,a in the
+Urban,data/MapEval-DB/Urban/Map/16_4007.jpg,data/MapEval-DB/Urban/Map/14_75.jpg,2,a the
+Urban,data/MapEval-DB/Urban/Map/16_3457.jpg,data/MapEval-DB/Urban/Map/16_4007.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_3457.jpg,data/MapEval-DB/Urban/Map/16_3457.jpg,4,a business of the
+Urban,data/MapEval-DB/Urban/Map/16_3457.jpg,data/MapEval-DB/Urban/Map/16_4097.jpg,5,a business location of the
+Urban,data/MapEval-DB/Urban/Map/16_3457.jpg,data/MapEval-DB/Urban/Map/15_550.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_3457.jpg,data/MapEval-DB/Urban/Map/16_5842.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_3457.jpg,data/MapEval-DB/Urban/Map/16_310.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_3457.jpg,data/MapEval-DB/Urban/Map/16_1017.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_3457.jpg,data/MapEval-DB/Urban/Map/14_75.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_4097.jpg,data/MapEval-DB/Urban/Map/16_4007.jpg,5,a house in of the
+Urban,data/MapEval-DB/Urban/Map/16_4097.jpg,data/MapEval-DB/Urban/Map/16_3457.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_4097.jpg,data/MapEval-DB/Urban/Map/16_4097.jpg,4,a location of the
+Urban,data/MapEval-DB/Urban/Map/16_4097.jpg,data/MapEval-DB/Urban/Map/15_550.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_4097.jpg,data/MapEval-DB/Urban/Map/16_5842.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_4097.jpg,data/MapEval-DB/Urban/Map/16_310.jpg,4,a house of the
+Urban,data/MapEval-DB/Urban/Map/16_4097.jpg,data/MapEval-DB/Urban/Map/16_1017.jpg,4,a in of the
+Urban,data/MapEval-DB/Urban/Map/16_4097.jpg,data/MapEval-DB/Urban/Map/14_75.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/15_550.jpg,data/MapEval-DB/Urban/Map/16_4007.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/15_550.jpg,data/MapEval-DB/Urban/Map/16_3457.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/15_550.jpg,data/MapEval-DB/Urban/Map/16_4097.jpg,4,a location of the
+Urban,data/MapEval-DB/Urban/Map/15_550.jpg,data/MapEval-DB/Urban/Map/15_550.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/15_550.jpg,data/MapEval-DB/Urban/Map/16_5842.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/15_550.jpg,data/MapEval-DB/Urban/Map/16_310.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/15_550.jpg,data/MapEval-DB/Urban/Map/16_1017.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/15_550.jpg,data/MapEval-DB/Urban/Map/14_75.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_5842.jpg,data/MapEval-DB/Urban/Map/16_4007.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_5842.jpg,data/MapEval-DB/Urban/Map/16_3457.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_5842.jpg,data/MapEval-DB/Urban/Map/16_4097.jpg,4,a location of the
+Urban,data/MapEval-DB/Urban/Map/16_5842.jpg,data/MapEval-DB/Urban/Map/15_550.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_5842.jpg,data/MapEval-DB/Urban/Map/16_5842.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_5842.jpg,data/MapEval-DB/Urban/Map/16_310.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_5842.jpg,data/MapEval-DB/Urban/Map/16_1017.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_5842.jpg,data/MapEval-DB/Urban/Map/14_75.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_310.jpg,data/MapEval-DB/Urban/Map/16_4007.jpg,4,in of park the
+Urban,data/MapEval-DB/Urban/Map/16_310.jpg,data/MapEval-DB/Urban/Map/16_3457.jpg,2,of the
+Urban,data/MapEval-DB/Urban/Map/16_310.jpg,data/MapEval-DB/Urban/Map/16_4097.jpg,3,location of the
+Urban,data/MapEval-DB/Urban/Map/16_310.jpg,data/MapEval-DB/Urban/Map/15_550.jpg,2,of the
+Urban,data/MapEval-DB/Urban/Map/16_310.jpg,data/MapEval-DB/Urban/Map/16_5842.jpg,3,of park the
+Urban,data/MapEval-DB/Urban/Map/16_310.jpg,data/MapEval-DB/Urban/Map/16_310.jpg,5,fort of park the tryon
+Urban,data/MapEval-DB/Urban/Map/16_310.jpg,data/MapEval-DB/Urban/Map/16_1017.jpg,4,in of park the
+Urban,data/MapEval-DB/Urban/Map/16_310.jpg,data/MapEval-DB/Urban/Map/14_75.jpg,3,of park the
+Urban,data/MapEval-DB/Urban/Map/16_1017.jpg,data/MapEval-DB/Urban/Map/16_4007.jpg,5,a in of park the
+Urban,data/MapEval-DB/Urban/Map/16_1017.jpg,data/MapEval-DB/Urban/Map/16_3457.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_1017.jpg,data/MapEval-DB/Urban/Map/16_4097.jpg,4,a location of the
+Urban,data/MapEval-DB/Urban/Map/16_1017.jpg,data/MapEval-DB/Urban/Map/15_550.jpg,3,a of the
+Urban,data/MapEval-DB/Urban/Map/16_1017.jpg,data/MapEval-DB/Urban/Map/16_5842.jpg,4,a of park the
+Urban,data/MapEval-DB/Urban/Map/16_1017.jpg,data/MapEval-DB/Urban/Map/16_310.jpg,4,a of park the
+Urban,data/MapEval-DB/Urban/Map/16_1017.jpg,data/MapEval-DB/Urban/Map/16_1017.jpg,6,a bronx in of park the
+Urban,data/MapEval-DB/Urban/Map/16_1017.jpg,data/MapEval-DB/Urban/Map/14_75.jpg,4,a of park the
+Urban,data/MapEval-DB/Urban/Map/14_75.jpg,data/MapEval-DB/Urban/Map/16_4007.jpg,4,in of park the
+Urban,data/MapEval-DB/Urban/Map/14_75.jpg,data/MapEval-DB/Urban/Map/16_3457.jpg,2,of the
+Urban,data/MapEval-DB/Urban/Map/14_75.jpg,data/MapEval-DB/Urban/Map/16_4097.jpg,4,location of river the
+Urban,data/MapEval-DB/Urban/Map/14_75.jpg,data/MapEval-DB/Urban/Map/15_550.jpg,2,of the
+Urban,data/MapEval-DB/Urban/Map/14_75.jpg,data/MapEval-DB/Urban/Map/16_5842.jpg,3,of park the
+Urban,data/MapEval-DB/Urban/Map/14_75.jpg,data/MapEval-DB/Urban/Map/16_310.jpg,3,of park the
+Urban,data/MapEval-DB/Urban/Map/14_75.jpg,data/MapEval-DB/Urban/Map/16_1017.jpg,5,in of park river the
+Urban,data/MapEval-DB/Urban/Map/14_75.jpg,data/MapEval-DB/Urban/Map/14_75.jpg,5,harlem of park river the
+Rural,data/MapEval-DB/Rural/Map/12_2390_1280.jpg,data/MapEval-DB/Rural/Map/12_2390_1280.jpg,3,of santiago the
+Rural,data/MapEval-DB/Rural/Map/12_2390_1280.jpg,data/MapEval-DB/Rural/Map/12_2033_1175.jpg,2,of the
+Rural,data/MapEval-DB/Rural/Map/12_2033_1175.jpg,data/MapEval-DB/Rural/Map/12_2390_1280.jpg,3,in of the
+Rural,data/MapEval-DB/Rural/Map/12_2033_1175.jpg,data/MapEval-DB/Rural/Map/12_2033_1175.jpg,3,monclart of the

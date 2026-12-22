@@ -1,0 +1,5 @@
+image,expected,reversed,expected_cos,reversed_cos,margin
+16_4007,Sunset Park is on the right side of Lake Concord.,Sunset Park is on the left side of Lake Concord.,0.357680,0.357367,0.000313
+15_550,Peter Cooper Village is above StuyTown.,Peter Cooper Village is below StuyTown.,0.266967,0.272102,-0.005136
+16_310,Heather Garden is above Billings Lawn.,Heather Garden is below Billings Lawn.,0.272133,0.271236,0.000897
+14_75,Mott Haven is on the right side of the river.,Mott Haven is on the left side of the river.,0.336560,0.330358,0.006202

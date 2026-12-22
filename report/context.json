@@ -1,0 +1,20 @@
+{
+  "train_rows": 200,
+  "A_context": 1240,
+  "B_context": 1245,
+  "no_period_context": 1239,
+  "A_last_ids": [
+    2793,
+    297,
+    9493,
+    29889
+  ],
+  "no_period_last_ids": [
+    967,
+    2793,
+    297,
+    9493
+  ],
+  "train_positions_and_labels_match": true,
+  "inference_causal_mask_matches": true
+}
