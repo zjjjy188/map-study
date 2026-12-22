@@ -9,6 +9,7 @@
 - [Day17　MapReader 单卡短训练与增量权重保存](Day17_MapReader单卡短训练与增量权重保存.md)
 - [Day18　MapReader 权重恢复与单图推理](Day18_MapReader权重恢复与单图推理.md)
 - [Day19　单样本微调与推理对照](Day19_单样本微调与推理对照.md)
+- [Day20　公开样本微调与检查点验证](Day20_公开样本微调与检查点验证.md)
 
 ## 实验资料
 
