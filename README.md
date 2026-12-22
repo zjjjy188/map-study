@@ -1,22 +1,20 @@
-# MapReader 公开数据复现与地图描述实验
+# map-study
 
-[八页阶段报告](report/MapReader.pdf) · [五分钟讲稿](report/talk.md) · [十项交付与答辩提纲](report/checklist.md) · [复现指南](report/reproduce.md)
+地图视觉语言模型科研训练记录。每篇日志按今日完成内容、遇到的问题、解决情况和明日计划整理。Day 编号沿用学习顺序，补记的实验时间见各篇正文。
 
-**当前结论**　用公开的 200 对图文做单卡微调后，在固定的十张 MapEval-DB 地图上，原指令两轮都直接生成结束符。补上英文句首后十张图都有了续文，仍没有一条命中预选的空间关系。训练和推理流程已有记录，尚未达到论文报告的详细描述效果。
+## 科研训练日志
 
-| 同一检查点 | 非空描述 | 预选对象命中 | 预选关系命中 |
-| --- | ---: | ---: | ---: |
-| A 原指令 | 0/10 | 0/10 | 0/10 |
-| B 加入 The map depicts | 10/10 | 0/10 | 0/10 |
+- [Day15　本地视觉语言模型首次推理](Day15_本地视觉语言模型首次推理.md)
+- [Day16　云端环境搭建与数据对接检查](Day16_云端环境搭建与数据对接检查.md)
+- [Day17　MapReader 单卡短训练与增量权重保存](Day17_MapReader单卡短训练与增量权重保存.md)
+- [Day18　MapReader 权重恢复与单图推理](Day18_MapReader权重恢复与单图推理.md)
+- [Day19　单样本微调与推理对照](Day19_单样本微调与推理对照.md)
 
-共 8 张城市图和 2 张乡村图。A 复跑与第一次输出的 token 序列逐图相同。B 的预填文本不参加计分。每张图只检查一个指定对象和一条指定关系，遗漏不等同于编造。
+## 实验资料
 
-## 从证据开始
+[十图原始预测](runs/mapeval-db/pilot-10.results.zip) · [逐图复核](runs/mapeval-db/pilot-review.md) · [评分和对照结果](report/results.md) · [复现步骤](report/reproduce.md) · [文献笔记](report/reading.md)
 
-1. [实验结果和论文对照](report/results.md)包含 BLEU、METEOR、CIDEr、长度校验和 80,640 种组内配对。原始证据见[推理归档](runs/mapeval-db/pilot-10.results.zip)、[逐图预测](report/paired.csv)和[人工复核](runs/mapeval-db/pilot-review.md)。
-2. [全量清单核查](report/coverage.csv)覆盖 250 张图，3 张城市图与训练图文件相同。十图试跑已避开重叠项。完整 250 张和去重 247 张的模型评测均待完成。
-3. [独立 CLIP 实验](report/clip.md)中，五选一图文检索命中 5/5，方向词反转对照命中 3/4。该结果来自独立模型。
-4. [训练输入与停止条件](runs/mapeval-db/context-review.md)、[代码流程及配置](report/reproduce.md)、[文献卡与导航流程](report/reading.md)、[阶段日志](report/log.md)记录方法、局限和后续实验。
+公开版使用 200 对图文训练，已完成十图试跑。原指令下模型直接结束，追加句首后能生成短句，未命中预选关系。全量 250 张评测和云端首步分数核查仍待完成。
 
 ## 无需租用 GPU 的复核
 
