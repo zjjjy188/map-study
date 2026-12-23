@@ -1,0 +1,9 @@
+pool,direction,n,top1,top5,top10,truncated
+all,image_to_text,250,119,185,210,250
+all,text_to_image,250,112,180,202,250
+clean,image_to_text,247,119,182,207,247
+clean,text_to_image,247,111,179,200,247
+Urban,image_to_text,200,98,154,169,200
+Urban,text_to_image,200,94,144,162,200
+Rural,image_to_text,50,22,32,42,50
+Rural,text_to_image,50,24,38,43,50
