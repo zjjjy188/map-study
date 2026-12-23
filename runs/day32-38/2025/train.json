@@ -1,0 +1,20 @@
+{
+  "model": "SmolVLM-500M-Instruct",
+  "model_sha256": "d05b567eeaf534e83d375551f068ed57b5f52d37c657197f644af5ef9db091a2",
+  "data_sha256": "45f07b12f3d5eedef1e00e44f4021743d8f0cbbe2c6bbd84db23d39b7de9c4f1",
+  "adapter_sha256": "630dbb9281e3f9230e0e28b7488609153c34683d7446d98879c5b75e3f091446",
+  "layers": 32,
+  "trainable": 819200,
+  "tensors": 128,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "max_allocated_MiB": 2087.10302734375,
+  "torch": "2.6.0+cu124",
+  "seed": 2025,
+  "rank": 8,
+  "alpha": 16,
+  "lr": 0.0001,
+  "global_batch": 8,
+  "micro_batch": 2,
+  "source": "MapTrain",
+  "steps": 25
+}
