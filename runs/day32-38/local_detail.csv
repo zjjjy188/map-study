@@ -1,0 +1,109 @@
+model,image,first,second,axis,truth,direct,original_score,original,control_score,control
+base,data/MapEval-DB/Country/China/Map/12_18.jpg,G70,G50,y,above,above,8.374977111816406,above,-0.12499618530273438,below
+base,data/MapEval-DB/Country/China/Map/13_14.jpg,S122,S113,x,right,left,-2.624998092651367,right,0.0,tie
+base,data/MapEval-DB/Country/China/Map/14_12.jpg,Weijialing,Jinyinmiao,y,above,above,7.499990463256836,above,-0.24999618530273438,below
+base,data/MapEval-DB/Country/China/Map/14_15.jpg,Jianhe Village,Jianquncun,y,above,above,10.249998092651367,above,-0.25,below
+base,data/MapEval-DB/Country/China/Map/14_38.jpg,S113,S122,x,left,left,10.999982833862305,left,1.9073486328125e-06,left
+base,data/MapEval-DB/Country/China/Map/14_90.jpg,Yanzhongzu,Dajiaxia,x,left,left,3.7499828338623047,left,0.75,left
+base,data/MapEval-DB/Country/China/Map/15_115.jpg,Liukudi,Xingjiawan,y,above,above,3.124990463256836,above,0.3750038146972656,above
+base,data/MapEval-DB/Country/China/Map/15_144.jpg,Wangjiazu,Zhoujiawan,x,left,left,4.999988555908203,left,2.75,left
+base,data/MapEval-DB/Country/China/Map/16_671.jpg,Fuquan Rd,Chukang Rd,y,above,above,5.1249847412109375,above,-0.49999427795410156,below
+base,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,Ch'emoe,Baran-do,x,left,left,6.9999847412109375,left,-9.5367431640625e-06,right
+base,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,Pyongyang,Chong-dong,y,above,above,4.624988555908203,above,-0.3749980926513672,below
+base,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,Potong River,Saneum Station,x,left,left,5.874990463256836,left,-1.3749923706054688,right
+base,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,USS Pueblo,Potonggang-dong,y,above,above,9.874984741210938,above,0.1250019073486328,above
+base,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,Rail Depot,Mangyongdae,y,above,above,6.999975204467773,above,0.2499980926513672,above
+base,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,University of Foreign Studies,Government office,y,above,above,7.124979019165039,above,-0.12500381469726562,below
+base,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,Dalawi International Stadium,Social Safety City,y,above,above,3.6249942779541016,above,-0.49999046325683594,below
+base,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,New General Satellite Control Center,Government office,y,above,above,4.249996185302734,above,-0.6249923706054688,below
+base,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,Wynyard Woodland Pk Country Pk,University Hospital of North Tees,y,above,above,9.624990463256836,above,0.24999427795410156,above
+base,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,Wynyard Rd,Sandy Ln,x,left,left,4.249988555908203,left,0.125,left
+base,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,Cowpen Bewley Woodland Pk Country Pk,Billingham Rugby Club,y,above,above,10.874998092651367,above,1.5,above
+base,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,Stockton Crematorium,Hardwick,y,above,above,9.99998664855957,above,0.8749942779541016,above
+base,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,Asda Middlesbrough Superstore,Tesco Extra,y,above,above,9.624979019165039,above,0.12500762939453125,above
+base,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,A19,Linthorpe,x,left,left,9.374979019165039,left,-0.12500381469726562,right
+base,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,A1046,CALOR GAS,x,left,left,6.375,left,5.7220458984375e-06,left
+base,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,Teesside Gas Processing Plant,Whitewater energy Viking,y,above,above,-0.49999427795410156,below,-0.875,below
+base,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,Costa Coffee,Wolviston Green,y,above,above,12.624956130981445,above,-0.125,below
+base,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,The Glass House Restaurant,The Gardens Wynyard Hall,x,left,left,12.25,left,-0.375,right
+2023,data/MapEval-DB/Country/China/Map/12_18.jpg,G70,G50,y,above,above,8.999979019165039,above,0.12497711181640625,above
+2023,data/MapEval-DB/Country/China/Map/13_14.jpg,S122,S113,x,right,left,-2.875,right,0.0,tie
+2023,data/MapEval-DB/Country/China/Map/14_12.jpg,Weijialing,Jinyinmiao,y,above,above,7.749990463256836,above,0.0,tie
+2023,data/MapEval-DB/Country/China/Map/14_15.jpg,Jianhe Village,Jianquncun,y,above,above,10.624998092651367,above,-0.2500019073486328,below
+2023,data/MapEval-DB/Country/China/Map/14_38.jpg,S113,S122,x,left,left,11.87498664855957,left,0.1250019073486328,left
+2023,data/MapEval-DB/Country/China/Map/14_90.jpg,Yanzhongzu,Dajiaxia,x,left,left,4.24998664855957,left,0.6250019073486328,left
+2023,data/MapEval-DB/Country/China/Map/15_115.jpg,Liukudi,Xingjiawan,y,above,above,3.624988555908203,above,0.3750038146972656,above
+2023,data/MapEval-DB/Country/China/Map/15_144.jpg,Wangjiazu,Zhoujiawan,x,left,left,5.249994277954102,left,2.5,left
+2023,data/MapEval-DB/Country/China/Map/16_671.jpg,Fuquan Rd,Chukang Rd,y,above,above,5.74998664855957,above,-0.3749980926513672,below
+2023,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,Ch'emoe,Baran-do,x,left,left,7.3749847412109375,left,0.12499618530273438,left
+2023,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,Pyongyang,Chong-dong,y,above,above,5.499988555908203,above,1.9073486328125e-06,above
+2023,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,Potong River,Saneum Station,x,left,left,6.624988555908203,left,-1.4999980926513672,right
+2023,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,USS Pueblo,Potonggang-dong,y,above,above,10.12498664855957,above,0.12499809265136719,above
+2023,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,Rail Depot,Mangyongdae,y,above,above,7.499971389770508,above,0.3749980926513672,above
+2023,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,University of Foreign Studies,Government office,y,above,above,7.624980926513672,above,-1.9073486328125e-06,below
+2023,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,Dalawi International Stadium,Social Safety City,y,above,above,4.499990463256836,above,-0.9999904632568359,below
+2023,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,New General Satellite Control Center,Government office,y,above,above,4.874996185302734,above,-0.37499237060546875,below
+2023,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,Wynyard Woodland Pk Country Pk,University Hospital of North Tees,y,above,above,9.749988555908203,above,0.12499618530273438,above
+2023,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,Wynyard Rd,Sandy Ln,x,left,left,4.874990463256836,left,0.125,left
+2023,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,Cowpen Bewley Woodland Pk Country Pk,Billingham Rugby Club,y,above,above,11.624994277954102,above,1.4999961853027344,above
+2023,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,Stockton Crematorium,Hardwick,y,above,above,9.874982833862305,above,0.6250019073486328,above
+2023,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,Asda Middlesbrough Superstore,Tesco Extra,y,above,above,9.624990463256836,above,-0.12499809265136719,below
+2023,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,A19,Linthorpe,x,left,left,9.749984741210938,left,-1.9073486328125e-06,right
+2023,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,A1046,CALOR GAS,x,left,left,6.624998092651367,left,1.9073486328125e-06,left
+2023,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,Teesside Gas Processing Plant,Whitewater energy Viking,y,above,above,-1.1249923706054688,below,-0.8750019073486328,below
+2023,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,Costa Coffee,Wolviston Green,y,above,above,13.374956130981445,above,0.125,above
+2023,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,The Glass House Restaurant,The Gardens Wynyard Hall,x,left,left,12.374992370605469,left,-0.3749980926513672,right
+2024,data/MapEval-DB/Country/China/Map/12_18.jpg,G70,G50,y,above,above,8.749977111816406,above,-1.1444091796875e-05,below
+2024,data/MapEval-DB/Country/China/Map/13_14.jpg,S122,S113,x,right,left,-3.0000038146972656,right,-0.12499809265136719,right
+2024,data/MapEval-DB/Country/China/Map/14_12.jpg,Weijialing,Jinyinmiao,y,above,above,8.124990463256836,above,-0.12499427795410156,below
+2024,data/MapEval-DB/Country/China/Map/14_15.jpg,Jianhe Village,Jianquncun,y,above,above,10.875001907348633,above,-0.3749980926513672,below
+2024,data/MapEval-DB/Country/China/Map/14_38.jpg,S113,S122,x,left,left,11.499984741210938,left,9.5367431640625e-06,left
+2024,data/MapEval-DB/Country/China/Map/14_90.jpg,Yanzhongzu,Dajiaxia,x,left,left,3.9999847412109375,left,0.6249961853027344,left
+2024,data/MapEval-DB/Country/China/Map/15_115.jpg,Liukudi,Xingjiawan,y,above,above,3.3749847412109375,above,9.5367431640625e-06,above
+2024,data/MapEval-DB/Country/China/Map/15_144.jpg,Wangjiazu,Zhoujiawan,x,left,left,5.374988555908203,left,2.874998092651367,left
+2024,data/MapEval-DB/Country/China/Map/16_671.jpg,Fuquan Rd,Chukang Rd,y,above,above,5.37498664855957,above,-0.7499942779541016,below
+2024,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,Ch'emoe,Baran-do,x,left,left,7.37498664855957,left,-5.7220458984375e-06,right
+2024,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,Pyongyang,Chong-dong,y,above,above,4.874994277954102,above,0.12499809265136719,above
+2024,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,Potong River,Saneum Station,x,left,left,6.374994277954102,left,-1.4999961853027344,right
+2024,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,USS Pueblo,Potonggang-dong,y,above,above,9.74998664855957,above,0.12499809265136719,above
+2024,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,Rail Depot,Mangyongdae,y,above,above,7.124977111816406,above,0.3750019073486328,above
+2024,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,University of Foreign Studies,Government office,y,above,above,7.49998664855957,above,-0.12499427795410156,below
+2024,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,Dalawi International Stadium,Social Safety City,y,above,above,3.8749961853027344,above,-0.7499961853027344,below
+2024,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,New General Satellite Control Center,Government office,y,above,above,4.124996185302734,above,-0.375,below
+2024,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,Wynyard Woodland Pk Country Pk,University Hospital of North Tees,y,above,above,9.374988555908203,above,0.2499828338623047,above
+2024,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,Wynyard Rd,Sandy Ln,x,left,left,4.874990463256836,left,0.3750019073486328,left
+2024,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,Cowpen Bewley Woodland Pk Country Pk,Billingham Rugby Club,y,above,above,11.374982833862305,above,1.5000019073486328,above
+2024,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,Stockton Crematorium,Hardwick,y,above,above,9.749980926513672,above,0.5,above
+2024,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,Asda Middlesbrough Superstore,Tesco Extra,y,above,above,9.374982833862305,above,3.814697265625e-06,above
+2024,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,A19,Linthorpe,x,left,left,9.499982833862305,left,0.0,tie
+2024,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,A1046,CALOR GAS,x,left,left,6.124998092651367,left,0.24999427795410156,left
+2024,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,Teesside Gas Processing Plant,Whitewater energy Viking,y,above,above,-0.8749923706054688,below,-0.7500019073486328,below
+2024,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,Costa Coffee,Wolviston Green,y,above,above,12.624959945678711,above,0.12498855590820312,above
+2024,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,The Glass House Restaurant,The Gardens Wynyard Hall,x,left,left,12.124992370605469,left,-0.49999427795410156,right
+2025,data/MapEval-DB/Country/China/Map/12_18.jpg,G70,G50,y,above,above,8.499979019165039,above,-0.12500953674316406,below
+2025,data/MapEval-DB/Country/China/Map/13_14.jpg,S122,S113,x,right,left,-2.750001907348633,right,0.125,left
+2025,data/MapEval-DB/Country/China/Map/14_12.jpg,Weijialing,Jinyinmiao,y,above,above,7.999988555908203,above,0.12499618530273438,above
+2025,data/MapEval-DB/Country/China/Map/14_15.jpg,Jianhe Village,Jianquncun,y,above,above,10.749996185302734,above,-0.2500019073486328,below
+2025,data/MapEval-DB/Country/China/Map/14_38.jpg,S113,S122,x,left,left,10.999988555908203,left,5.7220458984375e-06,left
+2025,data/MapEval-DB/Country/China/Map/14_90.jpg,Yanzhongzu,Dajiaxia,x,left,left,4.1249847412109375,left,0.4999980926513672,left
+2025,data/MapEval-DB/Country/China/Map/15_115.jpg,Liukudi,Xingjiawan,y,above,above,3.1249847412109375,above,0.12500762939453125,above
+2025,data/MapEval-DB/Country/China/Map/15_144.jpg,Wangjiazu,Zhoujiawan,x,left,left,4.999992370605469,left,2.624998092651367,left
+2025,data/MapEval-DB/Country/China/Map/16_671.jpg,Fuquan Rd,Chukang Rd,y,above,above,5.3749847412109375,above,-0.3749980926513672,below
+2025,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,Ch'emoe,Baran-do,x,left,left,7.3749847412109375,left,0.24999046325683594,left
+2025,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,Pyongyang,Chong-dong,y,above,above,5.249990463256836,above,-0.12499809265136719,below
+2025,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,Potong River,Saneum Station,x,left,left,6.249992370605469,left,-1.3749980926513672,right
+2025,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,USS Pueblo,Potonggang-dong,y,above,above,9.74998664855957,above,0.375,above
+2025,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,Rail Depot,Mangyongdae,y,above,above,7.624973297119141,above,0.12500572204589844,above
+2025,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,University of Foreign Studies,Government office,y,above,above,7.624977111816406,above,-0.12499618530273438,below
+2025,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,Dalawi International Stadium,Social Safety City,y,above,above,4.374988555908203,above,-0.7499923706054688,below
+2025,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,New General Satellite Control Center,Government office,y,above,above,4.499996185302734,above,-0.2499980926513672,below
+2025,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,Wynyard Woodland Pk Country Pk,University Hospital of North Tees,y,above,above,9.624990463256836,above,-1.1444091796875e-05,below
+2025,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,Wynyard Rd,Sandy Ln,x,left,left,4.749992370605469,left,0.3749961853027344,left
+2025,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,Cowpen Bewley Woodland Pk Country Pk,Billingham Rugby Club,y,above,above,10.999992370605469,above,1.1250057220458984,above
+2025,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,Stockton Crematorium,Hardwick,y,above,above,9.999984741210938,above,0.625,above
+2025,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,Asda Middlesbrough Superstore,Tesco Extra,y,above,above,9.499982833862305,above,1.9073486328125e-06,above
+2025,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,A19,Linthorpe,x,left,left,9.499982833862305,left,-0.2499980926513672,right
+2025,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,A1046,CALOR GAS,x,left,left,6.62498664855957,left,-0.12499427795410156,right
+2025,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,Teesside Gas Processing Plant,Whitewater energy Viking,y,above,above,-0.9999885559082031,below,-0.8750038146972656,below
+2025,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,Costa Coffee,Wolviston Green,y,above,above,12.999946594238281,above,0.12500381469726562,above
+2025,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,The Glass House Restaurant,The Gardens Wynyard Hall,x,left,left,11.749998092651367,left,-0.12499809265136719,right
