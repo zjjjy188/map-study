@@ -1,0 +1,31 @@
+region,image,file_sha256,rgb_sha256,train_file,train_rgb,db_file,db_rgb,qa_file,qa_rgb,duplicate,day15,eligible
+China,data/MapEval-DB/Country/China/Map/12_16.jpg,517481c34147cde3968280d32413c0f0a38627e97a3c9772142a3e5b7fe4253d,1b3ede29e47bbbde83efb79fcc49a7ba800ec6412ae5ccd22864e1b5580e9881,0,0,0,0,0,0,0,1,0
+China,data/MapEval-DB/Country/China/Map/12_18.jpg,f8a93686ffee8d020645d542f41c9993c3614c67357d12c0dc8afd5a23778426,713c312f89c40255a7cbb1f77d9e9fcbec75b15be223752469bb83124dfc2008,0,0,0,0,0,0,0,0,1
+China,data/MapEval-DB/Country/China/Map/13_14.jpg,59ff5add131b593a0efbfb836de6a32feab471fb6ea90fabce36f666f56d9b1f,4aca890fb7905741e4c2398e6fa7ae0506c099ea3535cdbd2336cfa85cf12fcc,0,0,0,0,0,0,0,0,1
+China,data/MapEval-DB/Country/China/Map/14_12.jpg,5d0222e9d5b2f0fb43d7e726f14de3e545148292d664285682038884b2fdd41f,972b7a93a0cc6c7b55e1f53e4587be326fe1480d1e90c05ad978a90306713c1f,0,0,0,0,0,0,0,0,1
+China,data/MapEval-DB/Country/China/Map/14_15.jpg,145f62c961ddcb10913fbff3e8b9eac7a83b6851b5d31524fd2543521bc636bf,1330e5eb8f0342b39a2f25b08ca5375c8b4a1d62f8f3ee8ea357f19ec6525a6d,0,0,0,0,0,0,0,0,1
+China,data/MapEval-DB/Country/China/Map/14_38.jpg,f9c7cabf5785068381ccc78f820377c5dd716fd13a8ac70d612ee7865620832b,385e703a07321687ae12be9979254a215b47599c8d0f73b510cc1a73166c28cc,0,0,0,0,0,0,0,0,1
+China,data/MapEval-DB/Country/China/Map/14_90.jpg,5c90355074524466e60e165667fb1edd60a99ffb332aee4bb07c96a500e7b119,d0f63f052a9758bbb645a26313d53bb4202ee03e21b4236798b7ffd78c864fcf,0,0,0,0,0,0,0,0,1
+China,data/MapEval-DB/Country/China/Map/15_115.jpg,33b5ef902cc354e8a0bc23e5790e5a38d8a43ef845daf5ac601bc8508730768e,4b318451109cd5b28f46f13719a940ac12c644e36b8a9f20cad15402680c6fca,0,0,0,0,0,0,0,0,1
+China,data/MapEval-DB/Country/China/Map/15_144.jpg,367a77d508df5620a13d2e9a4eca721202eb5104e1cd4ecfb9693a7cdf510461,ca8fc7a2c55fe68281b60fc87b03fde6ae1490ece6db6aaed72ca511170e5084,0,0,0,0,0,0,0,0,1
+China,data/MapEval-DB/Country/China/Map/16_671.jpg,d64622224e9beaa0faed2239c63eb964a235907a391742b933ddcb2f89006185,05b454950b7a65d21f9f062baad660de88615a2fcccc90d21209b64ef5d54d55,0,0,0,0,0,0,0,0,1
+North Korea,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,d1184559c76ad000d081b09d77df3822e4bbf1fd389050e0e7161b23c06dea19,d0f6ef90dc7ee31a3df7afdfadfc57464fb600c861a5a01cd66a0eef8ab974ba,0,0,0,0,0,0,0,0,1
+North Korea,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,5760c49d1a402edb4c30d00592075241e43bc05b43772f30c968bc97174dd74f,d857fa0e600ef14695a222ea01a6fbb03613b58d53f002d424981a1e0a85d52c,0,0,0,0,0,0,0,0,1
+North Korea,data/MapEval-DB/Country/North Korea/Map/12_12.jpg,bf1cbd436ec0fa87efb8d8511678e67e32c65333aa957fbf33adac1de32a2fa6,23c729e3b0263693119fc68da52585b84285478a14631eb6180f297c2d3d4a79,0,0,0,0,0,0,0,0,1
+North Korea,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,56b715aca562d5aad3d6aa096512f3c4fbe5c531adda97b80a918842fe22b213,f3ee5d0e312ab58b87e435428a32db6ce23e43dddacaaf0d9d86cda67b236f82,0,0,0,0,0,0,0,0,1
+North Korea,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,ab3449f04fe54a15301c65e14bd64bd2cc202259fa9453447b89ca6db0f809ef,681ad53aeb92b06816aeca6f6c64afc3ec3f5609276b7d08406d2dd3b0a78a7b,0,0,0,0,0,0,0,0,1
+North Korea,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,3b88b736080d6c3db148ff785bfd6a331d5fc98f1a790450075437d0359c2873,02e8d33c6f8b267980b463266af361dd8cf819325f57c47928546d0b0cf93496,0,0,0,0,0,0,0,0,1
+North Korea,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,2794bf5fbad0f0b6bac36e5161edbe54f68ed589147f6a28a145a5822db3916a,ec143fddfdf1f62058e256d666782a2b95b8ac2bfd5a16e6809b0302c1cb0e80,0,0,0,0,0,0,0,0,1
+North Korea,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,d4376fb7e24143ac9998f071c75b18f63941a68b0b94bb997c8ed1b4151d6ef1,e1b5c9b4b88ca77d024a7ff0353b29ec22a02763c2b89eb173ee317046ee2aed,0,0,0,0,0,0,0,0,1
+North Korea,data/MapEval-DB/Country/North Korea/Map/16_164.jpg,188694bec079966ca1868d1d47736020b366ce2d8a2fc950e199aa5e50b89843,3acd8c2c8fcb6327f08e21f12f51f05f926d6724ac6e1e434e4f307ffb2f3eaf,0,0,0,0,0,0,0,0,1
+North Korea,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,fce27e7c4199834923e9400a9fbd7af83e57511061e40ede0d815bca27c654fe,15edd4f1ede4d30a513858e64df4cd8c3bce63541cc38d77c343997c91acfceb,0,0,0,0,0,0,0,0,1
+United Kingdom,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,5945c3f91bef8f9835716d74380a18e0cf81f944a780951b1a0d4767ae52df24,01f70dca37210e1661e311b7f87e82aae90217ff58bfc962bb0370bb1fde552d,0,0,0,0,0,0,0,0,1
+United Kingdom,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,a2682caacf875f8e3f27db324f85e23882ed324694955e73edd84db412a2e6cb,48946a92dcfd9f6ea3684f1ad483b9dfe06d1da0049b8fd11f1f28b85cdeaa48,0,0,0,0,0,0,0,0,1
+United Kingdom,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,1c0c34ef2465e78b3424bbb873460574a285af2008b69523efb3cb77a7693799,b86ee18aa838dcbb4c7ee6e7949a647c3a69feef21ecc189334b4ec6ed172a76,0,0,0,0,0,0,0,0,1
+United Kingdom,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,cc83c13f7736cfa0951f43bce7fda8597937f82bab8ad7eb2fe6547ac285ee10,97f5530d3c091bd545c1612409625f27d9d0518dfac4f72d78751297189075ca,0,0,0,0,0,0,0,0,1
+United Kingdom,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,21b45c25bebe71eab3bd4bb3277945ce928c9e14c4f65ddddf71b09cd64c95a4,696e12f7cd7db19e87509d2d4ccad14210561dd0a0df2872e63d3bab1c8ae5f6,0,0,0,0,0,0,0,0,1
+United Kingdom,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,51285edd76913b19ce93b8c48532afe716e68b9889856e653b5ca0fed628730b,5b7f0ce6ffbcafb37093275ef3bf5ad8083cbc27f32150eb94ee0389d7211b39,0,0,0,0,0,0,0,0,1
+United Kingdom,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,423059145fd8004868008e5f60ae83c5bc86922054bdc33d9f0cdf45831ae255,5c51a2f4d77b14a4d84188e9ea9bc7430b91dbf643be94b764135486d59d6302,0,0,0,0,0,0,0,0,1
+United Kingdom,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,647e68bd41357f6b39e1880d44b9c1f0c2454c0e43b71c950f7b6829af48b3ea,6e59c9dd1137ce1ab39b92b485f713a0feb92e48022c745149b8506219913008,0,0,0,0,0,0,0,0,1
+United Kingdom,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,eaed7646b9a2572ddf1822f9c011889d22fcc31528e537aec6472e49c7d390ef,72fb102b5c6629c7a53ba89a6ade69cd7135b8de9045eafaa3577e3377ab1c6d,0,0,0,0,0,0,0,0,1
+United Kingdom,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,a7a32b5ada501d863d94cfed759edbf3044f99139dfbc7f1d4566de876b420b2,05b0ceca2a84a8087c8c3bbb0b2171d32ac28739fd15b66d76ec7302b25b0dc3,0,0,0,0,0,0,0,0,1
