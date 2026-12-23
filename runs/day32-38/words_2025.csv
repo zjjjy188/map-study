@@ -1,0 +1,325 @@
+task,image,pair,swap,matched,answer,predicted,margin,top_token
+label,data/MapEval-DB/Country/China/Map/12_18.jpg,0,0,1,yes,yes,4.375003814697266,yes
+label,data/MapEval-DB/Country/China/Map/12_18.jpg,0,0,0,no,no,-2.6249752044677734,no
+direction,data/MapEval-DB/Country/China/Map/12_18.jpg,0,0,1,above,above,0.6325759887695312,above
+direction,data/MapEval-DB/Country/China/Map/12_18.jpg,0,0,0,NA,above,0.5138263702392578,above
+direction,data/MapEval-DB/Country/China/Map/12_18.jpg,0,1,1,above,below,-2.6135292053222656,below
+direction,data/MapEval-DB/Country/China/Map/12_18.jpg,0,1,0,NA,below,-2.361604690551758,below
+label,data/MapEval-DB/Country/China/Map/12_18.jpg,1,0,1,yes,no,-1.1249942779541016,no
+label,data/MapEval-DB/Country/China/Map/12_18.jpg,1,0,0,no,no,-2.2499732971191406,no
+direction,data/MapEval-DB/Country/China/Map/12_18.jpg,1,0,1,below,above,0.25815773010253906,above
+direction,data/MapEval-DB/Country/China/Map/12_18.jpg,1,0,0,NA,above,0.6383953094482422,above
+direction,data/MapEval-DB/Country/China/Map/12_18.jpg,1,1,1,below,below,-2.60986328125,below
+direction,data/MapEval-DB/Country/China/Map/12_18.jpg,1,1,0,NA,below,-2.236604690551758,below
+label,data/MapEval-DB/Country/China/Map/13_14.jpg,0,0,1,yes,yes,4.125003814697266,yes
+label,data/MapEval-DB/Country/China/Map/13_14.jpg,0,0,0,no,no,-1.624990463256836,no
+direction,data/MapEval-DB/Country/China/Map/13_14.jpg,0,0,1,right,left,2.1253108978271484,left
+direction,data/MapEval-DB/Country/China/Map/13_14.jpg,0,0,0,NA,left,1.750101089477539,left
+direction,data/MapEval-DB/Country/China/Map/13_14.jpg,0,1,1,right,right,-1.1248512268066406,right
+direction,data/MapEval-DB/Country/China/Map/13_14.jpg,0,1,0,NA,right,-0.9998855590820312,right
+label,data/MapEval-DB/Country/China/Map/13_14.jpg,1,0,1,yes,yes,2.1250076293945312,yes
+label,data/MapEval-DB/Country/China/Map/13_14.jpg,1,0,0,no,no,-1.124990463256836,no
+direction,data/MapEval-DB/Country/China/Map/13_14.jpg,1,0,1,left,left,1.6253108978271484,left
+direction,data/MapEval-DB/Country/China/Map/13_14.jpg,1,0,0,NA,left,2.0001964569091797,left
+direction,data/MapEval-DB/Country/China/Map/13_14.jpg,1,1,1,left,right,-0.6247844696044922,right
+direction,data/MapEval-DB/Country/China/Map/13_14.jpg,1,1,0,NA,right,-0.9998779296875,right
+label,data/MapEval-DB/Country/China/Map/14_12.jpg,0,0,1,yes,yes,4.500001907348633,yes
+label,data/MapEval-DB/Country/China/Map/14_12.jpg,0,0,0,no,no,-0.37497520446777344,no
+direction,data/MapEval-DB/Country/China/Map/14_12.jpg,0,0,1,above,above,1.134246826171875,above
+direction,data/MapEval-DB/Country/China/Map/14_12.jpg,0,0,0,NA,above,1.1387901306152344,above
+direction,data/MapEval-DB/Country/China/Map/14_12.jpg,0,1,1,above,below,-4.356988906860352,below
+direction,data/MapEval-DB/Country/China/Map/14_12.jpg,0,1,0,NA,below,-4.158664703369141,below
+label,data/MapEval-DB/Country/China/Map/14_12.jpg,1,0,1,yes,yes,2.875001907348633,yes
+label,data/MapEval-DB/Country/China/Map/14_12.jpg,1,0,0,no,no,-0.7499809265136719,no
+direction,data/MapEval-DB/Country/China/Map/14_12.jpg,1,0,1,below,below,-0.6103687286376953,below
+direction,data/MapEval-DB/Country/China/Map/14_12.jpg,1,0,0,NA,above,1.2655868530273438,above
+direction,data/MapEval-DB/Country/China/Map/14_12.jpg,1,1,1,below,below,-4.465576171875,below
+direction,data/MapEval-DB/Country/China/Map/14_12.jpg,1,1,0,NA,below,-4.150768280029297,below
+label,data/MapEval-DB/Country/China/Map/14_15.jpg,0,0,1,yes,yes,7.875,yes
+label,data/MapEval-DB/Country/China/Map/14_15.jpg,0,0,0,no,no,-0.4999866485595703,no
+direction,data/MapEval-DB/Country/China/Map/14_15.jpg,0,0,1,above,above,2.2619571685791016,above
+direction,data/MapEval-DB/Country/China/Map/14_15.jpg,0,0,0,NA,above,1.014078140258789,above
+direction,data/MapEval-DB/Country/China/Map/14_15.jpg,0,1,1,above,below,-4.482767105102539,below
+direction,data/MapEval-DB/Country/China/Map/14_15.jpg,0,1,0,NA,below,-3.725269317626953,below
+label,data/MapEval-DB/Country/China/Map/14_15.jpg,1,0,1,yes,yes,3.0000038146972656,yes
+label,data/MapEval-DB/Country/China/Map/14_15.jpg,1,0,0,no,no,-0.9999828338623047,no
+direction,data/MapEval-DB/Country/China/Map/14_15.jpg,1,0,1,below,below,-0.3628578186035156,below
+direction,data/MapEval-DB/Country/China/Map/14_15.jpg,1,0,0,NA,above,0.7604656219482422,above
+direction,data/MapEval-DB/Country/China/Map/14_15.jpg,1,1,1,below,below,-3.859375,below
+direction,data/MapEval-DB/Country/China/Map/14_15.jpg,1,1,0,NA,below,-3.980846405029297,below
+label,data/MapEval-DB/Country/China/Map/14_38.jpg,0,0,1,yes,yes,3.0000076293945312,yes
+label,data/MapEval-DB/Country/China/Map/14_38.jpg,0,0,0,no,no,-0.8749675750732422,no
+direction,data/MapEval-DB/Country/China/Map/14_38.jpg,0,0,1,left,left,2.7504806518554688,left
+direction,data/MapEval-DB/Country/China/Map/14_38.jpg,0,0,0,NA,left,1.7503643035888672,left
+direction,data/MapEval-DB/Country/China/Map/14_38.jpg,0,1,1,left,right,-0.9997062683105469,right
+direction,data/MapEval-DB/Country/China/Map/14_38.jpg,0,1,0,NA,right,-0.8748245239257812,right
+label,data/MapEval-DB/Country/China/Map/14_38.jpg,1,0,1,yes,yes,4.125003814697266,yes
+label,data/MapEval-DB/Country/China/Map/14_38.jpg,1,0,0,no,no,-1.1249656677246094,no
+direction,data/MapEval-DB/Country/China/Map/14_38.jpg,1,0,1,right,left,1.7504196166992188,left
+direction,data/MapEval-DB/Country/China/Map/14_38.jpg,1,0,0,NA,left,1.625244140625,left
+direction,data/MapEval-DB/Country/China/Map/14_38.jpg,1,1,1,right,right,-0.3746662139892578,right
+direction,data/MapEval-DB/Country/China/Map/14_38.jpg,1,1,0,NA,right,-0.8747406005859375,right
+label,data/MapEval-DB/Country/China/Map/14_90.jpg,0,0,1,yes,yes,1.8750019073486328,yes
+label,data/MapEval-DB/Country/China/Map/14_90.jpg,0,0,0,no,no,-0.6249904632568359,no
+direction,data/MapEval-DB/Country/China/Map/14_90.jpg,0,0,1,left,left,1.000244140625,left
+direction,data/MapEval-DB/Country/China/Map/14_90.jpg,0,0,0,NA,left,1.2503662109375,left
+direction,data/MapEval-DB/Country/China/Map/14_90.jpg,0,1,1,left,right,-0.7499122619628906,right
+direction,data/MapEval-DB/Country/China/Map/14_90.jpg,0,1,0,NA,right,-0.9997978210449219,right
+label,data/MapEval-DB/Country/China/Map/14_90.jpg,1,0,1,yes,yes,2.5,yes
+label,data/MapEval-DB/Country/China/Map/14_90.jpg,1,0,0,no,yes,3.814697265625e-06,no
+direction,data/MapEval-DB/Country/China/Map/14_90.jpg,1,0,1,right,left,1.3752269744873047,left
+direction,data/MapEval-DB/Country/China/Map/14_90.jpg,1,0,0,NA,left,1.5003528594970703,left
+direction,data/MapEval-DB/Country/China/Map/14_90.jpg,1,1,1,right,right,-0.9997997283935547,right
+direction,data/MapEval-DB/Country/China/Map/14_90.jpg,1,1,0,NA,right,-1.1247997283935547,right
+label,data/MapEval-DB/Country/China/Map/15_115.jpg,0,0,1,yes,yes,4.250003814697266,yes
+label,data/MapEval-DB/Country/China/Map/15_115.jpg,0,0,0,no,no,-0.6249885559082031,no
+direction,data/MapEval-DB/Country/China/Map/15_115.jpg,0,0,1,above,above,2.3915443420410156,above
+direction,data/MapEval-DB/Country/China/Map/15_115.jpg,0,0,0,NA,above,0.6401500701904297,above
+direction,data/MapEval-DB/Country/China/Map/15_115.jpg,0,1,1,above,below,-4.095602035522461,below
+direction,data/MapEval-DB/Country/China/Map/15_115.jpg,0,1,0,NA,below,-4.348978042602539,below
+label,data/MapEval-DB/Country/China/Map/15_115.jpg,1,0,1,yes,yes,3.3750057220458984,yes
+label,data/MapEval-DB/Country/China/Map/15_115.jpg,1,0,0,no,no,-0.2499828338623047,no
+direction,data/MapEval-DB/Country/China/Map/15_115.jpg,1,0,1,below,above,0.13848876953125,above
+direction,data/MapEval-DB/Country/China/Map/15_115.jpg,1,0,0,NA,above,0.8988895416259766,above
+direction,data/MapEval-DB/Country/China/Map/15_115.jpg,1,1,1,below,below,-2.6050052642822266,below
+direction,data/MapEval-DB/Country/China/Map/15_115.jpg,1,1,0,NA,below,-4.079067230224609,below
+label,data/MapEval-DB/Country/China/Map/15_144.jpg,0,0,1,yes,yes,2.8750076293945312,yes
+label,data/MapEval-DB/Country/China/Map/15_144.jpg,0,0,0,no,no,-0.24999237060546875,no
+direction,data/MapEval-DB/Country/China/Map/15_144.jpg,0,0,1,left,left,1.3754234313964844,left
+direction,data/MapEval-DB/Country/China/Map/15_144.jpg,0,0,0,NA,left,2.1251792907714844,left
+direction,data/MapEval-DB/Country/China/Map/15_144.jpg,0,1,1,left,right,-0.9998493194580078,right
+direction,data/MapEval-DB/Country/China/Map/15_144.jpg,0,1,0,NA,right,-0.625,right
+label,data/MapEval-DB/Country/China/Map/15_144.jpg,1,0,1,yes,yes,4.750003814697266,yes
+label,data/MapEval-DB/Country/China/Map/15_144.jpg,1,0,0,no,no,-0.24999237060546875,no
+direction,data/MapEval-DB/Country/China/Map/15_144.jpg,1,0,1,right,left,2.500478744506836,left
+direction,data/MapEval-DB/Country/China/Map/15_144.jpg,1,0,0,NA,left,2.374948501586914,left
+direction,data/MapEval-DB/Country/China/Map/15_144.jpg,1,1,1,right,right,-1.6245498657226562,right
+direction,data/MapEval-DB/Country/China/Map/15_144.jpg,1,1,0,NA,right,-0.6250495910644531,right
+label,data/MapEval-DB/Country/China/Map/16_671.jpg,0,0,1,yes,yes,5.750001907348633,yes
+label,data/MapEval-DB/Country/China/Map/16_671.jpg,0,0,0,no,yes,0.6250057220458984,yes
+direction,data/MapEval-DB/Country/China/Map/16_671.jpg,0,0,1,above,above,1.6419353485107422,above
+direction,data/MapEval-DB/Country/China/Map/16_671.jpg,0,0,0,NA,above,0.2603321075439453,above
+direction,data/MapEval-DB/Country/China/Map/16_671.jpg,0,1,1,above,below,-3.9749679565429688,below
+direction,data/MapEval-DB/Country/China/Map/16_671.jpg,0,1,0,NA,below,-3.735309600830078,below
+label,data/MapEval-DB/Country/China/Map/16_671.jpg,1,0,1,yes,yes,1.6250114440917969,yes
+label,data/MapEval-DB/Country/China/Map/16_671.jpg,1,0,0,no,yes,5.7220458984375e-06,no
+direction,data/MapEval-DB/Country/China/Map/16_671.jpg,1,0,1,below,below,-0.2361736297607422,below
+direction,data/MapEval-DB/Country/China/Map/16_671.jpg,1,0,0,NA,above,0.2591285705566406,above
+direction,data/MapEval-DB/Country/China/Map/16_671.jpg,1,1,1,below,below,-3.109457015991211,below
+direction,data/MapEval-DB/Country/China/Map/16_671.jpg,1,1,0,NA,below,-3.739673614501953,below
+label,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,0,0,1,yes,yes,1.2500019073486328,yes
+label,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,0,0,0,no,no,-1.7499752044677734,no
+direction,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,0,0,1,left,left,2.1253108978271484,left
+direction,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,0,0,0,NA,left,2.501218795776367,left
+direction,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,0,1,1,left,right,-1.0001163482666016,right
+direction,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,0,1,0,NA,right,-1.2497539520263672,right
+label,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,1,0,1,yes,yes,2.625001907348633,yes
+label,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,1,0,0,no,no,-0.7499809265136719,no
+direction,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,1,0,1,right,left,1.6251392364501953,left
+direction,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,1,0,0,NA,left,2.5006141662597656,left
+direction,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,1,1,1,right,right,-1.250396728515625,right
+direction,data/MapEval-DB/Country/North Korea/Map/10_1.jpg,1,1,0,NA,right,-0.9996280670166016,right
+label,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,0,0,1,yes,yes,2.6250076293945312,yes
+label,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,0,0,0,no,no,-0.8749885559082031,no
+direction,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,0,0,1,above,above,1.1488780975341797,above
+direction,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,0,0,0,NA,above,1.0238780975341797,above
+direction,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,0,1,1,above,below,-3.3248748779296875,below
+direction,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,0,1,0,NA,below,-5.054544448852539,below
+label,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,1,0,1,yes,yes,0.6250019073486328,yes
+label,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,1,0,0,no,yes,0.5000114440917969,yes
+direction,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,1,0,1,below,above,0.27368927001953125,above
+direction,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,1,0,0,NA,above,1.0279293060302734,above
+direction,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,1,1,1,below,below,-4.0748748779296875,below
+direction,data/MapEval-DB/Country/North Korea/Map/11_3.jpg,1,1,0,NA,below,-5.562360763549805,below
+label,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,0,0,1,yes,yes,3.375011444091797,yes
+label,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,0,0,0,no,no,-1.7499942779541016,no
+direction,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,0,0,1,left,left,1.8754997253417969,left
+direction,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,0,0,0,NA,left,2.3751354217529297,left
+direction,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,0,1,1,left,right,-0.8749446868896484,right
+direction,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,0,1,0,NA,right,-0.9999103546142578,right
+label,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,1,0,1,yes,yes,4.625003814697266,yes
+label,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,1,0,0,no,yes,1.2500057220458984,yes
+direction,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,1,0,1,right,left,1.5005664825439453,left
+direction,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,1,0,0,NA,left,1.6252460479736328,left
+direction,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,1,1,1,right,right,-1.249786376953125,right
+direction,data/MapEval-DB/Country/North Korea/Map/13_2.jpg,1,1,0,NA,right,-0.9998569488525391,right
+label,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,0,0,1,yes,yes,2.625001907348633,yes
+label,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,0,0,0,no,no,-1.6249885559082031,no
+direction,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,0,0,1,above,above,1.8819503784179688,above
+direction,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,0,0,0,NA,above,1.3892326354980469,above
+direction,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,0,1,1,above,below,-4.853742599487305,below
+direction,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,0,1,0,NA,below,-5.021905899047852,below
+label,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,1,0,1,yes,yes,3.2500038146972656,yes
+label,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,1,0,0,no,no,-0.7499885559082031,no
+direction,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,1,0,1,below,above,0.3860034942626953,above
+direction,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,1,0,0,NA,above,0.7682056427001953,above
+direction,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,1,1,1,below,below,-3.980640411376953,below
+direction,data/MapEval-DB/Country/North Korea/Map/14_52.jpg,1,1,0,NA,below,-4.270929336547852,below
+label,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,0,0,1,yes,yes,4.250007629394531,yes
+label,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,0,0,0,no,no,-0.9999885559082031,no
+direction,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,0,0,1,above,above,1.7747306823730469,above
+direction,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,0,0,0,NA,above,0.39025306701660156,above
+direction,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,0,1,1,above,below,-3.8256053924560547,below
+direction,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,0,1,0,NA,below,-2.7283859252929688,below
+label,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,1,0,1,yes,yes,1.0000019073486328,yes
+label,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,1,0,0,no,no,-0.7499942779541016,no
+direction,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,1,0,1,below,above,1.320455551147461,above
+direction,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,1,0,0,NA,above,0.6593399047851562,above
+direction,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,1,1,1,below,below,-4.38277530670166,below
+direction,data/MapEval-DB/Country/North Korea/Map/14_69.jpg,1,1,0,NA,below,-3.827016830444336,below
+label,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,0,0,1,yes,yes,3.625011444091797,yes
+label,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,0,0,0,no,no,-2.249988555908203,no
+direction,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,0,0,1,above,above,3.0186939239501953,above
+direction,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,0,0,0,NA,above,0.40755271911621094,above
+direction,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,0,1,1,above,below,-4.202314376831055,below
+direction,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,0,1,0,NA,below,-3.1947059631347656,below
+label,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,1,0,1,yes,yes,4.125001907348633,yes
+label,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,1,0,0,no,no,-1.9999713897705078,no
+direction,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,1,0,1,below,above,0.013790130615234375,below
+direction,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,1,0,0,NA,above,0.02484893798828125,below
+direction,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,1,1,1,below,below,-2.9612770080566406,below
+direction,data/MapEval-DB/Country/North Korea/Map/15_109.jpg,1,1,0,NA,below,-2.8393325805664062,below
+label,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,0,0,1,yes,yes,6.500003814697266,yes
+label,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,0,0,0,no,no,-0.9999828338623047,no
+direction,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,0,0,1,above,above,2.1339950561523438,above
+direction,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,0,0,0,NA,above,1.1468887329101562,above
+direction,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,0,1,1,above,below,-4.359767913818359,below
+direction,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,0,1,0,NA,below,-2.9612770080566406,below
+label,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,1,0,1,yes,yes,3.875,yes
+label,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,1,0,0,no,no,-0.6249752044677734,no
+direction,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,1,0,1,below,below,-0.36545562744140625,below
+direction,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,1,0,0,NA,above,0.8937034606933594,above
+direction,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,1,1,1,below,below,-4.602855682373047,below
+direction,data/MapEval-DB/Country/North Korea/Map/15_65.jpg,1,1,0,NA,below,-3.7112770080566406,below
+label,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,0,0,1,yes,yes,5.125,yes
+label,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,0,0,0,no,no,-1.9999923706054688,no
+direction,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,0,0,1,above,above,1.63470458984375,above
+direction,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,0,0,0,NA,above,0.6309776306152344,above
+direction,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,0,1,1,above,below,-3.9787425994873047,below
+direction,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,0,1,0,NA,below,-3.362560272216797,below
+label,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,1,0,1,yes,yes,4.125003814697266,yes
+label,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,1,0,0,no,no,-1.124990463256836,no
+direction,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,1,0,1,below,above,0.007890701293945312,below
+direction,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,1,0,0,NA,above,0.5089111328125,above
+direction,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,1,1,1,below,below,-2.858470916748047,below
+direction,data/MapEval-DB/Country/North Korea/Map/16_614.jpg,1,1,0,NA,below,-3.6120834350585938,below
+label,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,0,0,1,yes,yes,2.2500057220458984,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,0,0,0,no,no,-1.9999866485595703,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,0,0,1,above,above,1.5069503784179688,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,0,0,0,NA,above,0.2564277648925781,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,0,1,1,above,below,-3.4833812713623047,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,0,1,0,NA,below,-2.6120643615722656,below
+label,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,1,0,1,yes,yes,3.875001907348633,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,1,0,0,no,no,-2.6249961853027344,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,1,0,1,below,above,0.0054779052734375,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,1,0,0,NA,above,0.5057621002197266,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,1,1,1,below,below,-1.4834556579589844,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,1,1,0,NA,below,-2.73651123046875,below
+label,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,0,0,1,yes,yes,3.6250076293945312,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,0,0,0,no,no,-0.7499961853027344,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,0,0,1,left,left,1.1254405975341797,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,0,0,0,NA,left,2.1254425048828125,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,0,1,1,left,right,-0.4998340606689453,right
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,0,1,0,NA,right,-1.1246109008789062,right
+label,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,1,0,1,yes,yes,3.2500038146972656,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,1,0,0,no,no,-1.3749923706054688,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,1,0,1,right,left,1.6259136199951172,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,1,0,0,NA,left,2.125368118286133,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,1,1,1,right,right,-0.8745155334472656,right
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,1,1,0,NA,right,-0.9998989105224609,right
+label,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,0,0,1,yes,yes,3.000009536743164,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,0,0,0,no,no,-1.7499942779541016,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,0,0,1,above,above,1.6383953094482422,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,0,0,0,NA,above,1.2660980224609375,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,0,1,1,above,below,-3.2249679565429688,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,0,1,0,NA,below,-4.095571517944336,below
+label,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,1,0,1,yes,yes,4.500017166137695,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,1,0,0,no,no,-2.9999961853027344,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,1,0,1,below,above,0.1383953094482422,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,1,0,0,NA,above,1.6354656219482422,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,1,1,1,below,below,-3.219511032104492,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,1,1,0,NA,below,-3.978343963623047,below
+label,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,0,0,1,yes,yes,3.5000038146972656,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,0,0,0,no,no,-2.124990463256836,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,0,0,1,above,above,2.385465621948242,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,0,0,0,NA,above,1.2656383514404297,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,0,1,1,above,below,-3.478116989135742,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,0,1,0,NA,below,-3.4788646697998047,below
+label,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,1,0,1,yes,yes,2.7500057220458984,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,1,0,0,no,no,-2.2499866485595703,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,1,0,1,below,above,0.2642326354980469,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,1,0,0,NA,above,0.40128517150878906,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,1,1,1,below,below,-4.231988906860352,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,1,1,0,NA,below,-4.469511032104492,below
+label,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,0,0,1,yes,yes,5.625003814697266,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,0,0,0,no,no,-1.7499885559082031,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,0,0,1,above,above,2.5211353302001953,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,0,0,0,NA,above,1.5159187316894531,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,0,1,1,above,below,-3.959829330444336,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,0,1,0,NA,below,-4.225269317626953,below
+label,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,1,0,1,yes,yes,3.6250057220458984,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,1,0,0,no,no,-1.8749885559082031,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,1,0,1,below,above,1.0248489379882812,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,1,0,0,NA,above,1.398263931274414,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,1,1,1,below,below,-3.2112770080566406,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,1,1,0,NA,below,-3.9668006896972656,below
+label,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,0,0,1,yes,yes,3.125001907348633,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,0,0,0,no,no,-1.2499847412109375,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,0,0,1,left,left,1.7502517700195312,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,0,0,0,NA,left,1.8752212524414062,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,0,1,1,left,right,-1.25,right
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,0,1,0,NA,right,-0.8749465942382812,right
+label,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,1,0,1,yes,yes,4.500003814697266,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,1,0,0,no,no,-0.3749847412109375,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,1,0,1,right,left,1.5003318786621094,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,1,0,0,NA,left,2.5006275177001953,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,1,1,1,right,right,-0.7499275207519531,right
+direction,data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,1,1,0,NA,right,-0.7497234344482422,right
+label,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,0,0,1,yes,yes,2.8750038146972656,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,0,0,0,no,no,-1.8749752044677734,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,0,0,1,left,left,1.6254634857177734,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,0,0,0,NA,left,1.8755912780761719,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,0,1,1,left,right,-1.1247901916503906,right
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,0,1,0,NA,right,-0.8749046325683594,right
+label,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,1,0,1,yes,yes,4.625001907348633,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,1,0,0,no,no,-2.2499637603759766,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,1,0,1,right,left,1.3757266998291016,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,1,0,0,NA,left,1.8757266998291016,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,1,1,1,right,right,-1.8745574951171875,right
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,1,1,0,NA,right,-0.8746871948242188,right
+label,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,0,0,1,yes,yes,5.25,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,0,0,0,no,no,-2.6249828338623047,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,0,0,1,above,above,2.6415443420410156,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,0,0,0,NA,above,1.2601604461669922,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,0,1,1,above,below,-4.314474105834961,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,0,1,0,NA,below,-3.595325469970703,below
+label,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,1,0,1,yes,yes,4.625001907348633,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,1,0,0,no,no,-3.2499752044677734,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,1,0,1,below,above,0.6338882446289062,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,1,0,0,NA,above,1.1322765350341797,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,1,1,1,below,below,-3.478116989135742,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,1,1,0,NA,below,-3.108074188232422,below
+label,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,0,0,1,yes,yes,5.375003814697266,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,0,0,0,no,no,-1.9999809265136719,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,0,0,1,above,above,2.1366939544677734,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,0,0,0,NA,above,1.258432388305664,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,0,1,1,above,below,-4.474967956542969,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,0,1,0,NA,below,-3.485767364501953,below
+label,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,1,0,1,yes,yes,3.0000076293945312,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,1,0,0,no,no,-1.8749809265136719,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,1,0,1,below,above,0.26936912536621094,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,1,0,0,NA,above,1.2569408416748047,above
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,1,1,1,below,below,-4.473978042602539,below
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,1,1,0,NA,below,-3.6127777099609375,below
+label,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,0,0,1,yes,yes,4.875001907348633,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,0,0,0,no,no,-2.874990463256836,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,0,0,1,left,left,1.8756828308105469,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,0,0,0,NA,left,1.8754901885986328,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,0,1,1,left,right,-1.6245002746582031,right
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,0,1,0,NA,right,-0.8747062683105469,right
+label,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,1,0,1,yes,yes,5.125001907348633,yes
+label,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,1,0,0,no,no,-3.1249847412109375,no
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,1,0,1,right,left,0.7506141662597656,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,1,0,0,NA,left,2.0011043548583984,left
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,1,1,1,right,right,-0.9993457794189453,right
+direction,data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,1,1,0,NA,right,-0.7495746612548828,right
