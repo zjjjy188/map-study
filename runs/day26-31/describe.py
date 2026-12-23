@@ -33,9 +33,10 @@ def evaluate(m, p, mode, stage):
                 stop = 49279 in ids
                 if stop:
                     ids = ids[:ids.index(49279)]
+                text = p.tokenizer.decode(ids,skip_special_tokens=True).strip()
                 rows.append(dict(image=item["image"], split=item["split"], setting=tag,
                                  tokens=len(ids), stopped=int(stop), first=ids[0] if ids else 49279,
-                                 text=p.tokenizer.decode(ids,skip_special_tokens=True).strip()))
+                                 text="\n".join(line.rstrip() for line in text.split("\n"))))
             print(mode,tag,len(rows),flush=True)
     save("captions_"+mode+".csv",rows)
 

@@ -1,0 +1,17 @@
+split,row,image,overlap,category,base,lora,delta
+Urban,18,data/MapEval-QA/Urban/Map/12_2.jpg,0,2,Kingsbridge.,Van Cortlandt Park.,1
+Urban,71,data/MapEval-QA/Urban/Map/14_106.jpg,0,1,Lincoln Center.,Lincoln Center for the Performing Arts.,1
+Urban,73,data/MapEval-QA/Urban/Map/14_106.jpg,0,1,Carnegie Museum of Art.,Museum of Arts and Design.,1
+Urban,81,data/MapEval-QA/Urban/Map/14_108.jpg,0,1,E 79th St.,East River.,-1
+Urban,85,data/MapEval-QA/Urban/Map/14_75.jpg,0,1,HARLEM ROAD PARK.,Harlem River Park.,1
+Urban,133,data/MapEval-QA/Urban/Map/15_394.jpg,0,1,St. Mary's Hospital.,St. Mary's Hospital For Children.,1
+Urban,145,data/MapEval-QA/Urban/Map/15_547.jpg,0,1,WEST VILLAGE.,WASHINGTON.,-1
+Urban,150,data/MapEval-QA/Urban/Map/15_550.jpg,0,1,Skyport Mall.,Skyport Marina.,1
+Urban,156,data/MapEval-QA/Urban/Map/15_577.jpg,0,1,Jameson.,Hackensack River.,1
+Urban,190,data/MapEval-QA/Urban/Map/15_842.jpg,0,1,116th Ave.,Auto Parts.,-1
+Urban,223,data/MapEval-QA/Urban/Map/16_1176.jpg,0,2,Huddleston Arch.,Huddlestone Arch.,1
+Urban,231,data/MapEval-QA/Urban/Map/16_1331.jpg,0,1,Theodorea Mission.,Cross Island Pkwy.,1
+Urban,338,data/MapEval-QA/Urban/Map/16_2061.jpg,1,1,Tesla.,Tesla Prep.,1
+Urban,341,data/MapEval-QA/Urban/Map/16_2121.jpg,0,1,Bravo Trucking.,Main St.,1
+Urban,400,data/MapEval-QA/Urban/Map/16_899.jpg,0,2,Parts.,Nathel & Nathel.,1
+Rural,18,data/MapEval-QA/Rural/Map/11_1014_589.jpg,0,3,Vda. La.,Vda. La Castellana.,1

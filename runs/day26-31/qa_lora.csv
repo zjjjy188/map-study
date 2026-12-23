@@ -1,0 +1,1001 @@
+split,row,category,overlap,condition,image,text,em,f1,stopped
+Urban,2,1,0,image,data/MapEval-QA/Urban/Map/12_1.jpg,Hudson.,0,0.0,1
+Urban,3,1,0,image,data/MapEval-QA/Urban/Map/12_1.jpg,New York and Washington.,0,0.6666666666666666,1
+Urban,4,2,0,image,data/MapEval-QA/Urban/Map/12_1.jpg,Sades Park.,0,0.5,1
+Urban,5,1,0,image,data/MapEval-QA/Urban/Map/12_1.jpg,Hudson Park.,0,0.0,1
+Urban,6,2,0,image,data/MapEval-QA/Urban/Map/12_1.jpg,Hudson Park.,0,0.5,1
+Urban,7,2,0,image,data/MapEval-QA/Urban/Map/12_1.jpg,Hudson Parkway.,0,0.4,1
+Urban,8,2,0,image,data/MapEval-QA/Urban/Map/12_1.jpg,Hudson Park.,1,1.0,1
+Urban,9,2,0,image,data/MapEval-QA/Urban/Map/12_1.jpg,Englewood.,1,1.0,1
+Urban,10,1,0,image,data/MapEval-QA/Urban/Map/12_2.jpg,Van Cortlandt Park.,1,1.0,1
+Urban,11,1,0,image,data/MapEval-QA/Urban/Map/12_2.jpg,Van Cortlandt Park.,0,0.0,1
+Urban,12,1,0,image,data/MapEval-QA/Urban/Map/12_2.jpg,I-87.,0,0.0,1
+Urban,13,2,0,image,data/MapEval-QA/Urban/Map/12_2.jpg,Kingsbridge.,0,0.0,1
+Urban,14,2,0,image,data/MapEval-QA/Urban/Map/12_2.jpg,Kingsbridge.,0,0.0,1
+Urban,15,1,0,image,data/MapEval-QA/Urban/Map/12_2.jpg,I-80.,0,0.5,1
+Urban,16,2,0,image,data/MapEval-QA/Urban/Map/12_2.jpg,Kingsbridge.,0,0.0,1
+Urban,17,2,0,image,data/MapEval-QA/Urban/Map/12_2.jpg,Kingsbridge.,0,0.0,1
+Urban,18,2,0,image,data/MapEval-QA/Urban/Map/12_2.jpg,Van Cortlandt Park.,1,1.0,1
+Urban,19,1,0,image,data/MapEval-QA/Urban/Map/12_3.jpg,Orchard Beach.,1,1.0,1
+Urban,20,2,0,image,data/MapEval-QA/Urban/Map/12_3.jpg,Pellham Bay Park.,0,0.6666666666666666,1
+Urban,21,1,0,image,data/MapEval-QA/Urban/Map/12_3.jpg,Execution Rocks Lighthouse.,1,1.0,1
+Urban,22,2,0,image,data/MapEval-QA/Urban/Map/12_3.jpg,Village of New Rochelle.,0,0.8888888888888888,1
+Urban,23,1,0,image,data/MapEval-QA/Urban/Map/12_3.jpg,Execution Rocks Museum.,0,0.3333333333333333,1
+Urban,24,1,0,image,data/MapEval-QA/Urban/Map/12_3.jpg,1.,0,0.0,1
+Urban,25,3,0,image,data/MapEval-QA/Urban/Map/12_3.jpg,Shop.,0,0.0,1
+Urban,26,2,0,image,data/MapEval-QA/Urban/Map/12_3.jpg,Execution Rocks Lighthouse.,0,0.0,1
+Urban,27,1,0,image,data/MapEval-QA/Urban/Map/13_111.jpg,Tottenville High School.,1,1.0,1
+Urban,28,2,0,image,data/MapEval-QA/Urban/Map/13_111.jpg,Prince's Bay Pond Park.,0,0.6666666666666666,1
+Urban,29,1,0,image,data/MapEval-QA/Urban/Map/13_111.jpg,Prince's Bay.,1,1.0,1
+Urban,30,2,0,image,data/MapEval-QA/Urban/Map/13_111.jpg,Amby Rd.,0,0.0,1
+Urban,31,2,0,image,data/MapEval-QA/Urban/Map/13_111.jpg,Prince's Bay.,0,0.0,1
+Urban,32,2,0,image,data/MapEval-QA/Urban/Map/13_111.jpg,Tottenville High School.,0,0.0,1
+Urban,33,1,0,image,data/MapEval-QA/Urban/Map/13_111.jpg,Annadale Terrace.,1,1.0,1
+Urban,34,2,0,image,data/MapEval-QA/Urban/Map/13_111.jpg,Annadale Terrace.,0,0.0,1
+Urban,35,2,0,image,data/MapEval-QA/Urban/Map/13_111.jpg,Tottenville High School.,0,0.0,1
+Urban,36,1,0,image,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.0,1
+Urban,37,1,0,image,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.0,1
+Urban,38,1,0,image,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,1,1.0,1
+Urban,39,3,0,image,data/MapEval-QA/Urban/Map/13_22.jpg,Walmart.,0,0.6666666666666666,1
+Urban,40,2,0,image,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.2857142857142857,1
+Urban,41,1,0,image,data/MapEval-QA/Urban/Map/13_22.jpg,American Dream.,0,0.0,1
+Urban,42,2,0,image,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.0,1
+Urban,43,1,0,image,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.0,1
+Urban,44,2,0,image,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.0,1
+Urban,45,1,0,image,data/MapEval-QA/Urban/Map/13_25.jpg,Randall's Island.,1,1.0,1
+Urban,46,2,0,image,data/MapEval-QA/Urban/Map/13_25.jpg,5th Avenue.,0,0.2857142857142857,1
+Urban,47,1,0,image,data/MapEval-QA/Urban/Map/13_25.jpg,RANDALLS ISLAND Wards Island.,0,0.0,1
+Urban,48,2,0,image,data/MapEval-QA/Urban/Map/13_25.jpg,Randall's Island Wards Island.,0,0.0,1
+Urban,49,2,0,image,data/MapEval-QA/Urban/Map/13_25.jpg,HARLEM CENTRAL.,0,0.6666666666666666,1
+Urban,50,2,0,image,data/MapEval-QA/Urban/Map/13_25.jpg,RANDALLS AND WARDS ISLAND.,0,0.0,1
+Urban,51,2,0,image,data/MapEval-QA/Urban/Map/13_25.jpg,Randall's Island.,1,1.0,1
+Urban,52,2,0,image,data/MapEval-QA/Urban/Map/13_25.jpg,5th Avenue.,0,0.5,1
+Urban,53,2,0,image,data/MapEval-QA/Urban/Map/13_8.jpg,Hudson Park.,0,0.4,1
+Urban,54,2,0,image,data/MapEval-QA/Urban/Map/13_8.jpg,Hudson Park.,0,0.4,1
+Urban,55,1,0,image,data/MapEval-QA/Urban/Map/13_8.jpg,The Little Red Lighthouse.,1,1.0,1
+Urban,56,1,0,image,data/MapEval-QA/Urban/Map/13_8.jpg,Hudson.,0,0.0,1
+Urban,57,2,0,image,data/MapEval-QA/Urban/Map/13_8.jpg,Hudson Park.,0,0.4,1
+Urban,58,2,0,image,data/MapEval-QA/Urban/Map/13_8.jpg,Inwood.,0,0.0,1
+Urban,59,2,0,image,data/MapEval-QA/Urban/Map/13_8.jpg,Hudson Park.,1,1.0,1
+Urban,60,2,0,image,data/MapEval-QA/Urban/Map/13_8.jpg,Fort Tryon Park.,0,0.0,1
+Urban,61,2,0,image,data/MapEval-QA/Urban/Map/13_8.jpg,The Little Red Lighthouse.,0,0.0,1
+Urban,62,2,0,image,data/MapEval-QA/Urban/Map/13_86.jpg,Tremley Point.,1,1.0,1
+Urban,63,1,0,image,data/MapEval-QA/Urban/Map/13_86.jpg,New Jersey and Virginia.,0,0.6666666666666666,1
+Urban,64,1,0,image,data/MapEval-QA/Urban/Map/13_86.jpg,Victory Blvd.,1,1.0,1
+Urban,65,2,0,image,data/MapEval-QA/Urban/Map/13_86.jpg,Tremley Point.,0,0.0,1
+Urban,66,3,0,image,data/MapEval-QA/Urban/Map/13_86.jpg,Tremley Point.,0,0.0,1
+Urban,67,3,0,image,data/MapEval-QA/Urban/Map/13_86.jpg,Tremley Point.,0,0.0,1
+Urban,68,2,0,image,data/MapEval-QA/Urban/Map/13_86.jpg,North.,0,0.0,1
+Urban,69,1,0,image,data/MapEval-QA/Urban/Map/13_86.jpg,Tremley Point.,1,1.0,1
+Urban,70,2,0,image,data/MapEval-QA/Urban/Map/14_106.jpg,Riverside Park.,0,0.8,1
+Urban,71,1,0,image,data/MapEval-QA/Urban/Map/14_106.jpg,Lincoln Center for the Performing Arts.,1,1.0,1
+Urban,72,2,0,image,data/MapEval-QA/Urban/Map/14_106.jpg,Riverside Park South.,0,0.0,1
+Urban,73,1,0,image,data/MapEval-QA/Urban/Map/14_106.jpg,Museum of Arts and Design.,1,1.0,1
+Urban,74,2,0,image,data/MapEval-QA/Urban/Map/14_106.jpg,17th Ave.,0,0.5,1
+Urban,75,1,0,image,data/MapEval-QA/Urban/Map/14_106.jpg,10.,0,0.0,1
+Urban,76,2,0,image,data/MapEval-QA/Urban/Map/14_106.jpg,Lincoln Center.,0,0.0,1
+Urban,77,2,0,image,data/MapEval-QA/Urban/Map/14_106.jpg,Riverside Park South.,0,0.0,1
+Urban,78,1,0,image,data/MapEval-QA/Urban/Map/14_108.jpg,East River.,1,1.0,1
+Urban,79,2,0,image,data/MapEval-QA/Urban/Map/14_108.jpg,The Noguchi Museum.,1,1.0,1
+Urban,80,1,0,image,data/MapEval-QA/Urban/Map/14_108.jpg,The Noguchi Museum.,0,0.0,1
+Urban,81,1,0,image,data/MapEval-QA/Urban/Map/14_108.jpg,East River.,0,0.0,1
+Urban,82,2,0,image,data/MapEval-QA/Urban/Map/14_108.jpg,East River.,0,0.0,1
+Urban,83,1,0,image,data/MapEval-QA/Urban/Map/14_108.jpg,Upper East Side.,0,0.0,1
+Urban,84,2,0,image,data/MapEval-QA/Urban/Map/14_108.jpg,East River.,0,0.4,1
+Urban,85,1,0,image,data/MapEval-QA/Urban/Map/14_75.jpg,Harlem River Park.,1,1.0,1
+Urban,86,1,0,image,data/MapEval-QA/Urban/Map/14_75.jpg,Mott Haven.,0,0.0,1
+Urban,87,2,0,image,data/MapEval-QA/Urban/Map/14_75.jpg,HARLEM ROAD PARK.,0,0.0,1
+Urban,88,2,0,image,data/MapEval-QA/Urban/Map/14_75.jpg,E 135th St.,1,1.0,1
+Urban,89,2,0,image,data/MapEval-QA/Urban/Map/14_75.jpg,E 135th St.,0,0.0,1
+Urban,90,2,0,image,data/MapEval-QA/Urban/Map/14_75.jpg,135th St.,0,0.0,1
+Urban,91,2,0,image,data/MapEval-QA/Urban/Map/14_75.jpg,HARLEM ROAD PARK.,0,0.0,1
+Urban,92,2,0,image,data/MapEval-QA/Urban/Map/14_75.jpg,HARLEM ROAD PARK.,0,0.6666666666666666,1
+Urban,93,1,0,image,data/MapEval-QA/Urban/Map/15_1271.jpg,Best Buy.,0,0.0,1
+Urban,94,1,0,image,data/MapEval-QA/Urban/Map/15_1271.jpg,24th Ave.,0,0.0,1
+Urban,95,2,0,image,data/MapEval-QA/Urban/Map/15_1271.jpg,Best Buy.,1,1.0,1
+Urban,96,1,0,image,data/MapEval-QA/Urban/Map/15_1271.jpg,Best Buy.,0,0.0,1
+Urban,97,2,0,image,data/MapEval-QA/Urban/Map/15_1271.jpg,24th Avenue.,0,0.0,1
+Urban,98,1,0,image,data/MapEval-QA/Urban/Map/15_1271.jpg,Best Buy.,0,0.0,1
+Urban,99,1,0,image,data/MapEval-QA/Urban/Map/15_1271.jpg,Best Buy.,0,0.0,1
+Urban,100,1,0,image,data/MapEval-QA/Urban/Map/15_1271.jpg,24th Ave.,0,0.0,1
+Urban,101,1,0,image,data/MapEval-QA/Urban/Map/15_1319.jpg,John Dewey High School.,1,1.0,1
+Urban,102,2,0,image,data/MapEval-QA/Urban/Map/15_1319.jpg,MTA Home Depot.,0,0.0,1
+Urban,103,1,0,image,data/MapEval-QA/Urban/Map/15_1319.jpg,Bay 50 St.,0,0.0,1
+Urban,104,1,0,image,data/MapEval-QA/Urban/Map/15_1319.jpg,Home Depot.,0,0.8,1
+Urban,105,1,0,image,data/MapEval-QA/Urban/Map/15_1319.jpg,Bay 50 St.,1,1.0,1
+Urban,106,3,0,image,data/MapEval-QA/Urban/Map/15_1319.jpg,MTA.,0,0.4,1
+Urban,107,1,0,image,data/MapEval-QA/Urban/Map/15_1319.jpg,Stop & Shop.,0,0.0,1
+Urban,108,3,0,image,data/MapEval-QA/Urban/Map/15_1319.jpg,Home Depot.,0,0.0,1
+Urban,109,2,0,image,data/MapEval-QA/Urban/Map/15_1500.jpg,Our Lady Star of the Huguenot.,0,0.0,1
+Urban,110,3,0,image,data/MapEval-QA/Urban/Map/15_1500.jpg,Hospital.,0,0.6666666666666666,1
+Urban,111,2,0,image,data/MapEval-QA/Urban/Map/15_1500.jpg,Our Lady Star of the Huguenot.,0,0.25,1
+Urban,112,1,0,image,data/MapEval-QA/Urban/Map/15_1500.jpg,Our Lady Star of the Huguenot.,0,0.1111111111111111,1
+Urban,113,2,0,image,data/MapEval-QA/Urban/Map/15_1500.jpg,Our Lady Star of the Huguenot.,0,0.8333333333333334,1
+Urban,114,1,0,image,data/MapEval-QA/Urban/Map/15_1500.jpg,Our Lady Star of the Huguenot.,0,0.2857142857142857,1
+Urban,115,2,0,image,data/MapEval-QA/Urban/Map/15_1500.jpg,Our Lady Star of the Huguenot.,0,0.0,1
+Urban,116,1,0,image,data/MapEval-QA/Urban/Map/15_1500.jpg,Dungrove Rd W.,0,0.6666666666666666,1
+Urban,117,1,0,image,data/MapEval-QA/Urban/Map/15_314.jpg,Little River.,0,0.5,1
+Urban,118,1,0,image,data/MapEval-QA/Urban/Map/15_314.jpg,Costco.,0,0.6666666666666666,1
+Urban,119,3,0,image,data/MapEval-QA/Urban/Map/15_314.jpg,IBC.,0,0.0,1
+Urban,120,1,0,image,data/MapEval-QA/Urban/Map/15_314.jpg,Icahn.,0,0.0,1
+Urban,121,3,0,image,data/MapEval-QA/Urban/Map/15_314.jpg,Wards Island Wastewater Treatment.,0,0.6666666666666666,1
+Urban,122,3,0,image,data/MapEval-QA/Urban/Map/15_314.jpg,Blue.,1,1.0,1
+Urban,123,3,0,image,data/MapEval-QA/Urban/Map/15_314.jpg,ICAHN.,0,0.0,1
+Urban,124,3,0,image,data/MapEval-QA/Urban/Map/15_314.jpg,Costco.,0,0.6666666666666666,1
+Urban,125,1,1,image,data/MapEval-QA/Urban/Map/15_345.jpg,Ward's Island.,0,0.8571428571428571,1
+Urban,126,1,1,image,data/MapEval-QA/Urban/Map/15_345.jpg,3rd Ave.,0,0.5,1
+Urban,127,1,1,image,data/MapEval-QA/Urban/Map/15_345.jpg,Hudson.,0,0.0,1
+Urban,128,3,1,image,data/MapEval-QA/Urban/Map/15_345.jpg,RANDATHLETICS.,0,0.0,1
+Urban,129,1,1,image,data/MapEval-QA/Urban/Map/15_345.jpg,Jones St.,0,0.4,1
+Urban,130,3,1,image,data/MapEval-QA/Urban/Map/15_345.jpg,FER.,0,0.0,1
+Urban,131,2,1,image,data/MapEval-QA/Urban/Map/15_345.jpg,North.,0,0.6666666666666666,1
+Urban,132,2,1,image,data/MapEval-QA/Urban/Map/15_345.jpg,CenterCNY.,0,0.0,1
+Urban,133,1,0,image,data/MapEval-QA/Urban/Map/15_394.jpg,St. Mary's Hospital For Children.,1,1.0,1
+Urban,134,2,0,image,data/MapEval-QA/Urban/Map/15_394.jpg,John Golden Park.,1,1.0,1
+Urban,135,2,0,image,data/MapEval-QA/Urban/Map/15_394.jpg,St. Mary's Hospital For Children.,0,0.0,1
+Urban,136,2,0,image,data/MapEval-QA/Urban/Map/15_394.jpg,St. Mary's Hospital For Children.,0,0.25,1
+Urban,137,2,0,image,data/MapEval-QA/Urban/Map/15_394.jpg,28th Rd.,0,0.0,1
+Urban,138,3,0,image,data/MapEval-QA/Urban/Map/15_394.jpg,Red.,0,0.0,1
+Urban,139,3,0,image,data/MapEval-QA/Urban/Map/15_394.jpg,Red.,0,0.0,1
+Urban,140,2,0,image,data/MapEval-QA/Urban/Map/15_394.jpg,John Golden Park.,1,1.0,1
+Urban,141,1,0,image,data/MapEval-QA/Urban/Map/15_547.jpg,Magnolia Bakery.,1,1.0,1
+Urban,142,2,0,image,data/MapEval-QA/Urban/Map/15_547.jpg,Montgomery.,0,0.0,1
+Urban,143,2,0,image,data/MapEval-QA/Urban/Map/15_547.jpg,Charles St.,0,0.5,1
+Urban,144,3,0,image,data/MapEval-QA/Urban/Map/15_547.jpg,WEST VILLAGE STREET.,0,0.4,1
+Urban,145,1,0,image,data/MapEval-QA/Urban/Map/15_547.jpg,WASHINGTON.,0,0.0,1
+Urban,146,2,0,image,data/MapEval-QA/Urban/Map/15_547.jpg,Charles St.,0,0.5,1
+Urban,147,2,0,image,data/MapEval-QA/Urban/Map/15_547.jpg,Charles St.,0,0.0,1
+Urban,148,2,0,image,data/MapEval-QA/Urban/Map/15_550.jpg,Peter Cooper Village.,1,1.0,1
+Urban,149,2,0,image,data/MapEval-QA/Urban/Map/15_550.jpg,Peter Cooper Village.,0,0.0,1
+Urban,150,1,0,image,data/MapEval-QA/Urban/Map/15_550.jpg,Skyport Marina.,1,1.0,1
+Urban,151,2,0,image,data/MapEval-QA/Urban/Map/15_550.jpg,StuyTown.,1,1.0,1
+Urban,152,2,0,image,data/MapEval-QA/Urban/Map/15_550.jpg,Peter Cooper Village.,0,0.0,1
+Urban,153,3,0,image,data/MapEval-QA/Urban/Map/15_550.jpg,Skysport.,0,0.0,1
+Urban,154,2,0,image,data/MapEval-QA/Urban/Map/15_550.jpg,Peter Cooper Village.,0,0.0,1
+Urban,155,2,0,image,data/MapEval-QA/Urban/Map/15_550.jpg,E 25th St.,0,0.0,1
+Urban,156,1,0,image,data/MapEval-QA/Urban/Map/15_577.jpg,Hackensack River.,1,1.0,1
+Urban,157,3,0,image,data/MapEval-QA/Urban/Map/15_577.jpg,Joseph J. Jaroschak Field.,1,1.0,1
+Urban,158,1,0,image,data/MapEval-QA/Urban/Map/15_577.jpg,Lowe's.,0,0.6666666666666666,1
+Urban,159,3,0,image,data/MapEval-QA/Urban/Map/15_577.jpg,HOTEL.,0,0.0,1
+Urban,160,1,0,image,data/MapEval-QA/Urban/Map/15_577.jpg,Lowe's Home Improvement.,0,0.0,1
+Urban,161,3,0,image,data/MapEval-QA/Urban/Map/15_577.jpg,Joseph J. Jaroschak Field.,0,0.0,1
+Urban,162,4,0,image,data/MapEval-QA/Urban/Map/15_577.jpg,No.,0,0.0,1
+Urban,163,3,0,image,data/MapEval-QA/Urban/Map/15_577.jpg,Green.,0,0.0,1
+Urban,164,1,0,image,data/MapEval-QA/Urban/Map/15_636.jpg,Impact Sports Club.,1,1.0,1
+Urban,165,2,0,image,data/MapEval-QA/Urban/Map/15_636.jpg,64th Rd.,1,1.0,1
+Urban,166,3,0,image,data/MapEval-QA/Urban/Map/15_636.jpg,Sports.,0,0.0,1
+Urban,167,1,0,image,data/MapEval-QA/Urban/Map/15_636.jpg,St. John Cemetery.,1,1.0,1
+Urban,168,2,0,image,data/MapEval-QA/Urban/Map/15_636.jpg,64th Avenue.,0,0.0,1
+Urban,169,3,0,image,data/MapEval-QA/Urban/Map/15_636.jpg,Gray.,0,0.0,1
+Urban,170,2,0,image,data/MapEval-QA/Urban/Map/15_636.jpg,St. John Cemetery.,0,0.0,1
+Urban,171,2,0,image,data/MapEval-QA/Urban/Map/15_636.jpg,64th Rd.,0,0.0,1
+Urban,172,1,0,image,data/MapEval-QA/Urban/Map/15_663.jpg,Brooklyn Bridge.,0,0.5,1
+Urban,173,1,0,image,data/MapEval-QA/Urban/Map/15_663.jpg,East River.,1,1.0,1
+Urban,174,1,0,image,data/MapEval-QA/Urban/Map/15_663.jpg,Golden Diner.,1,1.0,1
+Urban,175,1,0,image,data/MapEval-QA/Urban/Map/15_663.jpg,Two Bridges.,0,0.0,1
+Urban,176,2,0,image,data/MapEval-QA/Urban/Map/15_663.jpg,Pearl St.,0,0.25,1
+Urban,177,2,0,image,data/MapEval-QA/Urban/Map/15_663.jpg,East River.,0,0.4,1
+Urban,178,2,0,image,data/MapEval-QA/Urban/Map/15_663.jpg,Water St.,0,0.0,1
+Urban,179,1,0,image,data/MapEval-QA/Urban/Map/15_663.jpg,Water St.,0,0.0,1
+Urban,180,1,0,image,data/MapEval-QA/Urban/Map/15_665.jpg,East River.,1,1.0,1
+Urban,181,2,0,image,data/MapEval-QA/Urban/Map/15_665.jpg,East River Park.,1,1.0,1
+Urban,182,1,0,image,data/MapEval-QA/Urban/Map/15_665.jpg,Corlears Hook.,0,0.0,1
+Urban,183,3,0,image,data/MapEval-QA/Urban/Map/15_665.jpg,East River Park.,0,0.0,1
+Urban,184,3,0,image,data/MapEval-QA/Urban/Map/15_665.jpg,Bell.,0,0.0,1
+Urban,185,1,0,image,data/MapEval-QA/Urban/Map/15_665.jpg,East River Park.,0,0.0,1
+Urban,186,1,0,image,data/MapEval-QA/Urban/Map/15_665.jpg,East River Park.,1,1.0,1
+Urban,187,3,0,image,data/MapEval-QA/Urban/Map/15_665.jpg,Blue.,1,1.0,1
+Urban,188,2,0,image,data/MapEval-QA/Urban/Map/15_665.jpg,East River Park.,1,1.0,1
+Urban,189,1,0,image,data/MapEval-QA/Urban/Map/15_842.jpg,120th Ave.,0,0.0,1
+Urban,190,1,0,image,data/MapEval-QA/Urban/Map/15_842.jpg,Auto Parts.,0,0.0,1
+Urban,191,3,0,image,data/MapEval-QA/Urban/Map/15_842.jpg,Auto Parts.,1,1.0,1
+Urban,192,1,0,image,data/MapEval-QA/Urban/Map/15_842.jpg,Food World.,0,0.0,1
+Urban,193,2,0,image,data/MapEval-QA/Urban/Map/15_842.jpg,Food World St.,0,0.2,1
+Urban,194,1,0,image,data/MapEval-QA/Urban/Map/15_842.jpg,Food World.,0,0.8,1
+Urban,195,1,0,image,data/MapEval-QA/Urban/Map/15_842.jpg,Sutter Ave.,1,1.0,1
+Urban,196,1,0,image,data/MapEval-QA/Urban/Map/15_842.jpg,Rockaway.,0,0.0,1
+Urban,197,2,0,image,data/MapEval-QA/Urban/Map/15_842.jpg,120th Ave.,0,0.5,1
+Urban,198,1,0,image,data/MapEval-QA/Urban/Map/15_984.jpg,Bayonne Bridge.,1,1.0,1
+Urban,199,2,0,image,data/MapEval-QA/Urban/Map/15_984.jpg,Bayonne Bridge Park.,0,0.2857142857142857,1
+Urban,200,1,0,image,data/MapEval-QA/Urban/Map/15_984.jpg,FedEx Ship Center.,1,1.0,1
+Urban,201,2,0,image,data/MapEval-QA/Urban/Map/15_984.jpg,Bayonne River.,0,0.0,1
+Urban,202,1,0,image,data/MapEval-QA/Urban/Map/15_984.jpg,Bergen Point.,1,1.0,1
+Urban,203,2,0,image,data/MapEval-QA/Urban/Map/15_984.jpg,Dennis P. Collins Park.,0,0.0,1
+Urban,204,4,0,image,data/MapEval-QA/Urban/Map/15_984.jpg,Yes.,1,1.0,1
+Urban,205,4,0,image,data/MapEval-QA/Urban/Map/15_984.jpg,Yes.,1,1.0,1
+Urban,206,2,0,image,data/MapEval-QA/Urban/Map/15_984.jpg,Bayonne Bridge.,0,0.0,1
+Urban,207,1,0,image,data/MapEval-QA/Urban/Map/16_1017.jpg,Harding Park Community Garden.,1,1.0,1
+Urban,208,1,0,image,data/MapEval-QA/Urban/Map/16_1017.jpg,River St.,0,0.14285714285714285,1
+Urban,209,2,0,image,data/MapEval-QA/Urban/Map/16_1017.jpg,Harding Park Community Garden.,0,0.0,1
+Urban,210,2,0,image,data/MapEval-QA/Urban/Map/16_1017.jpg,Cornel Garden.,0,0.0,1
+Urban,211,2,0,image,data/MapEval-QA/Urban/Map/16_1017.jpg,Harding Park Community Garden.,0,0.0,1
+Urban,212,1,0,image,data/MapEval-QA/Urban/Map/16_1017.jpg,Harding Park.,1,1.0,1
+Urban,213,2,0,image,data/MapEval-QA/Urban/Map/16_1017.jpg,South St.,1,1.0,1
+Urban,214,2,0,image,data/MapEval-QA/Urban/Map/16_1017.jpg,North.,0,0.0,1
+Urban,215,1,0,image,data/MapEval-QA/Urban/Map/16_1162.jpg,Madrag Corporate Headquarters.,1,1.0,1
+Urban,216,1,0,image,data/MapEval-QA/Urban/Map/16_1162.jpg,N. Bergen Warehouse.,0,0.6666666666666666,1
+Urban,217,1,0,image,data/MapEval-QA/Urban/Map/16_1162.jpg,Westside Trans.,1,1.0,1
+Urban,218,1,0,image,data/MapEval-QA/Urban/Map/16_1162.jpg,NBCNJ.,0,0.0,1
+Urban,219,3,0,image,data/MapEval-QA/Urban/Map/16_1162.jpg,NBCNJS.,0,0.0,1
+Urban,220,4,0,image,data/MapEval-QA/Urban/Map/16_1162.jpg,Yes.,0,0.25,1
+Urban,221,3,0,image,data/MapEval-QA/Urban/Map/16_1162.jpg,Street map.,0,0.16666666666666666,1
+Urban,222,3,0,image,data/MapEval-QA/Urban/Map/16_1162.jpg,Office.,0,0.0,1
+Urban,223,2,0,image,data/MapEval-QA/Urban/Map/16_1176.jpg,Huddlestone Arch.,1,1.0,1
+Urban,224,1,0,image,data/MapEval-QA/Urban/Map/16_1176.jpg,The Loch.,1,1.0,1
+Urban,225,2,0,image,data/MapEval-QA/Urban/Map/16_1176.jpg,North Meadow.,0,0.0,1
+Urban,226,2,0,image,data/MapEval-QA/Urban/Map/16_1176.jpg,The Ravine.,0,0.0,1
+Urban,227,1,0,image,data/MapEval-QA/Urban/Map/16_1176.jpg,Great Hill.,1,1.0,1
+Urban,228,2,0,image,data/MapEval-QA/Urban/Map/16_1176.jpg,Huddleston Arch.,0,0.13333333333333333,1
+Urban,229,2,0,image,data/MapEval-QA/Urban/Map/16_1176.jpg,The Loch.,0,0.5,1
+Urban,230,2,0,image,data/MapEval-QA/Urban/Map/16_1176.jpg,North.,0,0.0,1
+Urban,231,1,0,image,data/MapEval-QA/Urban/Map/16_1331.jpg,Cross Island Pkwy.,1,1.0,1
+Urban,232,1,0,image,data/MapEval-QA/Urban/Map/16_1331.jpg,Theodora Mission.,1,1.0,1
+Urban,233,1,0,image,data/MapEval-QA/Urban/Map/16_1331.jpg,Cross Island Pkwy.,0,0.0,1
+Urban,234,3,0,image,data/MapEval-QA/Urban/Map/16_1331.jpg,Pflac.,0,0.0,1
+Urban,235,3,0,image,data/MapEval-QA/Urban/Map/16_1331.jpg,The americana.,1,1.0,1
+Urban,236,3,0,image,data/MapEval-QA/Urban/Map/16_1331.jpg,10.,0,0.0,1
+Urban,237,3,0,image,data/MapEval-QA/Urban/Map/16_1331.jpg,Blue.,1,1.0,1
+Urban,238,1,0,image,data/MapEval-QA/Urban/Map/16_1331.jpg,Theodorea Mission.,0,0.0,1
+Urban,239,1,0,image,data/MapEval-QA/Urban/Map/16_1355.jpg,Neufeld.,0,0.5,1
+Urban,240,1,0,image,data/MapEval-QA/Urban/Map/16_1355.jpg,"W77th St, W76th St, W75th St, W74th St.",0,0.4,1
+Urban,241,2,0,image,data/MapEval-QA/Urban/Map/16_1355.jpg,Beacon The.,0,0.0,1
+Urban,242,2,0,image,data/MapEval-QA/Urban/Map/16_1355.jpg,W76th St.,0,0.0,1
+Urban,243,4,0,image,data/MapEval-QA/Urban/Map/16_1355.jpg,Yes.,1,1.0,1
+Urban,244,3,0,image,data/MapEval-QA/Urban/Map/16_1355.jpg,Blue.,0,0.0,1
+Urban,245,4,0,image,data/MapEval-QA/Urban/Map/16_1355.jpg,Yes.,1,1.0,1
+Urban,246,2,0,image,data/MapEval-QA/Urban/Map/16_1355.jpg,W 76th St.,0,0.0,1
+Urban,247,1,0,image,data/MapEval-QA/Urban/Map/16_1541.jpg,Hamilton Park.,1,1.0,1
+Urban,248,2,0,image,data/MapEval-QA/Urban/Map/16_1541.jpg,Weehawken Blvd.,0,0.4,1
+Urban,249,2,0,image,data/MapEval-QA/Urban/Map/16_1541.jpg,Weehawken Dueling Grounds.,0,0.0,1
+Urban,250,2,0,image,data/MapEval-QA/Urban/Map/16_1541.jpg,Weehawken Dueling Grounds.,1,1.0,1
+Urban,251,1,0,image,data/MapEval-QA/Urban/Map/16_1541.jpg,Port Imperial Blvd.,0,0.0,1
+Urban,252,2,0,image,data/MapEval-QA/Urban/Map/16_1541.jpg,Hamilton Park.,1,1.0,1
+Urban,253,2,0,image,data/MapEval-QA/Urban/Map/16_1541.jpg,Weehawken Dueling Grounds.,0,0.0,1
+Urban,254,2,0,image,data/MapEval-QA/Urban/Map/16_1661.jpg,Fairway Dr.,1,1.0,1
+Urban,255,1,0,image,data/MapEval-QA/Urban/Map/16_1661.jpg,495.,1,1.0,1
+Urban,256,2,0,image,data/MapEval-QA/Urban/Map/16_1661.jpg,S Service Rd.,0,0.4,1
+Urban,257,3,0,image,data/MapEval-QA/Urban/Map/16_1661.jpg,Blue.,0,0.0,1
+Urban,258,4,0,image,data/MapEval-QA/Urban/Map/16_1661.jpg,No.,0,0.0,1
+Urban,259,3,0,image,data/MapEval-QA/Urban/Map/16_1661.jpg,5.,0,0.0,1
+Urban,260,4,0,image,data/MapEval-QA/Urban/Map/16_1661.jpg,Yes.,1,1.0,1
+Urban,261,4,0,image,data/MapEval-QA/Urban/Map/16_1661.jpg,Single lane.,1,1.0,1
+Urban,262,1,0,image,data/MapEval-QA/Urban/Map/16_1675.jpg,81.,0,0.6666666666666666,1
+Urban,263,1,0,image,data/MapEval-QA/Urban/Map/16_1675.jpg,Circle Line.,0,0.0,1
+Urban,264,3,0,image,data/MapEval-QA/Urban/Map/16_1675.jpg,Gotham.,0,0.0,1
+Urban,265,2,0,image,data/MapEval-QA/Urban/Map/16_1675.jpg,Gotham.,0,0.0,1
+Urban,266,1,0,image,data/MapEval-QA/Urban/Map/16_1675.jpg,UPS.,0,0.6666666666666666,1
+Urban,267,1,0,image,data/MapEval-QA/Urban/Map/16_1675.jpg,Gotham River.,0,0.125,1
+Urban,268,3,0,image,data/MapEval-QA/Urban/Map/16_1675.jpg,Pin.,0,0.0,1
+Urban,269,2,0,image,data/MapEval-QA/Urban/Map/16_1675.jpg,Gotham.,0,0.0,1
+Urban,270,1,0,image,data/MapEval-QA/Urban/Map/16_1685.jpg,Roosevelt Island.,0,0.0,1
+Urban,271,2,0,image,data/MapEval-QA/Urban/Map/16_1685.jpg,Roosevelt Island.,0,0.0,1
+Urban,272,1,0,image,data/MapEval-QA/Urban/Map/16_1685.jpg,Roosevelt Island.,1,1.0,1
+Urban,273,3,0,image,data/MapEval-QA/Urban/Map/16_1685.jpg,Astoria.,0,0.0,1
+Urban,274,1,0,image,data/MapEval-QA/Urban/Map/16_1685.jpg,Roosevelt Island.,0,0.0,1
+Urban,275,4,0,image,data/MapEval-QA/Urban/Map/16_1685.jpg,Yes.,1,1.0,1
+Urban,276,3,0,image,data/MapEval-QA/Urban/Map/16_1685.jpg,Ferry.,1,1.0,1
+Urban,277,4,0,image,data/MapEval-QA/Urban/Map/16_1685.jpg,Yes.,1,1.0,1
+Urban,278,1,0,image,data/MapEval-QA/Urban/Map/16_1701.jpg,World's Fair Marina Banquet.,1,1.0,1
+Urban,279,3,0,image,data/MapEval-QA/Urban/Map/16_1701.jpg,Blue.,1,1.0,1
+Urban,280,1,0,image,data/MapEval-QA/Urban/Map/16_1701.jpg,World's Fair Marina Banquet.,0,0.0,1
+Urban,281,3,0,image,data/MapEval-QA/Urban/Map/16_1701.jpg,P.,0,0.5,1
+Urban,282,4,0,image,data/MapEval-QA/Urban/Map/16_1701.jpg,Yes.,1,1.0,1
+Urban,283,3,0,image,data/MapEval-QA/Urban/Map/16_1701.jpg,World's Fair.,0,0.0,1
+Urban,284,4,0,image,data/MapEval-QA/Urban/Map/16_1701.jpg,Yes.,1,1.0,1
+Urban,285,3,0,image,data/MapEval-QA/Urban/Map/16_1701.jpg,Green.,0,0.0,1
+Urban,286,1,0,image,data/MapEval-QA/Urban/Map/16_1750.jpg,Queensboro Bridge.,0,0.6666666666666666,1
+Urban,287,2,0,image,data/MapEval-QA/Urban/Map/16_1750.jpg,Queensboro.,0,0.0,1
+Urban,288,1,0,image,data/MapEval-QA/Urban/Map/16_1750.jpg,Green Park.,0,0.8,1
+Urban,289,3,0,image,data/MapEval-QA/Urban/Map/16_1750.jpg,Panorama Room.,1,1.0,1
+Urban,290,1,0,image,data/MapEval-QA/Urban/Map/16_1750.jpg,Queensboro Bridge.,0,0.0,1
+Urban,291,1,0,image,data/MapEval-QA/Urban/Map/16_1750.jpg,Cornell Tech.,1,1.0,1
+Urban,292,2,0,image,data/MapEval-QA/Urban/Map/16_1750.jpg,Queensboro.,0,0.0,1
+Urban,293,4,0,image,data/MapEval-QA/Urban/Map/16_1750.jpg,Yes.,0,0.4,1
+Urban,294,1,0,image,data/MapEval-QA/Urban/Map/16_1806.jpg,Pier 13.,0,0.8,1
+Urban,295,3,0,image,data/MapEval-QA/Urban/Map/16_1806.jpg,Tea.,0,0.0,1
+Urban,296,2,0,image,data/MapEval-QA/Urban/Map/16_1806.jpg,Pier 13.,0,0.0,1
+Urban,297,3,0,image,data/MapEval-QA/Urban/Map/16_1806.jpg,Boat.,0,0.3333333333333333,1
+Urban,298,1,0,image,data/MapEval-QA/Urban/Map/16_1806.jpg,15th St.,0,0.5,1
+Urban,299,3,0,image,data/MapEval-QA/Urban/Map/16_1806.jpg,Blue.,1,1.0,1
+Urban,300,1,0,image,data/MapEval-QA/Urban/Map/16_1806.jpg,The Hudson Tea Buildings.,0,0.0,1
+Urban,301,3,0,image,data/MapEval-QA/Urban/Map/16_1806.jpg,11.,0,0.0,1
+Urban,302,1,0,image,data/MapEval-QA/Urban/Map/16_1817.jpg,The River Club of New York.,0,0.25,1
+Urban,303,2,0,image,data/MapEval-QA/Urban/Map/16_1817.jpg,East River.,0,0.0,1
+Urban,304,2,0,image,data/MapEval-QA/Urban/Map/16_1817.jpg,The River Club of New York.,1,1.0,1
+Urban,305,1,0,image,data/MapEval-QA/Urban/Map/16_1817.jpg,Smallpox Memorial Hospital.,1,1.0,1
+Urban,306,2,0,image,data/MapEval-QA/Urban/Map/16_1817.jpg,East River St.,0,0.3333333333333333,1
+Urban,307,4,0,image,data/MapEval-QA/Urban/Map/16_1817.jpg,East.,0,0.0,1
+Urban,308,2,0,image,data/MapEval-QA/Urban/Map/16_1817.jpg,East.,0,0.0,1
+Urban,309,3,0,image,data/MapEval-QA/Urban/Map/16_1817.jpg,Hospital.,1,1.0,1
+Urban,310,1,0,image,data/MapEval-QA/Urban/Map/16_1887.jpg,River.,0,0.6666666666666666,1
+Urban,311,2,0,image,data/MapEval-QA/Urban/Map/16_1887.jpg,Sailing Bar & Grill.,0,0.75,1
+Urban,312,3,0,image,data/MapEval-QA/Urban/Map/16_1887.jpg,Pepsi Cola Sign.,1,1.0,1
+Urban,313,1,0,image,data/MapEval-QA/Urban/Map/16_1887.jpg,Pepsi Cola Sign.,0,0.0,1
+Urban,314,3,0,image,data/MapEval-QA/Urban/Map/16_1887.jpg,Sailing Bar & Grill.,0,0.8,1
+Urban,315,2,0,image,data/MapEval-QA/Urban/Map/16_1887.jpg,Anable Basin.,1,1.0,1
+Urban,316,1,0,image,data/MapEval-QA/Urban/Map/16_1887.jpg,East River.,0,0.0,1
+Urban,317,3,0,image,data/MapEval-QA/Urban/Map/16_1887.jpg,Pepsi Cola Sign.,0,0.0,1
+Urban,318,1,0,image,data/MapEval-QA/Urban/Map/16_1898.jpg,General Hart.,0,0.8,1
+Urban,319,2,0,image,data/MapEval-QA/Urban/Map/16_1898.jpg,Dosa St.,0,0.0,1
+Urban,320,1,0,image,data/MapEval-QA/Urban/Map/16_1898.jpg,Dosa.,0,0.0,1
+Urban,321,1,0,image,data/MapEval-QA/Urban/Map/16_1898.jpg,Regal Heights Rehabilitation.,1,1.0,1
+Urban,322,2,0,image,data/MapEval-QA/Urban/Map/16_1898.jpg,Dosa.,0,0.0,1
+Urban,323,1,0,image,data/MapEval-QA/Urban/Map/16_1898.jpg,Dosa Dosa.,0,0.0,1
+Urban,324,2,0,image,data/MapEval-QA/Urban/Map/16_1898.jpg,Dosa St.,0,0.5,1
+Urban,325,1,0,image,data/MapEval-QA/Urban/Map/16_1955.jpg,East River.,1,1.0,1
+Urban,326,1,0,image,data/MapEval-QA/Urban/Map/16_1955.jpg,Belmont Island.,1,1.0,1
+Urban,327,1,0,image,data/MapEval-QA/Urban/Map/16_1955.jpg,Wall Street/Pier 11.,0,0.8888888888888888,1
+Urban,328,1,0,image,data/MapEval-QA/Urban/Map/16_1955.jpg,Hunter's Point.,0,0.6666666666666666,1
+Urban,329,4,0,image,data/MapEval-QA/Urban/Map/16_1955.jpg,Yes.,1,1.0,1
+Urban,330,4,0,image,data/MapEval-QA/Urban/Map/16_1955.jpg,Yes.,0,0.25,1
+Urban,331,4,0,image,data/MapEval-QA/Urban/Map/16_1955.jpg,Yes.,0,0.2857142857142857,1
+Urban,332,1,0,image,data/MapEval-QA/Urban/Map/16_1955.jpg,Belmont Island.,1,1.0,1
+Urban,333,1,1,image,data/MapEval-QA/Urban/Map/16_2061.jpg,210th St.,1,1.0,1
+Urban,334,1,1,image,data/MapEval-QA/Urban/Map/16_2061.jpg,Mountain Bike Trailhead.,0,0.0,1
+Urban,335,1,1,image,data/MapEval-QA/Urban/Map/16_2061.jpg,Mountain Bike Trailhead.,1,1.0,1
+Urban,336,2,1,image,data/MapEval-QA/Urban/Map/16_2061.jpg,69th Ave.,1,1.0,1
+Urban,337,1,1,image,data/MapEval-QA/Urban/Map/16_2061.jpg,St. Playground.,1,1.0,1
+Urban,338,1,1,image,data/MapEval-QA/Urban/Map/16_2061.jpg,Tesla Prep.,1,1.0,1
+Urban,339,3,1,image,data/MapEval-QA/Urban/Map/16_2061.jpg,P.,0,0.5,1
+Urban,340,1,1,image,data/MapEval-QA/Urban/Map/16_2061.jpg,73rd Ave.,1,1.0,1
+Urban,341,1,0,image,data/MapEval-QA/Urban/Map/16_2121.jpg,Main St.,1,1.0,1
+Urban,342,1,0,image,data/MapEval-QA/Urban/Map/16_2121.jpg,Bravo Trucking.,0,0.0,1
+Urban,343,1,0,image,data/MapEval-QA/Urban/Map/16_2121.jpg,Bravo Trucking.,0,0.0,1
+Urban,344,1,0,image,data/MapEval-QA/Urban/Map/16_2121.jpg,Queen's University.,0,0.4,1
+Urban,345,3,0,image,data/MapEval-QA/Urban/Map/16_2121.jpg,Bravo Trucking.,1,1.0,1
+Urban,346,2,0,image,data/MapEval-QA/Urban/Map/16_2121.jpg,Queens Hall.,1,1.0,1
+Urban,347,1,0,image,data/MapEval-QA/Urban/Map/16_2121.jpg,Queens University.,1,1.0,1
+Urban,348,1,0,image,data/MapEval-QA/Urban/Map/16_2224.jpg,William L Dickinson High School.,1,1.0,1
+Urban,349,2,0,image,data/MapEval-QA/Urban/Map/16_2224.jpg,Henry St.,1,1.0,1
+Urban,350,1,0,image,data/MapEval-QA/Urban/Map/16_2224.jpg,Harsimus Cemetery.,0,0.5,1
+Urban,351,2,0,image,data/MapEval-QA/Urban/Map/16_2224.jpg,William L Dickinson Ave.,0,0.3333333333333333,1
+Urban,352,3,0,image,data/MapEval-QA/Urban/Map/16_2224.jpg,Green.,1,1.0,1
+Urban,353,4,0,image,data/MapEval-QA/Urban/Map/16_2224.jpg,North.,1,1.0,1
+Urban,354,3,0,image,data/MapEval-QA/Urban/Map/16_2224.jpg,Harsimus Cemetery.,0,0.0,1
+Urban,355,2,0,image,data/MapEval-QA/Urban/Map/16_2224.jpg,Harsimus Cemetery.,0,0.0,1
+Urban,356,1,0,image,data/MapEval-QA/Urban/Map/16_2226.jpg,Cangiano's Marketplace.,1,1.0,1
+Urban,357,2,0,image,data/MapEval-QA/Urban/Map/16_2226.jpg,Prime Food.,0,0.0,1
+Urban,358,3,0,image,data/MapEval-QA/Urban/Map/16_2226.jpg,Green.,0,0.0,1
+Urban,359,3,0,image,data/MapEval-QA/Urban/Map/16_2226.jpg,3.,0,0.0,1
+Urban,360,3,0,image,data/MapEval-QA/Urban/Map/16_2226.jpg,Word.,1,1.0,1
+Urban,361,3,0,image,data/MapEval-QA/Urban/Map/16_2226.jpg,Restaurant.,1,1.0,1
+Urban,362,1,0,image,data/MapEval-QA/Urban/Map/16_310.jpg,Heather Garden.,1,1.0,1
+Urban,363,1,0,image,data/MapEval-QA/Urban/Map/16_310.jpg,Billings Lawn.,1,1.0,1
+Urban,364,1,0,image,data/MapEval-QA/Urban/Map/16_310.jpg,9A.,1,1.0,1
+Urban,365,3,0,image,data/MapEval-QA/Urban/Map/16_310.jpg,LAWN.,0,0.0,1
+Urban,366,3,0,image,data/MapEval-QA/Urban/Map/16_310.jpg,Green.,0,0.0,1
+Urban,367,3,0,image,data/MapEval-QA/Urban/Map/16_310.jpg,Blue.,1,1.0,1
+Urban,368,4,0,image,data/MapEval-QA/Urban/Map/16_310.jpg,Yes.,1,1.0,1
+Urban,369,2,0,image,data/MapEval-QA/Urban/Map/16_310.jpg,Heather Garden.,0,0.0,1
+Urban,370,1,0,image,data/MapEval-QA/Urban/Map/16_798.jpg,Bicentennial Veterans Memorial Park.,1,1.0,1
+Urban,371,3,0,image,data/MapEval-QA/Urban/Map/16_798.jpg,Bronx Yacht Club.,0,0.6666666666666666,1
+Urban,372,1,0,image,data/MapEval-QA/Urban/Map/16_798.jpg,Bronxia Yacht Club.,0,0.6666666666666666,1
+Urban,373,2,0,image,data/MapEval-QA/Urban/Map/16_798.jpg,Throgs Neck Exp.,0,0.6666666666666666,1
+Urban,374,4,0,image,data/MapEval-QA/Urban/Map/16_798.jpg,Yes.,1,1.0,1
+Urban,375,3,0,image,data/MapEval-QA/Urban/Map/16_798.jpg,Green.,1,1.0,1
+Urban,376,4,0,image,data/MapEval-QA/Urban/Map/16_798.jpg,Yes.,1,1.0,1
+Urban,377,2,0,image,data/MapEval-QA/Urban/Map/16_798.jpg,Bicentennial Memorial Park.,0,0.0,1
+Urban,378,1,0,image,data/MapEval-QA/Urban/Map/16_839.jpg,Blink Fitness.,0,0.0,1
+Urban,379,2,0,image,data/MapEval-QA/Urban/Map/16_839.jpg,Blink Fitness.,0,0.0,1
+Urban,380,1,0,image,data/MapEval-QA/Urban/Map/16_839.jpg,Blink Fitness.,1,1.0,1
+Urban,381,1,0,image,data/MapEval-QA/Urban/Map/16_839.jpg,Big Pun.,0,0.8,1
+Urban,382,2,0,image,data/MapEval-QA/Urban/Map/16_839.jpg,Blink Fitness.,0,0.0,1
+Urban,383,1,0,image,data/MapEval-QA/Urban/Map/16_839.jpg,St. Atho Catholic.,0,0.5714285714285714,1
+Urban,384,2,0,image,data/MapEval-QA/Urban/Map/16_839.jpg,Blink Fitness.,0,0.0,1
+Urban,385,2,0,image,data/MapEval-QA/Urban/Map/16_839.jpg,Blink Fitness.,0,0.0,1
+Urban,386,2,0,image,data/MapEval-QA/Urban/Map/16_839.jpg,Blink Fitness.,1,1.0,1
+Urban,387,1,1,image,data/MapEval-QA/Urban/Map/16_876.jpg,La Fiesta Cem.,0,0.4,1
+Urban,388,2,1,image,data/MapEval-QA/Urban/Map/16_876.jpg,Broad Ave.,1,1.0,1
+Urban,389,3,1,image,data/MapEval-QA/Urban/Map/16_876.jpg,The Post Bar.,0,0.0,1
+Urban,390,1,1,image,data/MapEval-QA/Urban/Map/16_876.jpg,The Post Bar.,1,1.0,1
+Urban,391,1,1,image,data/MapEval-QA/Urban/Map/16_876.jpg,The Post Bar.,1,1.0,1
+Urban,392,3,1,image,data/MapEval-QA/Urban/Map/16_876.jpg,Blue.,0,0.0,1
+Urban,393,3,1,image,data/MapEval-QA/Urban/Map/16_876.jpg,The Post Bar.,0,0.0,1
+Urban,394,1,0,image,data/MapEval-QA/Urban/Map/16_899.jpg,Hunts Point Riverside Park.,1,1.0,1
+Urban,395,3,0,image,data/MapEval-QA/Urban/Map/16_899.jpg,1.,0,0.0,1
+Urban,396,2,0,image,data/MapEval-QA/Urban/Map/16_899.jpg,Avenue A.,1,1.0,1
+Urban,397,1,0,image,data/MapEval-QA/Urban/Map/16_899.jpg,Nathan's.,0,0.0,1
+Urban,398,2,0,image,data/MapEval-QA/Urban/Map/16_899.jpg,Nathel & Nathel.,0,0.0,1
+Urban,399,1,0,image,data/MapEval-QA/Urban/Map/16_899.jpg,River.,0,0.0,1
+Urban,400,2,0,image,data/MapEval-QA/Urban/Map/16_899.jpg,Nathel & Nathel.,1,1.0,1
+Urban,401,3,0,image,data/MapEval-QA/Urban/Map/16_899.jpg,2.,0,0.0,1
+Rural,2,1,0,image,data/MapEval-QA/Rural/Map/10_428_280.jpg,KISSIMMEE.,0,0.5,1
+Rural,3,2,0,image,data/MapEval-QA/Rural/Map/10_428_280.jpg,St. Cloud.,0,0.6666666666666666,1
+Rural,4,2,0,image,data/MapEval-QA/Rural/Map/10_428_280.jpg,St. Cloud.,0,0.0,1
+Rural,5,1,0,image,data/MapEval-QA/Rural/Map/10_428_280.jpg,St. Cloud.,0,0.0,1
+Rural,6,2,0,image,data/MapEval-QA/Rural/Map/10_428_280.jpg,Kissimmee.,1,1.0,1
+Rural,7,1,0,image,data/MapEval-QA/Rural/Map/10_507_295.jpg,Palestina.,1,1.0,1
+Rural,8,1,0,image,data/MapEval-QA/Rural/Map/10_507_295.jpg,1.,0,0.0,1
+Rural,9,1,0,image,data/MapEval-QA/Rural/Map/10_507_295.jpg,45.,1,1.0,1
+Rural,10,4,0,image,data/MapEval-QA/Rural/Map/10_507_295.jpg,Yes.,0,0.0,1
+Rural,11,3,0,image,data/MapEval-QA/Rural/Map/10_507_295.jpg,Green.,1,1.0,1
+Rural,12,1,0,image,data/MapEval-QA/Rural/Map/10_596_319.jpg,78.,1,1.0,1
+Rural,13,1,0,image,data/MapEval-QA/Rural/Map/10_596_319.jpg,El Potrero.,0,0.5,1
+Rural,14,4,0,image,data/MapEval-QA/Rural/Map/10_596_319.jpg,Yes.,1,1.0,1
+Rural,15,3,0,image,data/MapEval-QA/Rural/Map/10_596_319.jpg,5.,0,0.0,1
+Rural,16,3,0,image,data/MapEval-QA/Rural/Map/10_596_319.jpg,Green.,1,1.0,1
+Rural,17,1,0,image,data/MapEval-QA/Rural/Map/11_1014_589.jpg,"Vda. La Castellana, Causa.",0,0.0,1
+Rural,18,3,0,image,data/MapEval-QA/Rural/Map/11_1014_589.jpg,Vda. La Castellana.,1,1.0,1
+Rural,19,3,0,image,data/MapEval-QA/Rural/Map/11_1014_589.jpg,Causa.,0,0.0,1
+Rural,20,4,0,image,data/MapEval-QA/Rural/Map/11_1014_589.jpg,Geographical features.,1,1.0,1
+Rural,21,3,0,image,data/MapEval-QA/Rural/Map/11_1014_589.jpg,Green.,0,0.6666666666666666,1
+Rural,22,1,0,image,data/MapEval-QA/Rural/Map/11_1192_648.jpg,La Villa.,1,1.0,1
+Rural,23,3,0,image,data/MapEval-QA/Rural/Map/11_1192_648.jpg,Green.,0,0.0,1
+Rural,24,3,0,image,data/MapEval-QA/Rural/Map/11_1192_648.jpg,Green.,0,0.6666666666666666,1
+Rural,25,4,0,image,data/MapEval-QA/Rural/Map/11_1192_648.jpg,Yes.,1,1.0,1
+Rural,26,4,0,image,data/MapEval-QA/Rural/Map/11_1192_648.jpg,Yes.,0,0.0,1
+Rural,27,1,0,image,data/MapEval-QA/Rural/Map/11_858_562.jpg,Three Lakes Wildlife Management Area.,1,1.0,1
+Rural,28,1,0,image,data/MapEval-QA/Rural/Map/11_858_562.jpg,Lake Marian.,1,1.0,1
+Rural,29,1,0,image,data/MapEval-QA/Rural/Map/11_858_562.jpg,Three Lakes Wildlife Management Area.,0,0.0,1
+Rural,30,4,0,image,data/MapEval-QA/Rural/Map/11_858_562.jpg,Water.,0,0.0,1
+Rural,31,4,0,image,data/MapEval-QA/Rural/Map/11_858_562.jpg,Yes.,1,1.0,1
+Rural,32,1,0,image,data/MapEval-QA/Rural/Map/12_1717_1126.jpg,Whittier.,1,1.0,1
+Rural,33,1,0,image,data/MapEval-QA/Rural/Map/12_1717_1126.jpg,Whittier.,0,0.0,1
+Rural,34,4,0,image,data/MapEval-QA/Rural/Map/12_1717_1126.jpg,Yes.,1,1.0,1
+Rural,35,4,0,image,data/MapEval-QA/Rural/Map/12_1717_1126.jpg,Yes.,1,1.0,1
+Rural,36,3,0,image,data/MapEval-QA/Rural/Map/12_1717_1126.jpg,Green.,0,0.6666666666666666,1
+Rural,37,3,0,image,data/MapEval-QA/Rural/Map/12_2029_1177.jpg,Political.,0,0.0,1
+Rural,38,3,0,image,data/MapEval-QA/Rural/Map/12_2029_1177.jpg,Blue.,1,1.0,1
+Rural,39,4,0,image,data/MapEval-QA/Rural/Map/12_2029_1177.jpg,No.,0,0.0,1
+Rural,40,4,0,image,data/MapEval-QA/Rural/Map/12_2029_1177.jpg,Yes.,1,1.0,1
+Rural,41,3,0,image,data/MapEval-QA/Rural/Map/12_2029_1177.jpg,Blue.,0,0.0,1
+Rural,42,1,0,image,data/MapEval-QA/Rural/Map/12_2393_1278.jpg,Rio Agua Negra.,0,0.5714285714285714,1
+Rural,43,1,0,image,data/MapEval-QA/Rural/Map/12_2393_1278.jpg,Rio Agua Negra.,0,0.0,1
+Rural,44,3,0,image,data/MapEval-QA/Rural/Map/12_2393_1278.jpg,Pink.,0,0.0,1
+Rural,45,4,0,image,data/MapEval-QA/Rural/Map/12_2393_1278.jpg,Yes.,1,1.0,1
+Rural,46,3,0,image,data/MapEval-QA/Rural/Map/12_2393_1278.jpg,Photo.,0,0.2857142857142857,1
+Rural,47,1,0,image,data/MapEval-QA/Rural/Map/13_3431_2244.jpg,KISSIMMEE CHAIN OF LAVES AREA WILDLIFE.,0,0.0,1
+Rural,48,1,0,image,data/MapEval-QA/Rural/Map/13_3431_2244.jpg,Kissimmee Chain of Lakes Area Wildlife.,1,1.0,1
+Rural,49,3,0,image,data/MapEval-QA/Rural/Map/13_3431_2244.jpg,Blue.,1,1.0,1
+Rural,50,4,0,image,data/MapEval-QA/Rural/Map/13_3431_2244.jpg,Yes.,1,1.0,1
+Rural,51,4,0,image,data/MapEval-QA/Rural/Map/13_3431_2244.jpg,Natural.,0,0.6666666666666666,1
+Rural,52,1,0,image,data/MapEval-QA/Rural/Map/13_4055_2352.jpg,Rigandre Piskulapa.,0,0.0,1
+Rural,53,4,0,image,data/MapEval-QA/Rural/Map/13_4055_2352.jpg,No.,0,0.0,1
+Rural,54,3,0,image,data/MapEval-QA/Rural/Map/13_4055_2352.jpg,Green.,0,0.0,1
+Rural,55,4,0,image,data/MapEval-QA/Rural/Map/13_4055_2352.jpg,Flat.,0,0.0,1
+Rural,56,1,0,image,data/MapEval-QA/Rural/Map/13_4055_2352.jpg,Riogrande Piskulpa.,0,0.0,1
+Rural,57,3,0,image,data/MapEval-QA/Rural/Map/13_4796_2556.jpg,Green and white.,0,0.5714285714285714,1
+Rural,58,4,0,image,data/MapEval-QA/Rural/Map/13_4796_2556.jpg,Yes.,0,0.0,1
+Rural,59,4,0,image,data/MapEval-QA/Rural/Map/13_4796_2556.jpg,No.,0,0.0,1
+Rural,60,3,0,image,data/MapEval-QA/Rural/Map/13_4796_2556.jpg,Green.,1,1.0,1
+Rural,61,4,0,image,data/MapEval-QA/Rural/Map/13_4796_2556.jpg,No.,0,0.18181818181818182,1
+Rural,62,3,0,image,data/MapEval-QA/Rural/Map/14_6863_4498.jpg,Tollroad.,0,0.0,1
+Rural,63,1,0,image,data/MapEval-QA/Rural/Map/14_6863_4498.jpg,Florida's STPKE (Tollroad).,0,0.75,1
+Rural,64,1,0,image,data/MapEval-QA/Rural/Map/14_6863_4498.jpg,Florida's St. PKE.,0,0.0,1
+Rural,65,4,0,image,data/MapEval-QA/Rural/Map/14_6863_4498.jpg,Horizontally.,1,1.0,1
+Rural,66,4,0,image,data/MapEval-QA/Rural/Map/14_6863_4498.jpg,Yes.,0,0.10526315789473684,1
+Rural,67,1,0,image,data/MapEval-QA/Rural/Map/14_9585_5114.jpg,River.,0,0.6666666666666666,1
+Rural,68,3,0,image,data/MapEval-QA/Rural/Map/14_9585_5114.jpg,Blue.,1,1.0,1
+Rural,69,4,0,image,data/MapEval-QA/Rural/Map/14_9585_5114.jpg,Yes.,1,1.0,1
+Rural,70,3,0,image,data/MapEval-QA/Rural/Map/14_9585_5114.jpg,Blue.,0,0.0,1
+Rural,71,4,0,image,data/MapEval-QA/Rural/Map/14_9585_5114.jpg,Yes.,1,1.0,1
+Rural,72,3,0,image,data/MapEval-QA/Rural/Map/14_9585_5120.jpg,Blue.,1,1.0,1
+Rural,73,3,0,image,data/MapEval-QA/Rural/Map/14_9585_5120.jpg,Waves.,0,0.0,1
+Rural,74,4,0,image,data/MapEval-QA/Rural/Map/14_9585_5120.jpg,No.,1,1.0,1
+Rural,75,3,0,image,data/MapEval-QA/Rural/Map/14_9585_5120.jpg,White.,0,0.0,1
+Rural,76,4,0,image,data/MapEval-QA/Rural/Map/14_9585_5120.jpg,Yes.,0,0.0,1
+Rural,77,1,0,image,data/MapEval-QA/Rural/Map/15_13725_9001.jpg,North Ox Pond.,1,1.0,1
+Rural,78,3,0,image,data/MapEval-QA/Rural/Map/15_13725_9001.jpg,Blue.,1,1.0,1
+Rural,79,1,0,image,data/MapEval-QA/Rural/Map/15_13725_9001.jpg,3.,0,0.0,1
+Rural,80,2,0,image,data/MapEval-QA/Rural/Map/15_13725_9001.jpg,North.,0,0.0,1
+Rural,81,4,0,image,data/MapEval-QA/Rural/Map/15_13725_9001.jpg,Yes.,1,1.0,1
+Rural,82,3,0,image,data/MapEval-QA/Rural/Map/15_19067_10282.jpg,Blue.,0,0.6666666666666666,1
+Rural,83,2,0,image,data/MapEval-QA/Rural/Map/15_19067_10282.jpg,Sinusoidal.,0,0.0,1
+Rural,84,2,0,image,data/MapEval-QA/Rural/Map/15_19067_10282.jpg,Right.,0,0.0,1
+Rural,85,4,0,image,data/MapEval-QA/Rural/Map/15_19067_10282.jpg,Yes.,1,1.0,1
+Rural,86,1,0,image,data/MapEval-QA/Rural/Map/15_19067_10282.jpg,Saddle.,0,0.0,1
+Rural,87,3,0,image,data/MapEval-QA/Rural/Map/16_24644_19283.jpg,Golf course.,0,0.8,1
+Rural,88,1,0,image,data/MapEval-QA/Rural/Map/16_24644_19283.jpg,Liberty National Golf Course.,1,1.0,1
+Rural,89,4,0,image,data/MapEval-QA/Rural/Map/16_24644_19283.jpg,Yes.,1,1.0,1
+Rural,90,3,0,image,data/MapEval-QA/Rural/Map/16_24644_19283.jpg,Green.,1,1.0,1
+Rural,91,4,0,image,data/MapEval-QA/Rural/Map/16_24644_19283.jpg,Yes.,0,0.3333333333333333,1
+Rural,92,1,0,image,data/MapEval-QA/Rural/Map/16_27453_18013.jpg,Creek.,0,0.6666666666666666,1
+Rural,93,3,0,image,data/MapEval-QA/Rural/Map/16_27453_18013.jpg,Blue.,1,1.0,1
+Rural,94,1,0,image,data/MapEval-QA/Rural/Map/16_27453_18013.jpg,Oval.,0,0.0,1
+Rural,95,4,0,image,data/MapEval-QA/Rural/Map/16_27453_18013.jpg,Yes.,1,1.0,1
+Rural,96,3,0,image,data/MapEval-QA/Rural/Map/16_27453_18013.jpg,Blue.,0,0.0,1
+Rural,97,1,0,image,data/MapEval-QA/Rural/Map/16_38347_20480.jpg,River.,0,0.6666666666666666,1
+Rural,98,1,0,image,data/MapEval-QA/Rural/Map/16_38347_20480.jpg,3.,0,0.0,1
+Rural,99,3,0,image,data/MapEval-QA/Rural/Map/16_38347_20480.jpg,Blue.,0,0.0,1
+Rural,100,4,0,image,data/MapEval-QA/Rural/Map/16_38347_20480.jpg,Curves.,0,0.5,1
+Rural,101,3,0,image,data/MapEval-QA/Rural/Map/16_38347_20480.jpg,White.,0,0.0,1
+Urban,2,1,0,mismatch,data/MapEval-QA/Urban/Map/12_2.jpg,Hudson.,0,0.0,1
+Urban,3,1,0,mismatch,data/MapEval-QA/Urban/Map/12_2.jpg,New York and Massachusetts.,0,0.6666666666666666,1
+Urban,4,2,0,mismatch,data/MapEval-QA/Urban/Map/12_2.jpg,Van Cortlandt Park.,0,0.4,1
+Urban,5,1,0,mismatch,data/MapEval-QA/Urban/Map/12_2.jpg,Queensboro Bridge.,0,0.4,1
+Urban,6,2,0,mismatch,data/MapEval-QA/Urban/Map/12_2.jpg,Van Cortlandt Park.,0,0.2222222222222222,1
+Urban,7,2,0,mismatch,data/MapEval-QA/Urban/Map/12_2.jpg,Bronx-Ryan-Wyndham.,0,0.0,1
+Urban,8,2,0,mismatch,data/MapEval-QA/Urban/Map/12_2.jpg,Van Cortlandt Park.,0,0.4,1
+Urban,9,2,0,mismatch,data/MapEval-QA/Urban/Map/12_2.jpg,Kingsbridge.,0,0.0,1
+Urban,10,1,0,mismatch,data/MapEval-QA/Urban/Map/12_3.jpg,Orchard Beach.,0,0.0,1
+Urban,11,1,0,mismatch,data/MapEval-QA/Urban/Map/12_3.jpg,Orchard Beach.,0,0.0,1
+Urban,12,1,0,mismatch,data/MapEval-QA/Urban/Map/12_3.jpg,1.,0,0.0,1
+Urban,13,2,0,mismatch,data/MapEval-QA/Urban/Map/12_3.jpg,Orchard Beach.,0,0.0,1
+Urban,14,2,0,mismatch,data/MapEval-QA/Urban/Map/12_3.jpg,Execution Rocks Lighthouse.,0,0.0,1
+Urban,15,1,0,mismatch,data/MapEval-QA/Urban/Map/12_3.jpg,I-95.,1,1.0,1
+Urban,16,2,0,mismatch,data/MapEval-QA/Urban/Map/12_3.jpg,Execution Rocks Lighthouse.,0,0.0,1
+Urban,17,2,0,mismatch,data/MapEval-QA/Urban/Map/12_3.jpg,Orchard Beach.,0,0.0,1
+Urban,18,2,0,mismatch,data/MapEval-QA/Urban/Map/12_3.jpg,Orchard Beach.,0,0.0,1
+Urban,19,1,0,mismatch,data/MapEval-QA/Urban/Map/13_111.jpg,Prince's Bay.,0,0.0,1
+Urban,20,2,0,mismatch,data/MapEval-QA/Urban/Map/13_111.jpg,Tottenville High School.,0,0.0,1
+Urban,21,1,0,mismatch,data/MapEval-QA/Urban/Map/13_111.jpg,Prince's Bay.,0,0.0,1
+Urban,22,2,0,mismatch,data/MapEval-QA/Urban/Map/13_111.jpg,Tottenville High School.,0,0.0,1
+Urban,23,1,0,mismatch,data/MapEval-QA/Urban/Map/13_111.jpg,Prince's Bay.,0,0.0,1
+Urban,24,1,0,mismatch,data/MapEval-QA/Urban/Map/13_111.jpg,Tottenville High School.,0,0.0,1
+Urban,25,3,0,mismatch,data/MapEval-QA/Urban/Map/13_111.jpg,Prince's Bay Pond Park.,0,0.0,1
+Urban,26,2,0,mismatch,data/MapEval-QA/Urban/Map/13_111.jpg,Tottenville High School.,0,0.0,1
+Urban,27,1,0,mismatch,data/MapEval-QA/Urban/Map/13_22.jpg,American Dream.,0,0.0,1
+Urban,28,2,0,mismatch,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.0,1
+Urban,29,1,0,mismatch,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.0,1
+Urban,30,2,0,mismatch,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.0,1
+Urban,31,2,0,mismatch,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.0,1
+Urban,32,2,0,mismatch,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.0,1
+Urban,33,1,0,mismatch,data/MapEval-QA/Urban/Map/13_22.jpg,American Dream.,0,0.0,1
+Urban,34,2,0,mismatch,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.0,1
+Urban,35,2,0,mismatch,data/MapEval-QA/Urban/Map/13_22.jpg,Hilton Meadowlands.,0,0.0,1
+Urban,36,1,0,mismatch,data/MapEval-QA/Urban/Map/13_25.jpg,WOODS.,0,0.0,1
+Urban,37,1,0,mismatch,data/MapEval-QA/Urban/Map/13_25.jpg,I-90.,0,0.5,1
+Urban,38,1,0,mismatch,data/MapEval-QA/Urban/Map/13_25.jpg,Randall's Island Wards Island.,0,0.0,1
+Urban,39,3,0,mismatch,data/MapEval-QA/Urban/Map/13_25.jpg,Wards Island.,0,0.0,1
+Urban,40,2,0,mismatch,data/MapEval-QA/Urban/Map/13_25.jpg,RANDALLS AND WARDS ISLAND.,0,0.0,1
+Urban,41,1,0,mismatch,data/MapEval-QA/Urban/Map/13_25.jpg,HARLEM.,0,0.0,1
+Urban,42,2,0,mismatch,data/MapEval-QA/Urban/Map/13_25.jpg,RANDALLS AND WARDS ISLAND.,0,0.0,1
+Urban,43,1,0,mismatch,data/MapEval-QA/Urban/Map/13_25.jpg,Randall's Island Rands and Wards.,0,0.0,1
+Urban,44,2,0,mismatch,data/MapEval-QA/Urban/Map/13_25.jpg,5th Ave.,0,0.0,1
+Urban,45,1,0,mismatch,data/MapEval-QA/Urban/Map/13_8.jpg,Hudson Park.,0,0.0,1
+Urban,46,2,0,mismatch,data/MapEval-QA/Urban/Map/13_8.jpg,Hudson Park.,0,0.0,1
+Urban,47,1,0,mismatch,data/MapEval-QA/Urban/Map/13_8.jpg,Hudson.,0,0.0,1
+Urban,48,2,0,mismatch,data/MapEval-QA/Urban/Map/13_8.jpg,Fort Tryon Park.,0,0.0,1
+Urban,49,2,0,mismatch,data/MapEval-QA/Urban/Map/13_8.jpg,Hudson Park.,0,0.0,1
+Urban,50,2,0,mismatch,data/MapEval-QA/Urban/Map/13_8.jpg,Hudson Park.,0,0.0,1
+Urban,51,2,0,mismatch,data/MapEval-QA/Urban/Map/13_8.jpg,Hudson Park.,0,0.0,1
+Urban,52,2,0,mismatch,data/MapEval-QA/Urban/Map/13_8.jpg,Hudson Park.,0,0.0,1
+Urban,53,2,0,mismatch,data/MapEval-QA/Urban/Map/13_86.jpg,Victory Blvd.,0,0.0,1
+Urban,54,2,0,mismatch,data/MapEval-QA/Urban/Map/13_86.jpg,Tremley Point.,0,0.0,1
+Urban,55,1,0,mismatch,data/MapEval-QA/Urban/Map/13_86.jpg,Tremley Point.,0,0.0,1
+Urban,56,1,0,mismatch,data/MapEval-QA/Urban/Map/13_86.jpg,Tremley Point.,0,0.0,1
+Urban,57,2,0,mismatch,data/MapEval-QA/Urban/Map/13_86.jpg,Tremley Point.,0,0.0,1
+Urban,58,2,0,mismatch,data/MapEval-QA/Urban/Map/13_86.jpg,Tremley Point.,0,0.0,1
+Urban,59,2,0,mismatch,data/MapEval-QA/Urban/Map/13_86.jpg,Victory Blvd.,0,0.0,1
+Urban,60,2,0,mismatch,data/MapEval-QA/Urban/Map/13_86.jpg,Tremley Point.,0,0.0,1
+Urban,61,2,0,mismatch,data/MapEval-QA/Urban/Map/13_86.jpg,Victory Blvd.,0,0.0,1
+Urban,62,2,0,mismatch,data/MapEval-QA/Urban/Map/14_106.jpg,Riverside Park South.,0,0.0,1
+Urban,63,1,0,mismatch,data/MapEval-QA/Urban/Map/14_106.jpg,New York and New Jersey.,0,1.0,1
+Urban,64,1,0,mismatch,data/MapEval-QA/Urban/Map/14_106.jpg,Riverside Park South.,0,0.0,1
+Urban,65,2,0,mismatch,data/MapEval-QA/Urban/Map/14_106.jpg,Riverside Park South.,0,0.0,1
+Urban,66,3,0,mismatch,data/MapEval-QA/Urban/Map/14_106.jpg,440.,0,0.6666666666666666,1
+Urban,67,3,0,mismatch,data/MapEval-QA/Urban/Map/14_106.jpg,Lincoln Center for the Performing Arts.,0,0.0,1
+Urban,68,2,0,mismatch,data/MapEval-QA/Urban/Map/14_106.jpg,South.,0,0.0,1
+Urban,69,1,0,mismatch,data/MapEval-QA/Urban/Map/14_106.jpg,Riverside Park South.,0,0.0,1
+Urban,70,2,0,mismatch,data/MapEval-QA/Urban/Map/14_108.jpg,The Noguchi Museum.,0,0.0,1
+Urban,71,1,0,mismatch,data/MapEval-QA/Urban/Map/14_108.jpg,The Noguchi Museum.,0,0.2222222222222222,1
+Urban,72,2,0,mismatch,data/MapEval-QA/Urban/Map/14_108.jpg,E 79th St.,0,0.0,1
+Urban,73,1,0,mismatch,data/MapEval-QA/Urban/Map/14_108.jpg,The Noguchi Museum.,0,0.25,1
+Urban,74,2,0,mismatch,data/MapEval-QA/Urban/Map/14_108.jpg,East River.,0,0.0,1
+Urban,75,1,0,mismatch,data/MapEval-QA/Urban/Map/14_108.jpg,10.,0,0.0,1
+Urban,76,2,0,mismatch,data/MapEval-QA/Urban/Map/14_108.jpg,The Noguchi Museum of Arts and Design.,0,0.0,1
+Urban,77,2,0,mismatch,data/MapEval-QA/Urban/Map/14_108.jpg,East River.,0,0.0,1
+Urban,78,1,0,mismatch,data/MapEval-QA/Urban/Map/14_75.jpg,Harlem River.,0,0.5,1
+Urban,79,2,0,mismatch,data/MapEval-QA/Urban/Map/14_75.jpg,HARLEM ROAD PARK.,0,0.0,1
+Urban,80,1,0,mismatch,data/MapEval-QA/Urban/Map/14_75.jpg,Mott Haven.,0,0.0,1
+Urban,81,1,0,mismatch,data/MapEval-QA/Urban/Map/14_75.jpg,1st Ave.,0,0.0,1
+Urban,82,2,0,mismatch,data/MapEval-QA/Urban/Map/14_75.jpg,Bridge.,0,0.0,1
+Urban,83,1,0,mismatch,data/MapEval-QA/Urban/Map/14_75.jpg,1st Ave.,0,0.5714285714285714,1
+Urban,84,2,0,mismatch,data/MapEval-QA/Urban/Map/14_75.jpg,HARLEM RIVER PARK.,0,0.0,1
+Urban,85,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1271.jpg,Best Buy.,0,0.0,1
+Urban,86,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1271.jpg,Best Buy.,0,0.0,1
+Urban,87,2,0,mismatch,data/MapEval-QA/Urban/Map/15_1271.jpg,Best Buy.,0,0.0,1
+Urban,88,2,0,mismatch,data/MapEval-QA/Urban/Map/15_1271.jpg,24th Ave.,0,0.0,1
+Urban,89,2,0,mismatch,data/MapEval-QA/Urban/Map/15_1271.jpg,Belitikwy.,0,0.0,1
+Urban,90,2,0,mismatch,data/MapEval-QA/Urban/Map/15_1271.jpg,24th Ave.,0,0.5,1
+Urban,91,2,0,mismatch,data/MapEval-QA/Urban/Map/15_1271.jpg,Best Buy.,0,0.0,1
+Urban,92,2,0,mismatch,data/MapEval-QA/Urban/Map/15_1271.jpg,Best Buy.,0,0.0,1
+Urban,93,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1319.jpg,Bay 50 St.,0,0.0,1
+Urban,94,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1319.jpg,Bay 50 St.,0,0.0,1
+Urban,95,2,0,mismatch,data/MapEval-QA/Urban/Map/15_1319.jpg,Bay 50 St.,0,0.0,1
+Urban,96,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1319.jpg,Bay 50 St.,0,0.0,1
+Urban,97,2,0,mismatch,data/MapEval-QA/Urban/Map/15_1319.jpg,Bay 50 St.,0,0.0,1
+Urban,98,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1319.jpg,Bay 50 St.,0,0.0,1
+Urban,99,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1319.jpg,Bay 50 St.,0,0.0,1
+Urban,100,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1319.jpg,Bay 50 St.,0,0.0,1
+Urban,101,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1500.jpg,Our Lady Star of the Huguenot.,0,0.0,1
+Urban,102,2,0,mismatch,data/MapEval-QA/Urban/Map/15_1500.jpg,Our Lady Star of the Huguenot Hospital.,0,0.0,1
+Urban,103,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1500.jpg,Drumgoole Rd W.,0,0.0,1
+Urban,104,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1500.jpg,Drumgoole Rd W.,0,0.0,1
+Urban,105,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1500.jpg,Dungrove Rd W.,0,0.0,1
+Urban,106,3,0,mismatch,data/MapEval-QA/Urban/Map/15_1500.jpg,Bus.,0,0.0,1
+Urban,107,1,0,mismatch,data/MapEval-QA/Urban/Map/15_1500.jpg,Our Lady Star of the Huguenot.,0,0.0,1
+Urban,108,3,0,mismatch,data/MapEval-QA/Urban/Map/15_1500.jpg,Hospital.,0,0.0,1
+Urban,109,2,0,mismatch,data/MapEval-QA/Urban/Map/15_314.jpg,ICAHN.,0,0.0,1
+Urban,110,3,0,mismatch,data/MapEval-QA/Urban/Map/15_314.jpg,Treatment.,0,0.0,1
+Urban,111,2,0,mismatch,data/MapEval-QA/Urban/Map/15_314.jpg,ICAH SALT MOTTE.,0,0.0,1
+Urban,112,1,0,mismatch,data/MapEval-QA/Urban/Map/15_314.jpg,Wards Island.,0,0.0,1
+Urban,113,2,0,mismatch,data/MapEval-QA/Urban/Map/15_314.jpg,RANDALLS.,0,0.0,1
+Urban,114,1,0,mismatch,data/MapEval-QA/Urban/Map/15_314.jpg,Icahn.,0,0.0,1
+Urban,115,2,0,mismatch,data/MapEval-QA/Urban/Map/15_314.jpg,Little Hail.,0,0.0,1
+Urban,116,1,0,mismatch,data/MapEval-QA/Urban/Map/15_314.jpg,ICAHN ST.,0,0.0,1
+Urban,117,1,0,mismatch,data/MapEval-QA/Urban/Map/15_345.jpg,Hudson.,0,0.0,1
+Urban,118,1,0,mismatch,data/MapEval-QA/Urban/Map/15_345.jpg,Shell.,0,0.0,1
+Urban,119,3,0,mismatch,data/MapEval-QA/Urban/Map/15_345.jpg,3rd Ave.,0,0.0,1
+Urban,120,1,0,mismatch,data/MapEval-QA/Urban/Map/15_345.jpg,Ward's Island.,0,0.0,1
+Urban,121,3,0,mismatch,data/MapEval-QA/Urban/Map/15_345.jpg,Athletics.,0,0.0,1
+Urban,122,3,0,mismatch,data/MapEval-QA/Urban/Map/15_345.jpg,Blue.,1,1.0,1
+Urban,123,3,0,mismatch,data/MapEval-QA/Urban/Map/15_345.jpg,Ward's Island.,0,0.0,1
+Urban,124,3,0,mismatch,data/MapEval-QA/Urban/Map/15_345.jpg,Shell.,0,0.0,1
+Urban,125,1,1,mismatch,data/MapEval-QA/Urban/Map/15_394.jpg,St. Mary's Hospital For Children.,0,0.2,1
+Urban,126,1,1,mismatch,data/MapEval-QA/Urban/Map/15_394.jpg,28th.,0,0.0,1
+Urban,127,1,1,mismatch,data/MapEval-QA/Urban/Map/15_394.jpg,St. Mary's River.,0,0.16666666666666666,1
+Urban,128,3,1,mismatch,data/MapEval-QA/Urban/Map/15_394.jpg,Hospital.,0,0.0,1
+Urban,129,1,1,mismatch,data/MapEval-QA/Urban/Map/15_394.jpg,31st Rd.,0,0.0,1
+Urban,130,3,1,mismatch,data/MapEval-QA/Urban/Map/15_394.jpg,Hospital.,0,0.0,1
+Urban,131,2,1,mismatch,data/MapEval-QA/Urban/Map/15_394.jpg,North.,0,0.6666666666666666,1
+Urban,132,2,1,mismatch,data/MapEval-QA/Urban/Map/15_394.jpg,St. Mary's Hospital For Children.,0,0.0,1
+Urban,133,1,0,mismatch,data/MapEval-QA/Urban/Map/15_547.jpg,Magnolia Bakery.,0,0.0,1
+Urban,134,2,0,mismatch,data/MapEval-QA/Urban/Map/15_547.jpg,WEST VILLAGE.,0,0.0,1
+Urban,135,2,0,mismatch,data/MapEval-QA/Urban/Map/15_547.jpg,Pacific Ocean.,0,0.0,1
+Urban,136,2,0,mismatch,data/MapEval-QA/Urban/Map/15_547.jpg,W 11th St.,0,0.4,1
+Urban,137,2,0,mismatch,data/MapEval-QA/Urban/Map/15_547.jpg,WEST VILLAGE STREET.,0,0.0,1
+Urban,138,3,0,mismatch,data/MapEval-QA/Urban/Map/15_547.jpg,Blue.,0,0.0,1
+Urban,139,3,0,mismatch,data/MapEval-QA/Urban/Map/15_547.jpg,Blue.,0,0.0,1
+Urban,140,2,0,mismatch,data/MapEval-QA/Urban/Map/15_547.jpg,WEST VILLAGE.,0,0.0,1
+Urban,141,1,0,mismatch,data/MapEval-QA/Urban/Map/15_550.jpg,Skyport Mall.,0,0.0,1
+Urban,142,2,0,mismatch,data/MapEval-QA/Urban/Map/15_550.jpg,E 25th St.,0,0.0,1
+Urban,143,2,0,mismatch,data/MapEval-QA/Urban/Map/15_550.jpg,StuyTown.,0,0.0,1
+Urban,144,3,0,mismatch,data/MapEval-QA/Urban/Map/15_550.jpg,Skyport Mall.,0,0.0,1
+Urban,145,1,0,mismatch,data/MapEval-QA/Urban/Map/15_550.jpg,Peter Cooper Village.,0,0.4,1
+Urban,146,2,0,mismatch,data/MapEval-QA/Urban/Map/15_550.jpg,Peter Cooper Village.,0,0.0,1
+Urban,147,2,0,mismatch,data/MapEval-QA/Urban/Map/15_550.jpg,Skyport Mall.,0,0.0,1
+Urban,148,2,0,mismatch,data/MapEval-QA/Urban/Map/15_577.jpg,Lowe's Home Improvement.,0,0.0,1
+Urban,149,2,0,mismatch,data/MapEval-QA/Urban/Map/15_577.jpg,Joseph J. Jaroschak Field.,0,0.0,1
+Urban,150,1,0,mismatch,data/MapEval-QA/Urban/Map/15_577.jpg,Lowe's Home Improvement.,0,0.0,1
+Urban,151,2,0,mismatch,data/MapEval-QA/Urban/Map/15_577.jpg,Joseph J. Jaroschak Field.,0,0.0,1
+Urban,152,2,0,mismatch,data/MapEval-QA/Urban/Map/15_577.jpg,Joseph J. Jaroschak Field.,0,0.0,1
+Urban,153,3,0,mismatch,data/MapEval-QA/Urban/Map/15_577.jpg,Food.,0,0.0,1
+Urban,154,2,0,mismatch,data/MapEval-QA/Urban/Map/15_577.jpg,Joseph J. Jaroschak Field.,0,0.0,1
+Urban,155,2,0,mismatch,data/MapEval-QA/Urban/Map/15_577.jpg,Joseph J. Jaroschak Field.,0,0.0,1
+Urban,156,1,0,mismatch,data/MapEval-QA/Urban/Map/15_636.jpg,St. John.,0,0.0,1
+Urban,157,3,0,mismatch,data/MapEval-QA/Urban/Map/15_636.jpg,St. John Cemetery.,0,0.0,1
+Urban,158,1,0,mismatch,data/MapEval-QA/Urban/Map/15_636.jpg,Impact Sports Club.,0,0.0,1
+Urban,159,3,0,mismatch,data/MapEval-QA/Urban/Map/15_636.jpg,Restaurant.,0,0.6666666666666666,1
+Urban,160,1,0,mismatch,data/MapEval-QA/Urban/Map/15_636.jpg,St. John Cemetery.,0,0.0,1
+Urban,161,3,0,mismatch,data/MapEval-QA/Urban/Map/15_636.jpg,Elwell Crescent.,0,0.0,1
+Urban,162,4,0,mismatch,data/MapEval-QA/Urban/Map/15_636.jpg,No.,0,0.0,1
+Urban,163,3,0,mismatch,data/MapEval-QA/Urban/Map/15_636.jpg,Green.,0,0.0,1
+Urban,164,1,0,mismatch,data/MapEval-QA/Urban/Map/15_663.jpg,FDR.,0,0.0,1
+Urban,165,2,0,mismatch,data/MapEval-QA/Urban/Map/15_663.jpg,Pearl St.,0,0.0,1
+Urban,166,3,0,mismatch,data/MapEval-QA/Urban/Map/15_663.jpg,Hot Yoga.,0,0.4,1
+Urban,167,1,0,mismatch,data/MapEval-QA/Urban/Map/15_663.jpg,St. James.,0,0.4,1
+Urban,168,2,0,mismatch,data/MapEval-QA/Urban/Map/15_663.jpg,East River.,0,0.0,1
+Urban,169,3,0,mismatch,data/MapEval-QA/Urban/Map/15_663.jpg,White.,0,0.0,1
+Urban,170,2,0,mismatch,data/MapEval-QA/Urban/Map/15_663.jpg,Pearl St.,0,0.0,1
+Urban,171,2,0,mismatch,data/MapEval-QA/Urban/Map/15_663.jpg,Broadway.,0,0.0,1
+Urban,172,1,0,mismatch,data/MapEval-QA/Urban/Map/15_665.jpg,Corlears Hook.,0,0.0,1
+Urban,173,1,0,mismatch,data/MapEval-QA/Urban/Map/15_665.jpg,East River.,1,1.0,1
+Urban,174,1,0,mismatch,data/MapEval-QA/Urban/Map/15_665.jpg,Corlears Hook.,0,0.0,1
+Urban,175,1,0,mismatch,data/MapEval-QA/Urban/Map/15_665.jpg,East River Park.,0,0.0,1
+Urban,176,2,0,mismatch,data/MapEval-QA/Urban/Map/15_665.jpg,East River Park.,0,0.0,1
+Urban,177,2,0,mismatch,data/MapEval-QA/Urban/Map/15_665.jpg,East River Park.,0,0.36363636363636365,1
+Urban,178,2,0,mismatch,data/MapEval-QA/Urban/Map/15_665.jpg,East River Park.,0,0.0,1
+Urban,179,1,0,mismatch,data/MapEval-QA/Urban/Map/15_665.jpg,East River.,1,1.0,1
+Urban,180,1,0,mismatch,data/MapEval-QA/Urban/Map/15_842.jpg,Mississippi.,0,0.0,1
+Urban,181,2,0,mismatch,data/MapEval-QA/Urban/Map/15_842.jpg,Rockaway Park.,0,0.4,1
+Urban,182,1,0,mismatch,data/MapEval-QA/Urban/Map/15_842.jpg,120th Ave.,0,0.0,1
+Urban,183,3,0,mismatch,data/MapEval-QA/Urban/Map/15_842.jpg,Food World.,0,0.0,1
+Urban,184,3,0,mismatch,data/MapEval-QA/Urban/Map/15_842.jpg,116th Ave.,0,0.0,1
+Urban,185,1,0,mismatch,data/MapEval-QA/Urban/Map/15_842.jpg,116th Ave.,0,0.0,1
+Urban,186,1,0,mismatch,data/MapEval-QA/Urban/Map/15_842.jpg,Auto Parts.,0,0.0,1
+Urban,187,3,0,mismatch,data/MapEval-QA/Urban/Map/15_842.jpg,Blue.,1,1.0,1
+Urban,188,2,0,mismatch,data/MapEval-QA/Urban/Map/15_842.jpg,Rockaway Park.,0,0.4,1
+Urban,189,1,0,mismatch,data/MapEval-QA/Urban/Map/15_984.jpg,Bayonne Bridge.,0,0.0,1
+Urban,190,1,0,mismatch,data/MapEval-QA/Urban/Map/15_984.jpg,Bayonne Bridge.,0,0.0,1
+Urban,191,3,0,mismatch,data/MapEval-QA/Urban/Map/15_984.jpg,Bayonne Bridge.,0,0.0,1
+Urban,192,1,0,mismatch,data/MapEval-QA/Urban/Map/15_984.jpg,Dennis P. Collins Park.,0,0.0,1
+Urban,193,2,0,mismatch,data/MapEval-QA/Urban/Map/15_984.jpg,Bayonne Bridge.,0,0.0,1
+Urban,194,1,0,mismatch,data/MapEval-QA/Urban/Map/15_984.jpg,Bayonne Bridge.,0,0.0,1
+Urban,195,1,0,mismatch,data/MapEval-QA/Urban/Map/15_984.jpg,Bayonne Bridge.,0,0.0,1
+Urban,196,1,0,mismatch,data/MapEval-QA/Urban/Map/15_984.jpg,Bayonne Bridge.,0,0.0,1
+Urban,197,2,0,mismatch,data/MapEval-QA/Urban/Map/15_984.jpg,Bayonne Bridge.,0,0.0,1
+Urban,198,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1017.jpg,Harding Park.,0,0.0,1
+Urban,199,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1017.jpg,Harding Park.,0,0.3333333333333333,1
+Urban,200,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1017.jpg,Harding Park.,0,0.0,1
+Urban,201,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1017.jpg,River.,0,0.0,1
+Urban,202,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1017.jpg,Harding Park.,0,0.0,1
+Urban,203,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1017.jpg,BSL.,0,0.0,1
+Urban,204,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1017.jpg,Yes.,1,1.0,1
+Urban,205,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1017.jpg,No.,0,0.0,1
+Urban,206,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1017.jpg,Harding Park.,0,0.3333333333333333,1
+Urban,207,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1162.jpg,Madrag Corporate Headquarters.,0,0.0,1
+Urban,208,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1162.jpg,Thames.,0,0.0,1
+Urban,209,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1162.jpg,Westside.,0,0.0,1
+Urban,210,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1162.jpg,Westside Trans.,0,0.0,1
+Urban,211,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1162.jpg,Westside.,0,0.0,1
+Urban,212,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1162.jpg,Madrag Corporate Headquarters.,0,0.0,1
+Urban,213,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1162.jpg,Westside.,0,0.0,1
+Urban,214,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1162.jpg,North.,0,0.0,1
+Urban,215,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1176.jpg,The Ravine.,0,0.0,1
+Urban,216,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1176.jpg,The Ravine.,0,0.0,1
+Urban,217,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1176.jpg,Train.,0,0.0,1
+Urban,218,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1176.jpg,Huddleston Arch.,0,0.0,1
+Urban,219,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1176.jpg,NBCNJS.,0,0.0,1
+Urban,220,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1176.jpg,No.,0,0.0,1
+Urban,221,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1176.jpg,Road map.,0,0.16666666666666666,1
+Urban,222,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1176.jpg,Law.,0,0.0,1
+Urban,223,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1331.jpg,Cross Island Pkwy.,0,0.0,1
+Urban,224,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1331.jpg,Atlantic.,0,0.0,1
+Urban,225,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1331.jpg,Cross Island Pkwy.,0,0.0,1
+Urban,226,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1331.jpg,The Americana.,0,0.0,1
+Urban,227,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1331.jpg,Cross Island Dr.,0,0.0,1
+Urban,228,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1331.jpg,Cross Island Pkwy.,0,0.0,1
+Urban,229,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1331.jpg,Cross Island Pkwy.,0,0.0,1
+Urban,230,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1331.jpg,South.,0,0.0,1
+Urban,231,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1355.jpg,Neufeld (Elephant) Playground.,0,0.0,1
+Urban,232,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1355.jpg,Roosevelt Memorial.,0,0.0,1
+Urban,233,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1355.jpg,W77th St.,0,0.0,1
+Urban,234,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1355.jpg,Neufeld (Elephant) Playground.,0,0.0,1
+Urban,235,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1355.jpg,Neufeld (Elephant) Playground.,0,0.0,1
+Urban,236,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1355.jpg,10.,0,0.0,1
+Urban,237,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1355.jpg,Blue.,1,1.0,1
+Urban,238,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1355.jpg,Beacon Street.,0,0.0,1
+Urban,239,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1541.jpg,Weehawken Dueling Grounds.,0,0.0,1
+Urban,240,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1541.jpg,"Hamilton Park, King Ave, Weehawken Grounds, Port Imperial Blvd, Duer Pl, Bon Pl.",0,0.0,1
+Urban,241,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1541.jpg,Hamilton Park.,0,0.0,1
+Urban,242,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1541.jpg,King Ave.,0,0.0,1
+Urban,243,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1541.jpg,No.,0,0.0,1
+Urban,244,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1541.jpg,Green.,1,1.0,1
+Urban,245,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1541.jpg,Yes.,1,1.0,1
+Urban,246,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1541.jpg,Port Imperial Blvd.,0,0.0,1
+Urban,247,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1661.jpg,Fairway.,0,0.0,1
+Urban,248,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1661.jpg,S Service Rd.,0,0.0,1
+Urban,249,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1661.jpg,Fairway Dr.,0,0.0,1
+Urban,250,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1661.jpg,495.,0,0.0,1
+Urban,251,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1661.jpg,495.,0,0.0,1
+Urban,252,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1661.jpg,Horizon Rd.,0,0.0,1
+Urban,253,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1661.jpg,Horizon Rd.,0,0.0,1
+Urban,254,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1675.jpg,Gotham.,0,0.0,1
+Urban,255,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1675.jpg,44th.,0,0.0,1
+Urban,256,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1675.jpg,Gotham Way.,0,0.0,1
+Urban,257,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1675.jpg,White.,0,0.0,1
+Urban,258,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1675.jpg,No.,0,0.0,1
+Urban,259,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1675.jpg,10.,0,0.0,1
+Urban,260,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1675.jpg,Yes.,1,1.0,1
+Urban,261,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1675.jpg,Single lane.,1,1.0,1
+Urban,262,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1685.jpg,Roosevelt Island.,0,0.0,1
+Urban,263,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1685.jpg,Roosevelt Island.,0,0.0,1
+Urban,264,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1685.jpg,Vacation.,0,0.0,1
+Urban,265,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1685.jpg,Roosevelt Island.,0,0.0,1
+Urban,266,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1685.jpg,Astoria.,0,0.0,1
+Urban,267,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1685.jpg,Roosevelt Island.,0,0.0,1
+Urban,268,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1685.jpg,Asteria.,0,0.0,1
+Urban,269,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1685.jpg,Wall/Steel/Pier.,0,0.0,1
+Urban,270,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1701.jpg,World's Fair Marina Banquet.,0,0.0,1
+Urban,271,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1701.jpg,World's Fair Marina Banquet.,0,0.0,1
+Urban,272,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1701.jpg,Marina.,0,0.0,1
+Urban,273,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1701.jpg,World's Fair.,0,0.0,1
+Urban,274,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1701.jpg,World's Fair Marina Banquet.,0,0.0,1
+Urban,275,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1701.jpg,No.,0,0.0,1
+Urban,276,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1701.jpg,Ferry.,1,1.0,1
+Urban,277,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1701.jpg,No.,0,0.0,1
+Urban,278,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1750.jpg,Queensboro Bridge.,0,0.0,1
+Urban,279,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1750.jpg,Blue.,1,1.0,1
+Urban,280,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1750.jpg,Roosevelt.,0,0.0,1
+Urban,281,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1750.jpg,Parking.,0,0.0,1
+Urban,282,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1750.jpg,Yes.,1,1.0,1
+Urban,283,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1750.jpg,Street map.,0,0.4,1
+Urban,284,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1750.jpg,Yes.,1,1.0,1
+Urban,285,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1750.jpg,Orange.,0,0.0,1
+Urban,286,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1806.jpg,Turning Point.,0,0.0,1
+Urban,287,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1806.jpg,HOBKEN.,0,0.0,1
+Urban,288,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1806.jpg,The Hudson Tea Buildings.,0,0.0,1
+Urban,289,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1806.jpg,Turning Point.,0,0.0,1
+Urban,290,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1806.jpg,The Hudson Tea Buildings.,0,0.0,1
+Urban,291,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1806.jpg,Pier 13 Hoboken.,0,0.0,1
+Urban,292,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1806.jpg,Turning Point.,0,0.0,1
+Urban,293,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1806.jpg,No.,0,0.0,1
+Urban,294,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1817.jpg,The River Club of New York.,0,0.0,1
+Urban,295,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1817.jpg,Memorial Hospital.,0,0.0,1
+Urban,296,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1817.jpg,The River Club of New York.,0,0.2,1
+Urban,297,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1817.jpg,Boat.,0,0.3333333333333333,1
+Urban,298,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1817.jpg,E 52nd St.,0,0.0,1
+Urban,299,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1817.jpg,Green.,0,0.0,1
+Urban,300,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1817.jpg,The River Club of New York.,0,0.0,1
+Urban,301,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1817.jpg,I.,0,0.0,1
+Urban,302,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1887.jpg,East River.,1,1.0,1
+Urban,303,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1887.jpg,East River.,0,0.0,1
+Urban,304,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1887.jpg,Pepsi Cola Sign.,0,0.0,1
+Urban,305,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1887.jpg,Anable Basin Sailing Bar & Grill.,0,0.0,1
+Urban,306,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1887.jpg,East River.,0,0.0,1
+Urban,307,4,0,mismatch,data/MapEval-QA/Urban/Map/16_1887.jpg,East.,0,0.0,1
+Urban,308,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1887.jpg,East River.,0,0.0,1
+Urban,309,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1887.jpg,Hospital.,1,1.0,1
+Urban,310,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1898.jpg,Dosa Playground.,0,0.0,1
+Urban,311,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1898.jpg,Dosa Dosa.,0,0.0,1
+Urban,312,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1898.jpg,Dosa Playground.,0,0.0,1
+Urban,313,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1898.jpg,Dosa Playground.,0,0.0,1
+Urban,314,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1898.jpg,General HART Playground.,0,0.0,1
+Urban,315,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1898.jpg,Lower Manhattan.,0,0.0,1
+Urban,316,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1898.jpg,Dosa Dosa.,0,0.0,1
+Urban,317,3,0,mismatch,data/MapEval-QA/Urban/Map/16_1898.jpg,Bus.,0,0.0,1
+Urban,318,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1955.jpg,Hunter's Point.,0,0.0,1
+Urban,319,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1955.jpg,East River.,0,0.0,1
+Urban,320,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1955.jpg,East River.,0,0.0,1
+Urban,321,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1955.jpg,Hunter's Point.,0,0.0,1
+Urban,322,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1955.jpg,Wall Street/Pier 11.,0,0.0,1
+Urban,323,1,0,mismatch,data/MapEval-QA/Urban/Map/16_1955.jpg,Hunter's Point.,0,0.0,1
+Urban,324,2,0,mismatch,data/MapEval-QA/Urban/Map/16_1955.jpg,East River.,0,0.0,1
+Urban,325,1,0,mismatch,data/MapEval-QA/Urban/Map/16_2061.jpg,St. Playground.,0,0.0,1
+Urban,326,1,0,mismatch,data/MapEval-QA/Urban/Map/16_2061.jpg,Mountain Bike Trailhead.,0,0.0,1
+Urban,327,1,0,mismatch,data/MapEval-QA/Urban/Map/16_2061.jpg,Mountain Bike Trailhead.,0,0.0,1
+Urban,328,1,0,mismatch,data/MapEval-QA/Urban/Map/16_2061.jpg,Mountain Bike Trailhead.,0,0.0,1
+Urban,329,4,0,mismatch,data/MapEval-QA/Urban/Map/16_2061.jpg,No.,0,0.0,1
+Urban,330,4,0,mismatch,data/MapEval-QA/Urban/Map/16_2061.jpg,Yes.,0,0.25,1
+Urban,331,4,0,mismatch,data/MapEval-QA/Urban/Map/16_2061.jpg,Yes.,0,0.2857142857142857,1
+Urban,332,1,0,mismatch,data/MapEval-QA/Urban/Map/16_2061.jpg,Mountain Bike Trailhead.,0,0.0,1
+Urban,333,1,1,mismatch,data/MapEval-QA/Urban/Map/16_2121.jpg,Bravo Trucking.,0,0.0,1
+Urban,334,1,1,mismatch,data/MapEval-QA/Urban/Map/16_2121.jpg,Bravo Trucking.,0,0.0,1
+Urban,335,1,1,mismatch,data/MapEval-QA/Urban/Map/16_2121.jpg,Bravo Trucking.,0,0.0,1
+Urban,336,2,1,mismatch,data/MapEval-QA/Urban/Map/16_2121.jpg,Bravo Trucking.,0,0.0,1
+Urban,337,1,1,mismatch,data/MapEval-QA/Urban/Map/16_2121.jpg,Queens Hall.,0,0.0,1
+Urban,338,1,1,mismatch,data/MapEval-QA/Urban/Map/16_2121.jpg,Bravo Trucking.,0,0.0,1
+Urban,339,3,1,mismatch,data/MapEval-QA/Urban/Map/16_2121.jpg,Parking.,0,0.0,1
+Urban,340,1,1,mismatch,data/MapEval-QA/Urban/Map/16_2121.jpg,Main.,0,0.0,1
+Urban,341,1,0,mismatch,data/MapEval-QA/Urban/Map/16_2224.jpg,Henry St.,0,0.5,1
+Urban,342,1,0,mismatch,data/MapEval-QA/Urban/Map/16_2224.jpg,William L Dickinson High School.,0,0.4444444444444444,1
+Urban,343,1,0,mismatch,data/MapEval-QA/Urban/Map/16_2224.jpg,William L Dickinson High School.,0,0.0,1
+Urban,344,1,0,mismatch,data/MapEval-QA/Urban/Map/16_2224.jpg,William L Dickinson High School.,0,0.0,1
+Urban,345,3,0,mismatch,data/MapEval-QA/Urban/Map/16_2224.jpg,High School.,0,0.0,1
+Urban,346,2,0,mismatch,data/MapEval-QA/Urban/Map/16_2224.jpg,Henry St.,0,0.0,1
+Urban,347,1,0,mismatch,data/MapEval-QA/Urban/Map/16_2224.jpg,William L Dickinson High School.,0,0.0,1
+Urban,348,1,0,mismatch,data/MapEval-QA/Urban/Map/16_2226.jpg,Rumba Cubana.,0,0.0,1
+Urban,349,2,0,mismatch,data/MapEval-QA/Urban/Map/16_2226.jpg,Rumba Cubana.,0,0.0,1
+Urban,350,1,0,mismatch,data/MapEval-QA/Urban/Map/16_2226.jpg,Rumba Cubana.,0,0.0,1
+Urban,351,2,0,mismatch,data/MapEval-QA/Urban/Map/16_2226.jpg,Coles St.,0,0.0,1
+Urban,352,3,0,mismatch,data/MapEval-QA/Urban/Map/16_2226.jpg,Green.,1,1.0,1
+Urban,353,4,0,mismatch,data/MapEval-QA/Urban/Map/16_2226.jpg,South.,0,0.0,1
+Urban,354,3,0,mismatch,data/MapEval-QA/Urban/Map/16_2226.jpg,CANGIANO'S MARKETPLACE.,0,0.0,1
+Urban,355,2,0,mismatch,data/MapEval-QA/Urban/Map/16_2226.jpg,Rumba Cubana.,0,0.0,1
+Urban,356,1,0,mismatch,data/MapEval-QA/Urban/Map/16_310.jpg,Heather Garden.,0,0.0,1
+Urban,357,2,0,mismatch,data/MapEval-QA/Urban/Map/16_310.jpg,Fort Tryon.,0,0.0,1
+Urban,358,3,0,mismatch,data/MapEval-QA/Urban/Map/16_310.jpg,Blue.,0,0.0,1
+Urban,359,3,0,mismatch,data/MapEval-QA/Urban/Map/16_310.jpg,1.,0,0.0,1
+Urban,360,3,0,mismatch,data/MapEval-QA/Urban/Map/16_310.jpg,Heather Garden.,0,0.0,1
+Urban,361,3,0,mismatch,data/MapEval-QA/Urban/Map/16_310.jpg,Laundromat.,0,0.0,1
+Urban,362,1,0,mismatch,data/MapEval-QA/Urban/Map/16_798.jpg,Bicentennial Veterans Memorial Park.,0,0.0,1
+Urban,363,1,0,mismatch,data/MapEval-QA/Urban/Map/16_798.jpg,Bicentennial Veterans Memorial Park.,0,0.0,1
+Urban,364,1,0,mismatch,data/MapEval-QA/Urban/Map/16_798.jpg,1st.,0,0.0,1
+Urban,365,3,0,mismatch,data/MapEval-QA/Urban/Map/16_798.jpg,Yacht Club.,0,0.0,1
+Urban,366,3,0,mismatch,data/MapEval-QA/Urban/Map/16_798.jpg,Arrow.,0,0.0,1
+Urban,367,3,0,mismatch,data/MapEval-QA/Urban/Map/16_798.jpg,Green.,0,0.0,1
+Urban,368,4,0,mismatch,data/MapEval-QA/Urban/Map/16_798.jpg,No.,0,0.0,1
+Urban,369,2,0,mismatch,data/MapEval-QA/Urban/Map/16_798.jpg,Throgs Neck Exp.,0,0.0,1
+Urban,370,1,0,mismatch,data/MapEval-QA/Urban/Map/16_839.jpg,Blink Fitness.,0,0.0,1
+Urban,371,3,0,mismatch,data/MapEval-QA/Urban/Map/16_839.jpg,Athletic.,0,0.0,1
+Urban,372,1,0,mismatch,data/MapEval-QA/Urban/Map/16_839.jpg,Big Pun Mural.,0,0.0,1
+Urban,373,2,0,mismatch,data/MapEval-QA/Urban/Map/16_839.jpg,Rogers Pl.,0,0.0,1
+Urban,374,4,0,mismatch,data/MapEval-QA/Urban/Map/16_839.jpg,No.,0,0.0,1
+Urban,375,3,0,mismatch,data/MapEval-QA/Urban/Map/16_839.jpg,Green.,1,1.0,1
+Urban,376,4,0,mismatch,data/MapEval-QA/Urban/Map/16_839.jpg,Yes.,1,1.0,1
+Urban,377,2,0,mismatch,data/MapEval-QA/Urban/Map/16_839.jpg,St. Athos.,0,0.0,1
+Urban,378,1,0,mismatch,data/MapEval-QA/Urban/Map/16_876.jpg,La Fiesta Cem.,0,0.0,1
+Urban,379,2,0,mismatch,data/MapEval-QA/Urban/Map/16_876.jpg,Broad Ave.,0,0.0,1
+Urban,380,1,0,mismatch,data/MapEval-QA/Urban/Map/16_876.jpg,The Post Bar.,0,0.0,1
+Urban,381,1,0,mismatch,data/MapEval-QA/Urban/Map/16_876.jpg,Store Space Self Storage.,0,0.0,1
+Urban,382,2,0,mismatch,data/MapEval-QA/Urban/Map/16_876.jpg,Broad Ave.,0,0.5,1
+Urban,383,1,0,mismatch,data/MapEval-QA/Urban/Map/16_876.jpg,The Post Bar.,0,0.0,1
+Urban,384,2,0,mismatch,data/MapEval-QA/Urban/Map/16_876.jpg,Fairview Cem.,0,0.0,1
+Urban,385,2,0,mismatch,data/MapEval-QA/Urban/Map/16_876.jpg,The Post Bar.,0,0.0,1
+Urban,386,2,0,mismatch,data/MapEval-QA/Urban/Map/16_876.jpg,The Post Bar.,0,0.0,1
+Urban,387,1,1,mismatch,data/MapEval-QA/Urban/Map/16_899.jpg,Nathel & Nathel.,0,0.0,1
+Urban,388,2,1,mismatch,data/MapEval-QA/Urban/Map/16_899.jpg,3rd St.,0,0.0,1
+Urban,389,3,1,mismatch,data/MapEval-QA/Urban/Map/16_899.jpg,Hunts Point Riverside Park.,0,0.0,1
+Urban,390,1,1,mismatch,data/MapEval-QA/Urban/Map/16_899.jpg,Parts.,0,0.0,1
+Urban,391,1,1,mismatch,data/MapEval-QA/Urban/Map/16_899.jpg,Parts.,0,0.0,1
+Urban,392,3,1,mismatch,data/MapEval-QA/Urban/Map/16_899.jpg,Blue.,0,0.0,1
+Urban,393,3,1,mismatch,data/MapEval-QA/Urban/Map/16_899.jpg,Parts.,0,0.0,1
+Urban,394,1,0,mismatch,data/MapEval-QA/Urban/Map/12_1.jpg,Hudson Park.,0,0.3333333333333333,1
+Urban,395,3,0,mismatch,data/MapEval-QA/Urban/Map/12_1.jpg,2.,0,0.0,1
+Urban,396,2,0,mismatch,data/MapEval-QA/Urban/Map/12_1.jpg,PARKWAY.,0,0.0,1
+Urban,397,1,0,mismatch,data/MapEval-QA/Urban/Map/12_1.jpg,Dole.,0,0.0,1
+Urban,398,2,0,mismatch,data/MapEval-QA/Urban/Map/12_1.jpg,Hudson Park.,0,0.0,1
+Urban,399,1,0,mismatch,data/MapEval-QA/Urban/Map/12_1.jpg,New York.,0,0.0,1
+Urban,400,2,0,mismatch,data/MapEval-QA/Urban/Map/12_1.jpg,Englewood.,0,0.0,1
+Urban,401,3,0,mismatch,data/MapEval-QA/Urban/Map/12_1.jpg,10.,0,0.0,1
+Rural,2,1,0,mismatch,data/MapEval-QA/Rural/Map/10_507_295.jpg,San Adolfo.,0,0.0,1
+Rural,3,2,0,mismatch,data/MapEval-QA/Rural/Map/10_507_295.jpg,San Adolfo.,0,0.0,1
+Rural,4,2,0,mismatch,data/MapEval-QA/Rural/Map/10_507_295.jpg,San Adolfo.,0,0.0,1
+Rural,5,1,0,mismatch,data/MapEval-QA/Rural/Map/10_507_295.jpg,San Diego.,0,0.0,1
+Rural,6,2,0,mismatch,data/MapEval-QA/Rural/Map/10_507_295.jpg,San Adolfo.,0,0.0,1
+Rural,7,1,0,mismatch,data/MapEval-QA/Rural/Map/10_596_319.jpg,El Potrero.,0,0.0,1
+Rural,8,1,0,mismatch,data/MapEval-QA/Rural/Map/10_596_319.jpg,1.,0,0.0,1
+Rural,9,1,0,mismatch,data/MapEval-QA/Rural/Map/10_596_319.jpg,78.,0,0.0,1
+Rural,10,4,0,mismatch,data/MapEval-QA/Rural/Map/10_596_319.jpg,No.,1,1.0,1
+Rural,11,3,0,mismatch,data/MapEval-QA/Rural/Map/10_596_319.jpg,Green.,1,1.0,1
+Rural,12,1,0,mismatch,data/MapEval-QA/Rural/Map/11_1014_589.jpg,1.,0,0.0,1
+Rural,13,1,0,mismatch,data/MapEval-QA/Rural/Map/11_1014_589.jpg,Vda. La Castellana.,0,0.0,1
+Rural,14,4,0,mismatch,data/MapEval-QA/Rural/Map/11_1014_589.jpg,Yes.,1,1.0,1
+Rural,15,3,0,mismatch,data/MapEval-QA/Rural/Map/11_1014_589.jpg,5.,0,0.0,1
+Rural,16,3,0,mismatch,data/MapEval-QA/Rural/Map/11_1014_589.jpg,Green.,1,1.0,1
+Rural,17,1,0,mismatch,data/MapEval-QA/Rural/Map/11_1192_648.jpg,La Villa and La Vella.,0,0.25,1
+Rural,18,3,0,mismatch,data/MapEval-QA/Rural/Map/11_1192_648.jpg,La Villa.,0,0.4,1
+Rural,19,3,0,mismatch,data/MapEval-QA/Rural/Map/11_1192_648.jpg,River.,0,0.0,1
+Rural,20,4,0,mismatch,data/MapEval-QA/Rural/Map/11_1192_648.jpg,Geographical features.,1,1.0,1
+Rural,21,3,0,mismatch,data/MapEval-QA/Rural/Map/11_1192_648.jpg,Green.,0,0.6666666666666666,1
+Rural,22,1,0,mismatch,data/MapEval-QA/Rural/Map/11_858_562.jpg,Three Lakes Wildlife Management Area.,0,0.0,1
+Rural,23,3,0,mismatch,data/MapEval-QA/Rural/Map/11_858_562.jpg,Blue.,0,0.0,1
+Rural,24,3,0,mismatch,data/MapEval-QA/Rural/Map/11_858_562.jpg,Blue.,0,0.0,1
+Rural,25,4,0,mismatch,data/MapEval-QA/Rural/Map/11_858_562.jpg,Yes.,1,1.0,1
+Rural,26,4,0,mismatch,data/MapEval-QA/Rural/Map/11_858_562.jpg,Yes.,0,0.0,1
+Rural,27,1,0,mismatch,data/MapEval-QA/Rural/Map/12_1717_1126.jpg,Whittier.,0,0.0,1
+Rural,28,1,0,mismatch,data/MapEval-QA/Rural/Map/12_1717_1126.jpg,Whittier.,0,0.0,1
+Rural,29,1,0,mismatch,data/MapEval-QA/Rural/Map/12_1717_1126.jpg,Whittier.,0,0.0,1
+Rural,30,4,0,mismatch,data/MapEval-QA/Rural/Map/12_1717_1126.jpg,Land.,0,0.6666666666666666,1
+Rural,31,4,0,mismatch,data/MapEval-QA/Rural/Map/12_1717_1126.jpg,Yes.,1,1.0,1
+Rural,32,1,0,mismatch,data/MapEval-QA/Rural/Map/12_2029_1177.jpg,New York.,0,0.0,1
+Rural,33,1,0,mismatch,data/MapEval-QA/Rural/Map/12_2029_1177.jpg,1.,0,0.0,1
+Rural,34,4,0,mismatch,data/MapEval-QA/Rural/Map/12_2029_1177.jpg,No.,0,0.0,1
+Rural,35,4,0,mismatch,data/MapEval-QA/Rural/Map/12_2029_1177.jpg,Yes.,1,1.0,1
+Rural,36,3,0,mismatch,data/MapEval-QA/Rural/Map/12_2029_1177.jpg,Blue.,0,0.0,1
+Rural,37,3,0,mismatch,data/MapEval-QA/Rural/Map/12_2393_1278.jpg,Political map.,0,0.5,1
+Rural,38,3,0,mismatch,data/MapEval-QA/Rural/Map/12_2393_1278.jpg,Pink.,0,0.0,1
+Rural,39,4,0,mismatch,data/MapEval-QA/Rural/Map/12_2393_1278.jpg,No.,0,0.0,1
+Rural,40,4,0,mismatch,data/MapEval-QA/Rural/Map/12_2393_1278.jpg,No.,0,0.0,1
+Rural,41,3,0,mismatch,data/MapEval-QA/Rural/Map/12_2393_1278.jpg,Purple.,0,0.0,1
+Rural,42,1,0,mismatch,data/MapEval-QA/Rural/Map/13_3431_2244.jpg,Kissimmee.,0,0.0,1
+Rural,43,1,0,mismatch,data/MapEval-QA/Rural/Map/13_3431_2244.jpg,Kissimmee Chain of Lakes Area Wildlife.,0,0.0,1
+Rural,44,3,0,mismatch,data/MapEval-QA/Rural/Map/13_3431_2244.jpg,Blue.,0,0.0,1
+Rural,45,4,0,mismatch,data/MapEval-QA/Rural/Map/13_3431_2244.jpg,No.,0,0.0,1
+Rural,46,3,0,mismatch,data/MapEval-QA/Rural/Map/13_3431_2244.jpg,Photography.,0,0.0,1
+Rural,47,1,0,mismatch,data/MapEval-QA/Rural/Map/13_4055_2352.jpg,RIOGRANDE PISKUPA.,0,0.0,1
+Rural,48,1,0,mismatch,data/MapEval-QA/Rural/Map/13_4055_2352.jpg,Rigandre Piskulpa.,0,0.0,1
+Rural,49,3,0,mismatch,data/MapEval-QA/Rural/Map/13_4055_2352.jpg,Green.,0,0.0,1
+Rural,50,4,0,mismatch,data/MapEval-QA/Rural/Map/13_4055_2352.jpg,Yes.,1,1.0,1
+Rural,51,4,0,mismatch,data/MapEval-QA/Rural/Map/13_4055_2352.jpg,Natural.,0,0.6666666666666666,1
+Rural,52,1,0,mismatch,data/MapEval-QA/Rural/Map/13_4796_2556.jpg,Mississippi.,0,0.0,1
+Rural,53,4,0,mismatch,data/MapEval-QA/Rural/Map/13_4796_2556.jpg,No.,0,0.0,1
+Rural,54,3,0,mismatch,data/MapEval-QA/Rural/Map/13_4796_2556.jpg,Green.,0,0.0,1
+Rural,55,4,0,mismatch,data/MapEval-QA/Rural/Map/13_4796_2556.jpg,Flat.,0,0.0,1
+Rural,56,1,0,mismatch,data/MapEval-QA/Rural/Map/13_4796_2556.jpg,Mountains.,0,0.0,1
+Rural,57,3,0,mismatch,data/MapEval-QA/Rural/Map/14_6863_4498.jpg,Blue and Green.,0,0.5714285714285714,1
+Rural,58,4,0,mismatch,data/MapEval-QA/Rural/Map/14_6863_4498.jpg,Yes.,0,0.0,1
+Rural,59,4,0,mismatch,data/MapEval-QA/Rural/Map/14_6863_4498.jpg,No.,0,0.0,1
+Rural,60,3,0,mismatch,data/MapEval-QA/Rural/Map/14_6863_4498.jpg,Blue.,0,0.0,1
+Rural,61,4,0,mismatch,data/MapEval-QA/Rural/Map/14_6863_4498.jpg,Yes.,0,0.0,1
+Rural,62,3,0,mismatch,data/MapEval-QA/Rural/Map/14_9585_5114.jpg,Highway.,0,0.0,1
+Rural,63,1,0,mismatch,data/MapEval-QA/Rural/Map/14_9585_5114.jpg,River.,0,0.0,1
+Rural,64,1,0,mismatch,data/MapEval-QA/Rural/Map/14_9585_5114.jpg,River.,0,0.0,1
+Rural,65,4,0,mismatch,data/MapEval-QA/Rural/Map/14_9585_5114.jpg,Horizontally.,1,1.0,1
+Rural,66,4,0,mismatch,data/MapEval-QA/Rural/Map/14_9585_5114.jpg,Yes.,0,0.10526315789473684,1
+Rural,67,1,0,mismatch,data/MapEval-QA/Rural/Map/14_9585_5120.jpg,Mountain.,0,0.0,1
+Rural,68,3,0,mismatch,data/MapEval-QA/Rural/Map/14_9585_5120.jpg,Blue.,1,1.0,1
+Rural,69,4,0,mismatch,data/MapEval-QA/Rural/Map/14_9585_5120.jpg,Yes.,1,1.0,1
+Rural,70,3,0,mismatch,data/MapEval-QA/Rural/Map/14_9585_5120.jpg,Blue.,0,0.0,1
+Rural,71,4,0,mismatch,data/MapEval-QA/Rural/Map/14_9585_5120.jpg,No.,0,0.0,1
+Rural,72,3,0,mismatch,data/MapEval-QA/Rural/Map/15_13725_9001.jpg,Blue.,1,1.0,1
+Rural,73,3,0,mismatch,data/MapEval-QA/Rural/Map/15_13725_9001.jpg,River.,0,0.0,1
+Rural,74,4,0,mismatch,data/MapEval-QA/Rural/Map/15_13725_9001.jpg,Yes.,0,0.0,1
+Rural,75,3,0,mismatch,data/MapEval-QA/Rural/Map/15_13725_9001.jpg,Blue.,0,0.0,1
+Rural,76,4,0,mismatch,data/MapEval-QA/Rural/Map/15_13725_9001.jpg,Yes.,0,0.0,1
+Rural,77,1,0,mismatch,data/MapEval-QA/Rural/Map/15_19067_10282.jpg,Pond.,0,0.5,1
+Rural,78,3,0,mismatch,data/MapEval-QA/Rural/Map/15_19067_10282.jpg,Blue.,1,1.0,1
+Rural,79,1,0,mismatch,data/MapEval-QA/Rural/Map/15_19067_10282.jpg,2.,0,0.0,1
+Rural,80,2,0,mismatch,data/MapEval-QA/Rural/Map/15_19067_10282.jpg,Right.,0,0.0,1
+Rural,81,4,0,mismatch,data/MapEval-QA/Rural/Map/15_19067_10282.jpg,Yes.,1,1.0,1
+Rural,82,3,0,mismatch,data/MapEval-QA/Rural/Map/16_24644_19283.jpg,Blue.,0,0.6666666666666666,1
+Rural,83,2,0,mismatch,data/MapEval-QA/Rural/Map/16_24644_19283.jpg,Diagonal.,0,0.0,1
+Rural,84,2,0,mismatch,data/MapEval-QA/Rural/Map/16_24644_19283.jpg,North.,0,0.0,1
+Rural,85,4,0,mismatch,data/MapEval-QA/Rural/Map/16_24644_19283.jpg,Yes.,1,1.0,1
+Rural,86,1,0,mismatch,data/MapEval-QA/Rural/Map/16_24644_19283.jpg,Triangle.,0,0.0,1
+Rural,87,3,0,mismatch,data/MapEval-QA/Rural/Map/16_27453_18013.jpg,Creek.,0,0.0,1
+Rural,88,1,0,mismatch,data/MapEval-QA/Rural/Map/16_27453_18013.jpg,Creek.,0,0.0,1
+Rural,89,4,0,mismatch,data/MapEval-QA/Rural/Map/16_27453_18013.jpg,Yes.,1,1.0,1
+Rural,90,3,0,mismatch,data/MapEval-QA/Rural/Map/16_27453_18013.jpg,Blue.,0,0.0,1
+Rural,91,4,0,mismatch,data/MapEval-QA/Rural/Map/16_27453_18013.jpg,No.,0,0.0,1
+Rural,92,1,0,mismatch,data/MapEval-QA/Rural/Map/16_38347_20480.jpg,River.,0,0.0,1
+Rural,93,3,0,mismatch,data/MapEval-QA/Rural/Map/16_38347_20480.jpg,Blue.,1,1.0,1
+Rural,94,1,0,mismatch,data/MapEval-QA/Rural/Map/16_38347_20480.jpg,Rectangle.,0,0.0,1
+Rural,95,4,0,mismatch,data/MapEval-QA/Rural/Map/16_38347_20480.jpg,Yes.,1,1.0,1
+Rural,96,3,0,mismatch,data/MapEval-QA/Rural/Map/16_38347_20480.jpg,White.,0,0.0,1
+Rural,97,1,0,mismatch,data/MapEval-QA/Rural/Map/10_428_280.jpg,River.,0,0.6666666666666666,1
+Rural,98,1,0,mismatch,data/MapEval-QA/Rural/Map/10_428_280.jpg,2.,0,0.0,1
+Rural,99,3,0,mismatch,data/MapEval-QA/Rural/Map/10_428_280.jpg,Blue.,0,0.0,1
+Rural,100,4,0,mismatch,data/MapEval-QA/Rural/Map/10_428_280.jpg,Curves.,0,0.5,1
+Rural,101,3,0,mismatch,data/MapEval-QA/Rural/Map/10_428_280.jpg,Green.,0,0.0,1
