@@ -1,0 +1,109 @@
+image,reverse,swap,prompt,answer
+data/MapEval-DB/Country/China/Map/12_18.jpg,0,0,Which label is visible on the map? A: G70. B: S122. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/12_18.jpg,0,1,Which label is visible on the map? A: S122. B: G70. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/12_18.jpg,1,0,Which label is visible on the map? A: G50. B: S113. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/12_18.jpg,1,1,Which label is visible on the map? A: S113. B: G50. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/13_14.jpg,0,0,Which label is visible on the map? A: S122. B: Weijialing. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/13_14.jpg,0,1,Which label is visible on the map? A: Weijialing. B: S122. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/13_14.jpg,1,0,Which label is visible on the map? A: S113. B: Jinyinmiao. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/13_14.jpg,1,1,Which label is visible on the map? A: Jinyinmiao. B: S113. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/14_12.jpg,0,0,Which label is visible on the map? A: Weijialing. B: Jianhe Village. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/14_12.jpg,0,1,Which label is visible on the map? A: Jianhe Village. B: Weijialing. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/14_12.jpg,1,0,Which label is visible on the map? A: Jinyinmiao. B: Jianquncun. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/14_12.jpg,1,1,Which label is visible on the map? A: Jianquncun. B: Jinyinmiao. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/14_15.jpg,0,0,Which label is visible on the map? A: Jianhe Village. B: S113. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/14_15.jpg,0,1,Which label is visible on the map? A: S113. B: Jianhe Village. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/14_15.jpg,1,0,Which label is visible on the map? A: Jianquncun. B: S122. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/14_15.jpg,1,1,Which label is visible on the map? A: S122. B: Jianquncun. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/14_38.jpg,0,0,Which label is visible on the map? A: S113. B: Yanzhongzu. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/14_38.jpg,0,1,Which label is visible on the map? A: Yanzhongzu. B: S113. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/14_38.jpg,1,0,Which label is visible on the map? A: S122. B: Dajiaxia. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/14_38.jpg,1,1,Which label is visible on the map? A: Dajiaxia. B: S122. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/14_90.jpg,0,0,Which label is visible on the map? A: Yanzhongzu. B: Liukudi. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/14_90.jpg,0,1,Which label is visible on the map? A: Liukudi. B: Yanzhongzu. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/14_90.jpg,1,0,Which label is visible on the map? A: Dajiaxia. B: Xingjiawan. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/14_90.jpg,1,1,Which label is visible on the map? A: Xingjiawan. B: Dajiaxia. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/15_115.jpg,0,0,Which label is visible on the map? A: Liukudi. B: Wangjiazu. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/15_115.jpg,0,1,Which label is visible on the map? A: Wangjiazu. B: Liukudi. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/15_115.jpg,1,0,Which label is visible on the map? A: Xingjiawan. B: Zhoujiawan. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/15_115.jpg,1,1,Which label is visible on the map? A: Zhoujiawan. B: Xingjiawan. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/15_144.jpg,0,0,Which label is visible on the map? A: Wangjiazu. B: Fuquan Rd. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/15_144.jpg,0,1,Which label is visible on the map? A: Fuquan Rd. B: Wangjiazu. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/15_144.jpg,1,0,Which label is visible on the map? A: Zhoujiawan. B: Chukang Rd. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/15_144.jpg,1,1,Which label is visible on the map? A: Chukang Rd. B: Zhoujiawan. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/16_671.jpg,0,0,Which label is visible on the map? A: Fuquan Rd. B: G70. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/16_671.jpg,0,1,Which label is visible on the map? A: G70. B: Fuquan Rd. Reply with A or B only.,B
+data/MapEval-DB/Country/China/Map/16_671.jpg,1,0,Which label is visible on the map? A: Chukang Rd. B: G50. Reply with A or B only.,A
+data/MapEval-DB/Country/China/Map/16_671.jpg,1,1,Which label is visible on the map? A: G50. B: Chukang Rd. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/10_1.jpg,0,0,Which label is visible on the map? A: Ch'emoe. B: Pyongyang. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/10_1.jpg,0,1,Which label is visible on the map? A: Pyongyang. B: Ch'emoe. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/10_1.jpg,1,0,Which label is visible on the map? A: Baran-do. B: Chong-dong. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/10_1.jpg,1,1,Which label is visible on the map? A: Chong-dong. B: Baran-do. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/11_3.jpg,0,0,Which label is visible on the map? A: Pyongyang. B: Potong River. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/11_3.jpg,0,1,Which label is visible on the map? A: Potong River. B: Pyongyang. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/11_3.jpg,1,0,Which label is visible on the map? A: Chong-dong. B: Saneum Station. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/11_3.jpg,1,1,Which label is visible on the map? A: Saneum Station. B: Chong-dong. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/13_2.jpg,0,0,Which label is visible on the map? A: Potong River. B: USS Pueblo. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/13_2.jpg,0,1,Which label is visible on the map? A: USS Pueblo. B: Potong River. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/13_2.jpg,1,0,Which label is visible on the map? A: Saneum Station. B: Potonggang-dong. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/13_2.jpg,1,1,Which label is visible on the map? A: Potonggang-dong. B: Saneum Station. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/14_52.jpg,0,0,Which label is visible on the map? A: USS Pueblo. B: Rail Depot. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/14_52.jpg,0,1,Which label is visible on the map? A: Rail Depot. B: USS Pueblo. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/14_52.jpg,1,0,Which label is visible on the map? A: Potonggang-dong. B: Mangyongdae. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/14_52.jpg,1,1,Which label is visible on the map? A: Mangyongdae. B: Potonggang-dong. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/14_69.jpg,0,0,Which label is visible on the map? A: Rail Depot. B: University of Foreign Studies. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/14_69.jpg,0,1,Which label is visible on the map? A: University of Foreign Studies. B: Rail Depot. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/14_69.jpg,1,0,Which label is visible on the map? A: Mangyongdae. B: Government office. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/14_69.jpg,1,1,Which label is visible on the map? A: Government office. B: Mangyongdae. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/15_109.jpg,0,0,Which label is visible on the map? A: University of Foreign Studies. B: Dalawi International Stadium. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/15_109.jpg,0,1,Which label is visible on the map? A: Dalawi International Stadium. B: University of Foreign Studies. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/15_109.jpg,1,0,Which label is visible on the map? A: Government office. B: Social Safety City. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/15_109.jpg,1,1,Which label is visible on the map? A: Social Safety City. B: Government office. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/15_65.jpg,0,0,Which label is visible on the map? A: Dalawi International Stadium. B: New General Satellite Control Center. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/15_65.jpg,0,1,Which label is visible on the map? A: New General Satellite Control Center. B: Dalawi International Stadium. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/15_65.jpg,1,0,Which label is visible on the map? A: Social Safety City. B: Government office. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/15_65.jpg,1,1,Which label is visible on the map? A: Government office. B: Social Safety City. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/16_614.jpg,0,0,Which label is visible on the map? A: New General Satellite Control Center. B: Ch'emoe. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/16_614.jpg,0,1,Which label is visible on the map? A: Ch'emoe. B: New General Satellite Control Center. Reply with A or B only.,B
+data/MapEval-DB/Country/North Korea/Map/16_614.jpg,1,0,Which label is visible on the map? A: Government office. B: Baran-do. Reply with A or B only.,A
+data/MapEval-DB/Country/North Korea/Map/16_614.jpg,1,1,Which label is visible on the map? A: Baran-do. B: Government office. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,0,0,Which label is visible on the map? A: Wynyard Woodland Pk Country Pk. B: Wynyard Rd. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,0,1,Which label is visible on the map? A: Wynyard Rd. B: Wynyard Woodland Pk Country Pk. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,1,0,Which label is visible on the map? A: University Hospital of North Tees. B: Sandy Ln. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/12_3.jpg,1,1,Which label is visible on the map? A: Sandy Ln. B: University Hospital of North Tees. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,0,0,Which label is visible on the map? A: Wynyard Rd. B: Cowpen Bewley Woodland Pk Country Pk. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,0,1,Which label is visible on the map? A: Cowpen Bewley Woodland Pk Country Pk. B: Wynyard Rd. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,1,0,Which label is visible on the map? A: Sandy Ln. B: Billingham Rugby Club. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/13_5.jpg,1,1,Which label is visible on the map? A: Billingham Rugby Club. B: Sandy Ln. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,0,0,Which label is visible on the map? A: Cowpen Bewley Woodland Pk Country Pk. B: Stockton Crematorium. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,0,1,Which label is visible on the map? A: Stockton Crematorium. B: Cowpen Bewley Woodland Pk Country Pk. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,1,0,Which label is visible on the map? A: Billingham Rugby Club. B: Hardwick. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/13_7.jpg,1,1,Which label is visible on the map? A: Hardwick. B: Billingham Rugby Club. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,0,0,Which label is visible on the map? A: Stockton Crematorium. B: Asda Middlesbrough Superstore. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,0,1,Which label is visible on the map? A: Asda Middlesbrough Superstore. B: Stockton Crematorium. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,1,0,Which label is visible on the map? A: Hardwick. B: Tesco Extra. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/14_30.jpg,1,1,Which label is visible on the map? A: Tesco Extra. B: Hardwick. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,0,0,Which label is visible on the map? A: Asda Middlesbrough Superstore. B: A19. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,0,1,Which label is visible on the map? A: A19. B: Asda Middlesbrough Superstore. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,1,0,Which label is visible on the map? A: Tesco Extra. B: Linthorpe. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/14_50.jpg,1,1,Which label is visible on the map? A: Linthorpe. B: Tesco Extra. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,0,0,Which label is visible on the map? A: A19. B: A1046. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,0,1,Which label is visible on the map? A: A1046. B: A19. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,1,0,Which label is visible on the map? A: Linthorpe. B: CALOR GAS. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/14_72.jpg,1,1,Which label is visible on the map? A: CALOR GAS. B: Linthorpe. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,0,0,Which label is visible on the map? A: A1046. B: Teesside Gas Processing Plant. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,0,1,Which label is visible on the map? A: Teesside Gas Processing Plant. B: A1046. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,1,0,Which label is visible on the map? A: CALOR GAS. B: Whitewater energy Viking. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/15_131.jpg,1,1,Which label is visible on the map? A: Whitewater energy Viking. B: CALOR GAS. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,0,0,Which label is visible on the map? A: Teesside Gas Processing Plant. B: Costa Coffee. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,0,1,Which label is visible on the map? A: Costa Coffee. B: Teesside Gas Processing Plant. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,1,0,Which label is visible on the map? A: Whitewater energy Viking. B: Wolviston Green. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/15_64.jpg,1,1,Which label is visible on the map? A: Wolviston Green. B: Whitewater energy Viking. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,0,0,Which label is visible on the map? A: Costa Coffee. B: The Glass House Restaurant. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,0,1,Which label is visible on the map? A: The Glass House Restaurant. B: Costa Coffee. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,1,0,Which label is visible on the map? A: Wolviston Green. B: The Gardens Wynyard Hall. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/16_28.jpg,1,1,Which label is visible on the map? A: The Gardens Wynyard Hall. B: Wolviston Green. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,0,0,Which label is visible on the map? A: The Glass House Restaurant. B: Wynyard Woodland Pk Country Pk. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,0,1,Which label is visible on the map? A: Wynyard Woodland Pk Country Pk. B: The Glass House Restaurant. Reply with A or B only.,B
+data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,1,0,Which label is visible on the map? A: The Gardens Wynyard Hall. B: University Hospital of North Tees. Reply with A or B only.,A
+data/MapEval-DB/Country/United Kingdom/Map/16_8.jpg,1,1,Which label is visible on the map? A: University Hospital of North Tees. B: The Gardens Wynyard Hall. Reply with A or B only.,B

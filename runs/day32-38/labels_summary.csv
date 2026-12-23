@@ -1,0 +1,13 @@
+model,condition,n,free_top_other,forced_A,forced_B,tied,correct,stable_after_swap,paired_correct,paired_tie,both_correct
+base,original,108,0,0,108,0,54,0,22,12,3
+base,mismatch,108,0,0,108,0,54,0,25,5,9
+base,mean,108,0,0,108,0,54,0,20,19,5
+2023,original,108,0,0,108,0,54,0,20,10,2
+2023,mismatch,108,0,0,108,0,54,0,26,4,9
+2023,mean,108,0,0,108,0,54,0,23,14,5
+2024,original,108,0,0,108,0,54,0,23,9,4
+2024,mismatch,108,0,0,108,0,54,0,24,7,9
+2024,mean,108,0,0,108,0,54,0,20,13,4
+2025,original,108,0,0,108,0,54,0,25,6,5
+2025,mismatch,108,0,0,108,0,54,0,23,5,7
+2025,mean,108,0,0,108,0,54,0,29,9,9
